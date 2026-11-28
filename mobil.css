@@ -1,0 +1,20 @@
+/* La TdG · presentació al mòbil (28.11.2026). Comú a totes les pàgines; cada pàgina hi enllaça al final del <head>. */
+@media (max-width:600px){
+  html,body{overflow-x:clip}
+  header,main,footer,.peu-tdg{padding-left:10px;padding-right:10px}
+  img,video{max-width:100%}
+  input,select,textarea{min-width:0;max-width:100%}
+  /* Capçalera: logo més petit, títol al costat i les icones dels panells en una sola fila a sota */
+  .capcalera{gap:8px 12px}
+  .capcalera .logo-tdg{width:48px;height:48px}
+  .capcalera h1{font-size:1.3rem;line-height:1.2;flex:1 1 0;min-width:0;margin-right:0}
+  .capcalera .eines-redaccio,.capcalera .panells,.capcalera .tornada{flex:0 0 100%;display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:14px;margin:0;padding:0;border:0;overflow-x:auto;scrollbar-width:none}
+  .capcalera .eines-redaccio+.panells{margin-top:-2px}
+  .capcalera .acces{font-size:1.45rem;line-height:1.2;flex:none}
+  /* Les pastilles de navegació, en una tira que es fa córrer amb el dit (abans ocupaven mitja pantalla) */
+  nav#nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;scroll-padding-left:4px;
+    -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  nav#nav::-webkit-scrollbar,.capcalera .tornada::-webkit-scrollbar,.capcalera .panells::-webkit-scrollbar{display:none}
+  nav#nav>*{flex:none}
+  section{scroll-margin-top:8px}
+}
