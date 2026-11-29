@@ -31,7 +31,7 @@ fx["generats"] = sorted(x for x in fets if x[-10:] >= (avui - datetime.timedelta
 if nous:
     ag["actes"].sort(key=lambda a: a["data"] + (a.get("hora") or "99"))
     ag["actualitzat"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    json.dump(ag, open(AG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(AG, "w", encoding="utf-8").write(json.dumps(ag, ensure_ascii=False, indent=1) + "\n")
 json.dump(fx, open(FX, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 open(FX, "a").write("\n")
 print("Actes fixos afegits:", nous)
