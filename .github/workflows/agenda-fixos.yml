@@ -1,0 +1,35 @@
+# Actes fixos de l'agenda — La TdG ampliada · 29.11.2026
+# Cada matí afegeix a dades/agenda.json els actes setmanals dels pròxims
+# 8 dies (dades/agenda-fixos.json).
+name: "Agenda: actes fixos"
+
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fixos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Afegeix els actes fixos
+        run: |
+          git config user.name "La TdG (agenda)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for intent in 1 2 3 4 5; do
+            python agenda/fixos.py
+            git add dades/agenda.json dades/agenda-fixos.json
+            if git diff --cached --quiet; then break; fi
+            git commit -qm "Agenda: actes fixos"
+            git push -q origin HEAD:main && break
+            git reset -q --hard origin/main
+            sleep 15
+          done

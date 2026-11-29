@@ -1,0 +1,16 @@
+{
+  "nota": "Actes que es repeteixen cada setmana. dia: 0 = diumenge … 6 = dissabte. El procés «Agenda: actes fixos» els afegeix a agenda.json amb 8 dies d'antelació; si n'esborreu un dia concret a l'agenda, no torna a sortir.",
+  "fixos": [
+    {
+      "clau": "paletina",
+      "dia": 6,
+      "hora": "10.00 h",
+      "municipi": "La Bisbal",
+      "text": "Fins a les 11.00 h, concentració al giratori d'accés al municipi de La Bisbal per Paletina",
+      "des_de": "2026-11-29"
+    }
+  ],
+  "generats": [
+    "fix-paletina-2026-12-05"
+  ]
+}
