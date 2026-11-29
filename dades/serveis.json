@@ -1,5 +1,5 @@
 {
- "generat": "2026-11-28T17:08:01+00:00",
+ "generat": "2026-11-29T16:09:40+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,21 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-11-28T17:08:21+00:00",
+  "quan": "2026-11-29T16:10:01+00:00",
   "dies": [
-   {
-    "data": "2026-11-25",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 25/11/2026",
-    "farmacies": [
-     {
-      "farmacia": "J. GISPERT DOMÈNECH",
-      "poblacio": "VULPELLAC",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "C/Carme Carles, 16",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-11-26",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 26/11/2026",
@@ -149,6 +136,19 @@
       "farmacia": "PIERA DE CIURANA, C.B.",
       "poblacio": "LA BISBAL D'EMPORDA",
       "horari": "20:00 - 09:15 (dia seg.)",
+      "adreca": "Avgda. Les Voltes, 1",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-05",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 05/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "PIERA DE CIURANA, C.B.",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
       "adreca": "Avgda. Les Voltes, 1",
       "telefon": "674038640"
      }
