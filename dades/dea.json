@@ -1,6 +1,6 @@
 {
- "generat": "2026-11-23T15:19:46+00:00",
- "actualitzatFont": "2026-11-18T03:16:00+00:00",
+ "generat": "2026-11-30T16:08:22+00:00",
+ "actualitzatFont": "2026-11-25T03:15:20+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -74,7 +74,7 @@
    "aprox": false
   },
   {
-   "num": "2637",
+   "num": "2638",
    "nom": "Ajuntament de la Bisbal d'Empordà",
    "adreca": "Plaça del Castell, s/n",
    "espai": "VIA PÚBLICA",
@@ -86,7 +86,7 @@
    "aprox": false
   },
   {
-   "num": "2621",
+   "num": "2637",
    "nom": "Ajuntament de la Bisbal d'Empordà",
    "adreca": "Plaça del Castell, s/n",
    "espai": "VIA PÚBLICA",
@@ -110,31 +110,31 @@
    "aprox": false
   },
   {
-   "num": "2627",
-   "nom": "Ajuntament de la Bisbal d'Empordà",
-   "adreca": "Plaça del Castell, s/n",
-   "espai": "VIA PÚBLICA",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": [],
-   "lat": 41.959597,
-   "lon": 3.037604,
-   "aprox": false
-  },
-  {
-   "num": "2638",
-   "nom": "Ajuntament de la Bisbal d'Empordà",
-   "adreca": "Plaça del Castell, s/n",
-   "espai": "VIA PÚBLICA",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": [],
-   "lat": 41.959597,
-   "lon": 3.037604,
-   "aprox": false
-  },
-  {
    "num": "2629",
+   "nom": "Ajuntament de la Bisbal d'Empordà",
+   "adreca": "Plaça del Castell, s/n",
+   "espai": "VIA PÚBLICA",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": [],
+   "lat": 41.959597,
+   "lon": 3.037604,
+   "aprox": false
+  },
+  {
+   "num": "2621",
+   "nom": "Ajuntament de la Bisbal d'Empordà",
+   "adreca": "Plaça del Castell, s/n",
+   "espai": "VIA PÚBLICA",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": [],
+   "lat": 41.959597,
+   "lon": 3.037604,
+   "aprox": false
+  },
+  {
+   "num": "2627",
    "nom": "Ajuntament de la Bisbal d'Empordà",
    "adreca": "Plaça del Castell, s/n",
    "espai": "VIA PÚBLICA",
@@ -575,7 +575,7 @@
    "aprox": false
   },
   {
-   "num": "3266",
+   "num": "3261",
    "nom": "AJUNTAMENT DE CRUÏLLES, MONELLS I SANT SADURNÍ DE L'HEURA",
    "adreca": "Plaça FONT, 1",
    "espai": "VIA PÚBLICA",
@@ -587,7 +587,7 @@
    "aprox": false
   },
   {
-   "num": "3261",
+   "num": "3266",
    "nom": "AJUNTAMENT DE CRUÏLLES, MONELLS I SANT SADURNÍ DE L'HEURA",
    "adreca": "Plaça FONT, 1",
    "espai": "VIA PÚBLICA",
@@ -700,18 +700,6 @@
    "aprox": false
   },
   {
-   "num": "10802",
-   "nom": "IRTA",
-   "adreca": "Carrer de l'Esglesia, 13",
-   "espai": "Pati interior de la planta baixa de Edifici B de IRTA de Monells, accedint per la porta entrada de mercaderies que dona a estacionament i a Escola Agrària.",
-   "mun": "17901",
-   "titular": "Institut de recerca i tecnologia agroalimentaries",
-   "horari": [],
-   "lat": 41.975944,
-   "lon": 2.997762,
-   "aprox": false
-  },
-  {
    "num": "16907",
    "nom": "IRTA",
    "adreca": "Lloc Finca Camps i Armet, 0",
@@ -727,6 +715,18 @@
    ],
    "lat": 41.978816,
    "lon": 2.998039,
+   "aprox": false
+  },
+  {
+   "num": "10802",
+   "nom": "IRTA",
+   "adreca": "Carrer de l'Esglesia, 13",
+   "espai": "Pati interior de la planta baixa de Edifici B de IRTA de Monells, accedint per la porta entrada de mercaderies que dona a estacionament i a Escola Agrària.",
+   "mun": "17901",
+   "titular": "Institut de recerca i tecnologia agroalimentaries",
+   "horari": [],
+   "lat": 41.975944,
+   "lon": 2.997762,
    "aprox": false
   },
   {
@@ -765,8 +765,26 @@
    "horari": []
   },
   {
-   "num": "12515",
-   "nom": "7832HTY",
+   "num": "8365",
+   "nom": "Ajuntament de la Bisbal d'Empordà",
+   "adreca": "Plaça DEL CASTELL, SN",
+   "espai": "Vehicle policial",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
+   "num": "12516",
+   "nom": "6601HVL",
+   "adreca": "Plaça Castell, 10",
+   "espai": "",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
+   "num": "12354",
+   "nom": "4424KGK",
    "adreca": "Plaça Castell, 10",
    "espai": "",
    "mun": "17022",
@@ -783,19 +801,10 @@
    "horari": []
   },
   {
-   "num": "12516",
-   "nom": "6601HVL",
+   "num": "12515",
+   "nom": "7832HTY",
    "adreca": "Plaça Castell, 10",
    "espai": "",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": []
-  },
-  {
-   "num": "8365",
-   "nom": "Ajuntament de la Bisbal d'Empordà",
-   "adreca": "Plaça DEL CASTELL, SN",
-   "espai": "Vehicle policial",
    "mun": "17022",
    "titular": "Ajuntament de la Bisbal d'Empordà",
    "horari": []
@@ -819,12 +828,12 @@
    "horari": []
   },
   {
-   "num": "12354",
-   "nom": "4424KGK",
-   "adreca": "Plaça Castell, 10",
-   "espai": "",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "num": "13040",
+   "nom": "1133KSR",
+   "adreca": "Carrer de la Unió, 3",
+   "espai": "VEHICLE VIGILANTS MUNICIPALS",
+   "mun": "17902",
+   "titular": "AJUNTAMENT DE FORALLAC",
    "horari": []
   },
   {
@@ -832,15 +841,6 @@
    "nom": "Vigilància Local - FORALLAC",
    "adreca": "Carretera Unió (Vulpellac), 6",
    "espai": "Vehicle - Vigilància Local - FORALLAC, CARRER Unió (Vulpellac), 6",
-   "mun": "17902",
-   "titular": "AJUNTAMENT DE FORALLAC",
-   "horari": []
-  },
-  {
-   "num": "13040",
-   "nom": "1133KSR",
-   "adreca": "Carrer de la Unió, 3",
-   "espai": "VEHICLE VIGILANTS MUNICIPALS",
    "mun": "17902",
    "titular": "AJUNTAMENT DE FORALLAC",
    "horari": []
