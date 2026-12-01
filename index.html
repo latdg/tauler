@@ -1245,6 +1245,13 @@ function blocsIncidencies(b) {
             `<span class="coord">${[a.fase ? "Fase: " + esc(a.fase) : "", a.vehicles ? a.vehicles + (a.vehicles === 1 ? " vehicle" : " vehicles") : "",
               a.inici ? "Des del " + esc(a.inici) : ""].filter(Boolean).join(" · ")}</span></li>`).join("") + "</ul>" : "")
         : `<p class="buit">Cap actuació activa dels Bombers a menys de ${b.bombers.radi || 25} km de la Bisbal.</p>`) +
+      // 01.12.2026: històric de les darreres 24 hores (les que ja no són actives)
+      (() => { const hi = b.bombers.historic || [];
+        return `<details class="fa-setmana"><summary>Actuacions de les darreres 24 hores (${hi.length})</summary>` + (hi.length
+          ? "<ul class=\"avisos\">" + hi.map(a => `<li>${a.incendi ? "🔥" : "🚒"} <b${a.nostre ? ' style="color:var(--accent)"' : ""}>${esc(nomMun(a.municipi))}</b>: ${esc(a.descripcio || "actuació")}` +
+              `<span class="coord">${[a.inici ? "Inici: " + esc(a.inici) : "", a.fins ? "Darrer cop activa: " + esc(a.fins) : "",
+                a.vehicles ? a.vehicles + (a.vehicles === 1 ? " vehicle" : " vehicles") : "", a.km != null ? "A " + num(a.km) + " km de la Bisbal" : ""].filter(Boolean).join(" · ")}</span></li>`).join("") + "</ul>"
+          : '<p class="buit">Cap actuació acabada les darreres 24 hores.</p>') + "</details>"; })() +
       `<p class="font">Actuacions a menys de ${b.bombers.radi || 25} km de la Bisbal; en vermell, les dels cinc municipis.</p>`, "", false);
   }
 

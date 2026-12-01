@@ -2082,9 +2082,47 @@ def bombers():
             "inici": dh(dt.datetime.fromtimestamp(inici / 1000, TZ)) if isinstance(inici, (int, float)) else "",
             "ms": inici if isinstance(inici, (int, float)) else 0,
             "lat": lat, "lon": lon, "km": round(km, 1) if km is not None else None, "nostre": nostre,
+            "oid": a.get("ESRI_OID"), "vista": ara().isoformat(),
         })
     sortida.sort(key=lambda x: (not x["nostre"], -x["ms"]))
-    return {"consultat": ara().isoformat(), "radi": RADI_ZONA_KM, "actuacions": sortida}
+    return {"consultat": ara().isoformat(), "radi": RADI_ZONA_KM, "actuacions": sortida,
+            "historic": bombers_historic(sortida)}
+
+
+# 01.12.2026: històric de les darreres 24 hores. Les actuacions que ja no són
+# actives es guarden (amb l'hora en què es van veure per darrer cop) fins que
+# fa més de 24 hores que van desaparèixer de la font.
+BOMBERS_HISTORIC_HORES = 24
+
+
+def bombers_clau(a):
+    return f"{a.get('ms') or 0}|{a.get('municipi') or ''}|{a.get('descripcio') or ''}"
+
+
+def bombers_historic(actives):
+    previ = anterior("bombers") or {}
+    consultat_previ = previ.get("consultat") or ara().isoformat()
+    candidats = {}
+    for a in (previ.get("historic") or []) + (previ.get("actuacions") or []):
+        a = dict(a)
+        a.setdefault("vista", consultat_previ)
+        candidats[bombers_clau(a)] = a
+    ara_ = ara()
+    claus_actives = {bombers_clau(a) for a in actives}
+    sortida = []
+    for clau, a in candidats.items():
+        if clau in claus_actives:
+            continue
+        try:
+            fa = (ara_ - dt.datetime.fromisoformat(a["vista"])).total_seconds() / 3600
+        except (ValueError, TypeError):
+            continue
+        if fa > BOMBERS_HISTORIC_HORES:
+            continue
+        a["fins"] = dh(dt.datetime.fromisoformat(a["vista"]))
+        sortida.append(a)
+    sortida.sort(key=lambda x: x.get("vista") or "", reverse=True)
+    return sortida
 
 
 # --- BALISES V16 -------------------------------------------------------------
