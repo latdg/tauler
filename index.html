@@ -1251,8 +1251,7 @@ function blocsIncidencies(b) {
           ? "<ul class=\"avisos\">" + hi.map(a => `<li>${a.incendi ? "🔥" : "🚒"} <b${a.nostre ? ' style="color:var(--accent)"' : ""}>${esc(nomMun(a.municipi))}</b>: ${esc(a.descripcio || "actuació")}` +
               `<span class="coord">${[a.inici ? "Inici: " + esc(a.inici) : "", a.fins ? "Darrer cop activa: " + esc(a.fins) : "",
                 a.vehicles ? a.vehicles + (a.vehicles === 1 ? " vehicle" : " vehicles") : "", a.km != null ? "A " + num(a.km) + " km de la Bisbal" : ""].filter(Boolean).join(" · ")}</span></li>`).join("") + "</ul>"
-          : `<p class="buit">Els Bombers no han fet pública cap actuació a menys de ${b.bombers.radi || 25} km de la Bisbal les darreres 24 hores. No totes les seves actuacions surten a la font que publiquen.</p>`) + "</details>"; })() +
-      `<p class="font">Actuacions a menys de ${b.bombers.radi || 25} km de la Bisbal; en vermell, les dels cinc municipis.</p>`, "", false);
+          : `<p class="buit">Els Bombers no han fet pública cap actuació a menys de ${b.bombers.radi || 25} km de la Bisbal les darreres 24 hores. No totes les seves actuacions surten a la font que publiquen.</p>`) + "</details>"; })(), "", false);
   }
 
   // 🌍 TERRATRÈMOLS
