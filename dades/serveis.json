@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-02T06:04:53+00:00",
+ "generat": "2026-12-03T08:54:24+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,21 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-12-02T06:05:14+00:00",
+  "quan": "2026-12-03T08:54:45+00:00",
   "dies": [
-   {
-    "data": "2026-11-29",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 29/11/2026",
-    "farmacies": [
-     {
-      "farmacia": "C. CECILIA NEDEA",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "C/Jaume II, 14",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-11-30",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 30/11/2026",
@@ -146,63 +133,106 @@
       "telefon": "674038640"
      }
     ]
+   },
+   {
+    "data": "2026-12-09",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 09/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "PIERA DE CIURANA, C.B.",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "Avgda. Les Voltes, 1",
+      "telefon": "674038640"
+     }
+    ]
    }
   ],
   "font": "https://www.cofgi.org/farmacies/farmacies-de-guardia"
  },
  "autoconsum": {
-  "actualitzat": "2026-06-01T08:13:44+00:00",
+  "actualitzat": "2026-12-02T16:44:33+00:00",
   "municipis": {
    "17022": {
-    "n": 191,
-    "kw": 1362.9,
+    "n": 193,
+    "kw": 9233,
     "tecnologia": [
      [
       "Fotovoltaica",
-      191
+      193
      ]
     ],
     "perAny": [
      [
       "2019",
       3,
-      14.9
+      59.0
      ],
      [
       "2020",
-      5,
-      21.0
+      4,
+      17.0
      ],
      [
       "2021",
       16,
-      75.3
+      587.0
      ],
      [
       "2022",
       41,
-      195.9
+      4659.0
      ],
      [
       "2023",
-      76,
-      575.3
+      75,
+      1787.0
      ],
      [
       "2024",
-      30,
-      309.9
+      29,
+      445.0
      ],
      [
       "2025",
       20,
-      170.7
+      1607.0
+     ],
+     [
+      "2026",
+      5,
+      72.0
      ]
     ],
     "darreres": [
      {
+      "data": "2026-03-28",
+      "kw": 45,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-03-07",
+      "kw": 5,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-02-21",
+      "kw": 8,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-02-04",
+      "kw": 8,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-01-10",
+      "kw": 6,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
       "data": "2025-12-13",
-      "kw": 6.3,
+      "kw": 63,
       "tecnologia": "Fotovoltaica"
      },
      {
@@ -217,48 +247,23 @@
      },
      {
       "data": "2025-11-15",
-      "kw": 5.75,
+      "kw": 575,
       "tecnologia": "Fotovoltaica"
      },
      {
       "data": "2025-11-13",
       "kw": 6,
       "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-11-04",
-      "kw": 6,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-10-28",
-      "kw": 10,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-10-14",
-      "kw": 5,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-10-08",
-      "kw": 25,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-10-05",
-      "kw": 8,
-      "tecnologia": "Fotovoltaica"
      }
     ]
    },
    "17057": {
-    "n": 87,
-    "kw": 1923.5,
+    "n": 89,
+    "kw": 47592,
     "tecnologia": [
      [
       "Fotovoltaica",
-      87
+      89
      ]
     ],
     "perAny": [
@@ -270,35 +275,55 @@
      [
       "2020",
       5,
-      17.6
+      50.0
      ],
      [
       "2021",
-      8,
-      58.4
+      7,
+      466.0
      ],
      [
       "2022",
       17,
-      97.5
+      6161.0
      ],
      [
       "2023",
       36,
-      1024.4
+      9210.0
      ],
      [
       "2024",
       13,
-      568.0
+      31356.0
      ],
      [
       "2025",
       7,
-      152.5
+      229.0
+     ],
+     [
+      "2026",
+      3,
+      115.0
      ]
     ],
     "darreres": [
+     {
+      "data": "2026-04-30",
+      "kw": 100,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-02-10",
+      "kw": 10,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-02-09",
+      "kw": 5,
+      "tecnologia": "Fotovoltaica"
+     },
      {
       "data": "2025-12-07",
       "kw": 6,
@@ -306,7 +331,7 @@
      },
      {
       "data": "2025-12-07",
-      "kw": 8.5,
+      "kw": 85,
       "tecnologia": "Fotovoltaica"
      },
      {
@@ -333,31 +358,16 @@
       "data": "2025-02-08",
       "kw": 25,
       "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2024-10-08",
-      "kw": 6,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2024-08-18",
-      "kw": 8,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2024-08-05",
-      "kw": 3.8,
-      "tecnologia": "Fotovoltaica"
      }
     ]
    },
    "17902": {
-    "n": 105,
-    "kw": 1196.3,
+    "n": 109,
+    "kw": 14435,
     "tecnologia": [
      [
       "Fotovoltaica",
-      105
+      109
      ]
     ],
     "perAny": [
@@ -369,7 +379,7 @@
      [
       "2019",
       2,
-      7.5
+      30.0
      ],
      [
       "2020",
@@ -379,30 +389,55 @@
      [
       "2021",
       13,
-      93.0
+      827.0
      ],
      [
       "2022",
       22,
-      241.5
+      2496.0
      ],
      [
       "2023",
       35,
-      304.4
+      8729.0
      ],
      [
       "2024",
       20,
-      388.6
+      2068.0
      ],
      [
       "2025",
       9,
-      88.2
+      171.0
+     ],
+     [
+      "2026",
+      4,
+      41.0
      ]
     ],
     "darreres": [
+     {
+      "data": "2026-04-13",
+      "kw": 6,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-04-05",
+      "kw": 10,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-03-18",
+      "kw": 10,
+      "tecnologia": "Fotovoltaica"
+     },
+     {
+      "data": "2026-03-14",
+      "kw": 15,
+      "tecnologia": "Fotovoltaica"
+     },
      {
       "data": "2025-11-11",
       "kw": 10,
@@ -432,32 +467,12 @@
       "data": "2025-03-03",
       "kw": 5,
       "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-02-09",
-      "kw": 3,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-01-27",
-      "kw": 9.2,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2025-01-26",
-      "kw": 8,
-      "tecnologia": "Fotovoltaica"
-     },
-     {
-      "data": "2024-12-24",
-      "kw": 2.4,
-      "tecnologia": "Fotovoltaica"
      }
     ]
    },
    "17901": {
     "n": 95,
-    "kw": 726.7,
+    "kw": 14395,
     "tecnologia": [
      [
       "Fotovoltaica",
@@ -473,32 +488,32 @@
      [
       "2020",
       4,
-      18.1
+      91.0
      ],
      [
       "2021",
       11,
-      73.0
+      1574.0
      ],
      [
       "2022",
       23,
-      180.6
+      4708.0
      ],
      [
       "2023",
       34,
-      217.6
+      7194.0
      ],
      [
       "2024",
       16,
-      196.9
+      756.0
      ],
      [
       "2025",
       6,
-      35.5
+      67.0
      ]
     ],
     "darreres": [
@@ -529,7 +544,7 @@
      },
      {
       "data": "2025-01-21",
-      "kw": 3.5,
+      "kw": 35,
       "tecnologia": "Fotovoltaica"
      },
      {
@@ -556,7 +571,7 @@
    },
    "17205": {
     "n": 16,
-    "kw": 112.4,
+    "kw": 260,
     "tecnologia": [
      [
       "Fotovoltaica",
@@ -572,12 +587,12 @@
      [
       "2022",
       7,
-      56.8
+      172.0
      ],
      [
       "2023",
       3,
-      9.6
+      42.0
      ],
      [
       "2024",
@@ -603,7 +618,7 @@
      },
      {
       "data": "2023-10-16",
-      "kw": 3.6,
+      "kw": 36,
       "tecnologia": "Fotovoltaica"
      },
      {
