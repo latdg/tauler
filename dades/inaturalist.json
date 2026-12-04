@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-03T03:58:00+00:00",
+ "actualitzat": "2026-12-04T05:20:11+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -825,13 +825,13 @@
   },
   "17902": {
    "nom": "Forallac",
-   "observacions": 195,
-   "especies": 123,
-   "observadors": 35,
+   "observacions": 196,
+   "especies": 124,
+   "observadors": 36,
    "grups": [
     [
      "🌿 Plantes",
-     149
+     150
     ],
     [
      "🦋 Insectes",
@@ -1007,6 +1007,21 @@
     }
    ],
    "recents": [
+    {
+     "id": 418387100,
+     "data": "2026-12-03",
+     "url": "https://www.inaturalist.org/observations/418387100",
+     "nom": "Col mediterrània",
+     "cientific": "Brassica fruticulosa",
+     "rang": "species",
+     "grup": "🌿 Plantes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/770839890/small.jpg",
+     "autor": "robertab01",
+     "lloc": "Disseminat Afueras-Vul, Vulpellac, Fonteta i Peratallada, Girona, ES",
+     "qualitat": "needs_id",
+     "amenacada": false,
+     "introduida": false
+    },
     {
      "id": 417458887,
      "data": "2026-11-28",
@@ -1591,21 +1606,6 @@
      "qualitat": "needs_id",
      "amenacada": false,
      "introduida": false
-    },
-    {
-     "id": 389090608,
-     "data": "2026-08-07",
-     "url": "https://www.inaturalist.org/observations/389090608",
-     "nom": "blet gros",
-     "cientific": "Amaranthus retroflexus",
-     "rang": "species",
-     "grup": "🌿 Plantes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/712669632/small.jpg",
-     "autor": "ACC S",
-     "lloc": "Carrer de Santa Basilisa, Vulpellac, Fonteta i Peratallada, Girona, ES",
-     "qualitat": "needs_id",
-     "amenacada": false,
-     "introduida": true
     }
    ]
   },
