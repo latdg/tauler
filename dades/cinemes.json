@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-06T00:17:57+00:00",
+ "generat": "2026-12-06T15:50:38+00:00",
  "ambTmdb": true,
  "errors": [
   "Odeón Girona (Salt)"
@@ -294,7 +294,7 @@
     }
    ],
    "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11254",
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11010",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11010"
    },
    "nota": 0,
@@ -849,68 +849,10 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11013",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11013"
    },
-   "nota": 7.1,
-   "vots": 25,
+   "nota": 6.869,
+   "vots": 42,
    "plataformes": [],
    "plataformesUrl": ""
-  },
-  {
-   "key": "spider man brand new day",
-   "titol": "Spider-Man: Un nou dia",
-   "titolFont": "Spider-man: Brand New Day",
-   "sinopsi": "(Versió especial amb contingut adicional) \n\nHan passat quatre anys des dels esdeveniments de No Way Home, i Peter Parker ara és un adult que viu completament només, ha desaparegut voluntàriament de les vides i records dels qui mestressa. Combatent el crim en una Nova York que ja no coneix el seu nom, s'ha dedicat per complet a protegir la seva ciutat (un Spider-Man a temps complet) , però a mesura que augmenten les exigències sobre ell, la pressió desencadena una evolució física que amenaça la seva existència, al mateix temps que un estrany nou patró de crims dona lloc a una de les amenaces més poderoses a les quals s'ha enfrontat.",
-   "durada": "152",
-   "genere": "Acció",
-   "edat": "12 anys",
-   "director": "Destin Cretton",
-   "actors": "Tom Holland, Zendaya, Jacob Batalon, Sadie Sink",
-   "estrena": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-06",
-     "hora": "16:00",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-07",
-     "hora": "16:00",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-08",
-     "hora": "16:00",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-09",
-     "hora": "16:00",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-10",
-     "hora": "16:00",
-     "format": "4D",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11239"
-   },
-   "nota": 8.4,
-   "vots": 7342,
-   "plataformes": [],
-   "plataformesUrl": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=ES"
   },
   {
    "key": "ahora los suegros son ellos",
@@ -1275,8 +1217,8 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11143",
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 7.197,
-   "vots": 89,
+   "nota": 7.0,
+   "vots": 109,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2210,8 +2152,8 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10874",
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 7.7,
-   "vots": 573,
+   "nota": 7.639,
+   "vots": 610,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2368,8 +2310,8 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10728",
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 7.49,
-   "vots": 259,
+   "nota": 7.518,
+   "vots": 272,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2462,8 +2404,8 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10509",
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 7.94,
-   "vots": 1404,
+   "nota": 7.921,
+   "vots": 1426,
    "plataformes": [],
    "plataformesUrl": "https://www.themoviedb.org/movie/1263337-heart-of-the-beast/watch?locale=ES"
   },
@@ -2689,8 +2631,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11256",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11256"
    },
-   "nota": 8.022,
-   "vots": 67,
+   "nota": 8.057,
+   "vots": 70,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2867,8 +2809,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11260",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11260"
    },
-   "nota": 7.0,
-   "vots": 93,
+   "nota": 6.975,
+   "vots": 99,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3047,65 +2989,7 @@
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
    "nota": 7.8,
-   "vots": 289,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "momonsters la pelicula de navidad",
-   "titol": "Momonsters. La pel·lícula de Nadal",
-   "titolFont": "Momonsters. La película de navidad",
-   "sinopsi": "Els Momonsters coneixeran a Papà Noel! Els ha convidat a Lapònia perquè presenciïn la creació de nous Momonsters, però alguna cosa surt malament i, en comptes de ser els millors amics dels nens, els nous Momonsters es converteixen en els pitjors amics dels nens i, després de capturar a Papà Noel, planegen acabar amb Nadal. Haha, Hehe, Hihi, Hoho i Huhu aconsegueixen escapar i emprenen un perillós camí per a trobar El Primer Arbre de Nadal, la seva única possibilitat de rescatar a Papà Noel i salvar Nadal.",
-   "durada": "70",
-   "genere": "Animació",
-   "edat": "Apta",
-   "director": "Javier Martínez i Christian Garnez",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-06",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-07",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-08",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-09",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-10",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11259"
-   },
-   "nota": 0,
-   "vots": 0,
+   "vots": 293,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3219,8 +3103,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11236",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11236"
    },
-   "nota": 7.042,
-   "vots": 153,
+   "nota": 7.022,
+   "vots": 156,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3314,64 +3198,6 @@
    },
    "nota": 7.444,
    "vots": 9,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "wild horse nine",
-   "titol": "Wild Horse Nine",
-   "titolFont": "Wild Horse Nine",
-   "sinopsi": "Poc abans del cop d'estat xilè de 1973, els agents de la CIA Chris i Lee són enviats des de Santiago a l'Illa de Pasqua pel seu cap d'oficina, MJ. Entre les emblemàtiques estàtues de l'illa, i mentre els veterans companys s'enfronten als seus foscos passats i a les conspiracions del present, el nou vincle de Chris amb dos estudiants rebels amenaça amb donar un gir inesperat al viatge de tots a aquest remot paradís.",
-   "durada": "116",
-   "genere": "Acció",
-   "edat": "16 anys",
-   "director": "McDonagh Martin",
-   "actors": "John Malkovich, Steve Buscemi, Sam Rockwell, Mariana di Girolamo",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-06",
-     "hora": "15:45",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-07",
-     "hora": "15:45",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-08",
-     "hora": "15:45",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-09",
-     "hora": "15:45",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-10",
-     "hora": "15:45",
-     "format": "Versió VOSE",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11150"
-   },
-   "nota": 7.912,
-   "vots": 379,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3470,48 +3296,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "wildwood el bosque salvaje",
-   "titol": "Wildwood: El bosc salvatge",
-   "titolFont": "Wildwood: El bosque salvaje",
-   "sinopsi": "Una bandada de corbs s’endú el germà petit de la Prue. Per trobar-lo, ella i en Curtis, un company d’escola, travessen el límit d’un bosc de Portland que",
-   "durada": "130",
-   "genere": "Animació, Aventures, Fantàstic",
-   "edat": "",
-   "director": "Travis Knight",
-   "actors": "Peyton Elizabeth Lee (veu), Jacob Tremblay (veu), Carey Mulligan (veu), Mahershala Ali (veu), Awkwafina (veu)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/3AxfnEViGaVspgifEag5au5bVJc.jpg",
-   "web": "https://cinemamontgri.cat/wildwood-el-bosque-salvaje/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-06",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-07",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-08",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.457,
-   "vots": 349,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "sentido y sensibilidad",
    "titol": "Sentit i sensibilitat",
    "titolFont": "Sentido y sensibilidad",
@@ -3534,8 +3318,8 @@
     }
    ],
    "entrades": {},
-   "nota": 7.229,
-   "vots": 194,
+   "nota": 7.221,
+   "vots": 197,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3641,7 +3425,7 @@
    "entrades": {
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 6.25,
+   "nota": 6.2,
    "vots": 2,
    "plataformes": [],
    "plataformesUrl": ""
@@ -3697,8 +3481,8 @@
     }
    ],
    "entrades": {},
-   "nota": 7.3,
-   "vots": 264,
+   "nota": 7.242,
+   "vots": 266,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3745,43 +3529,17 @@
    "plataformesUrl": ""
   },
   {
-   "key": "concierto de navidad de andre rieu 2026 let it snow",
-   "titol": "Concert de Nadal de André Rieu 2026: \"Let It Snow\"",
-   "titolFont": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\"",
-   "sinopsi": "Aquestes festes, celebra l'època més maravillosa de l'any a la gran pantalla amb el Conciert de Nadal d'André Rieu 2026: «Let It Snow».\nAquest conmovedor i espectacular esdeveniment festiu, ple de clàssics nadalencs, vals encantadors i sorpreses màgiques et farà somriure després de l'últim bis.\nAcompanyat per la seva mundialment famosa Johann Strauss Orchestra, uns sopranos\nexcepcionals i un potent cor masculí de 120 veu, André dona vida a l'esperit del\nNadal en un esdeveniment musical inolvidable. Ple de música, riures i alegria nadalenca,\naquest concert és perfecte per a tota la familia.\nTant si estàs rodejat de neu com si simplement somies amb ella, viu la magia del Nadal a la gran pantalla amb els teus estimats. Posa el colofó final al teu any amb «Let\nIt Snow» ¡només als cinemes!",
-   "durada": "180",
-   "genere": "Concert",
-   "edat": "Apta",
-   "director": "André Rieu",
-   "actors": "André Rieu, Johann Strauss Orchestra",
-   "estrena": "",
-   "poster": "dades/cinemes/concierto-de-navidad-de-andre-rieu-2026-let-it-snow-61b9d05f.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-06",
-     "hora": "16:00",
-     "format": "Versió VOSE",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11164"
-   }
-  },
-  {
    "key": "spider man brand new brand new day",
-   "titol": "Spider-Man: Brand new brand new day",
+   "titol": "Spider-Man: Brand New Brand New Day",
    "titolFont": "Spider-Man: Brand new brand new day",
    "sinopsi": "",
    "durada": "154",
    "genere": "Acció",
    "edat": "Pendent de qualificació",
-   "director": "",
+   "director": "Destin Daniel Cretton",
    "actors": "",
    "estrena": "",
-   "poster": "https://cdn.odeonmulticines.com/show-posters/es/ps_12274_anticipada.jpg?width=500",
+   "poster": "https://image.tmdb.org/t/p/w342/tRm9ElGZ7XD0mfBYhqjEzkWxyQw.jpg",
    "web": "https://odeonmulticines.com/odeon-girona",
    "sessions": [
     {
@@ -3822,7 +3580,11 @@
    ],
    "entrades": {
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
-   }
+   },
+   "nota": 10.0,
+   "vots": 2,
+   "plataformes": [],
+   "plataformesUrl": ""
   },
   {
    "key": "dune",
@@ -3863,6 +3625,215 @@
    "entrades": {
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    }
+  },
+  {
+   "key": "spider man brand new day",
+   "titol": "Spider-Man: Un nou dia",
+   "titolFont": "Spider-man: Brand New Day",
+   "sinopsi": "(Versió especial amb contingut adicional) \n\nHan passat quatre anys des dels esdeveniments de No Way Home, i Peter Parker ara és un adult que viu completament només, ha desaparegut voluntàriament de les vides i records dels qui mestressa. Combatent el crim en una Nova York que ja no coneix el seu nom, s'ha dedicat per complet a protegir la seva ciutat (un Spider-Man a temps complet) , però a mesura que augmenten les exigències sobre ell, la pressió desencadena una evolució física que amenaça la seva existència, al mateix temps que un estrany nou patró de crims dona lloc a una de les amenaces més poderoses a les quals s'ha enfrontat.",
+   "durada": "152",
+   "genere": "Acció",
+   "edat": "12 anys",
+   "director": "Destin Cretton",
+   "actors": "Tom Holland, Zendaya, Jacob Batalon, Sadie Sink",
+   "estrena": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-06",
+     "hora": "16:00",
+     "format": "4D",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-07",
+     "hora": "16:00",
+     "format": "4D",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-08",
+     "hora": "16:00",
+     "format": "4D",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-09",
+     "hora": "16:00",
+     "format": "4D",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-10",
+     "hora": "16:00",
+     "format": "4D",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11239"
+   },
+   "nota": 8.4,
+   "vots": 7378,
+   "plataformes": [],
+   "plataformesUrl": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=ES"
+  },
+  {
+   "key": "momonsters la pelicula de navidad",
+   "titol": "Momonsters. La pel·lícula de Nadal",
+   "titolFont": "Momonsters. La película de navidad",
+   "sinopsi": "Els Momonsters coneixeran a Papà Noel! Els ha convidat a Lapònia perquè presenciïn la creació de nous Momonsters, però alguna cosa surt malament i, en comptes de ser els millors amics dels nens, els nous Momonsters es converteixen en els pitjors amics dels nens i, després de capturar a Papà Noel, planegen acabar amb Nadal. Haha, Hehe, Hihi, Hoho i Huhu aconsegueixen escapar i emprenen un perillós camí per a trobar El Primer Arbre de Nadal, la seva única possibilitat de rescatar a Papà Noel i salvar Nadal.",
+   "durada": "70",
+   "genere": "Animació",
+   "edat": "Apta",
+   "director": "Javier Martínez i Christian Garnez",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-06",
+     "hora": "16:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-07",
+     "hora": "16:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-08",
+     "hora": "16:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-09",
+     "hora": "16:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-10",
+     "hora": "16:30",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11259"
+   },
+   "nota": 0,
+   "vots": 0,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "wild horse nine",
+   "titol": "Wild Horse Nine",
+   "titolFont": "Wild Horse Nine",
+   "sinopsi": "Poc abans del cop d'estat xilè de 1973, els agents de la CIA Chris i Lee són enviats des de Santiago a l'Illa de Pasqua pel seu cap d'oficina, MJ. Entre les emblemàtiques estàtues de l'illa, i mentre els veterans companys s'enfronten als seus foscos passats i a les conspiracions del present, el nou vincle de Chris amb dos estudiants rebels amenaça amb donar un gir inesperat al viatge de tots a aquest remot paradís.",
+   "durada": "116",
+   "genere": "Acció",
+   "edat": "16 anys",
+   "director": "McDonagh Martin",
+   "actors": "John Malkovich, Steve Buscemi, Sam Rockwell, Mariana di Girolamo",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-06",
+     "hora": "15:45",
+     "format": "Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-07",
+     "hora": "15:45",
+     "format": "Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-08",
+     "hora": "15:45",
+     "format": "Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-09",
+     "hora": "15:45",
+     "format": "Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-10",
+     "hora": "15:45",
+     "format": "Versió VOSE",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11150"
+   },
+   "nota": 7.908,
+   "vots": 386,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "wildwood el bosque salvaje",
+   "titol": "Wildwood: El bosc salvatge",
+   "titolFont": "Wildwood: El bosque salvaje",
+   "sinopsi": "Una bandada de corbs s’endú el germà petit de la Prue. Per trobar-lo, ella i en Curtis, un company d’escola, travessen el límit d’un bosc de Portland que",
+   "durada": "130",
+   "genere": "Animació, Aventures, Fantàstic",
+   "edat": "",
+   "director": "Travis Knight",
+   "actors": "Peyton Elizabeth Lee (veu), Jacob Tremblay (veu), Carey Mulligan (veu), Mahershala Ali (veu), Awkwafina (veu)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/3AxfnEViGaVspgifEag5au5bVJc.jpg",
+   "web": "https://cinemamontgri.cat/wildwood-el-bosque-salvaje/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-07",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-08",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 8.455,
+   "vots": 353,
+   "plataformes": [],
+   "plataformesUrl": ""
   },
   {
    "key": "1a sessio premis foc",
@@ -4891,8 +4862,8 @@
     }
    ],
    "entrades": {},
-   "nota": 8.2,
-   "vots": 64,
+   "nota": 8.185,
+   "vots": 65,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4944,7 +4915,7 @@
    ],
    "entrades": {},
    "nota": 6.99,
-   "vots": 5468,
+   "vots": 5470,
    "plataformes": [
     "Disney+"
    ],
