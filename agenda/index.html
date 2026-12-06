@@ -92,7 +92,7 @@ section{background:var(--targeta);border:1px solid var(--linia);border-radius:12
       <div class="camps">
         <label>Data <input type="date" id="fData" required></label>
         <label>Hora (si en té) <input type="time" id="fHora"></label>
-        <label>Municipi o nucli <input type="text" id="fMun" list="municipis" placeholder="La Bisbal, Corçà, Monells…"></label>
+        <label>Municipi o nucli <input type="text" id="fMun" list="municipis" placeholder="La Bisbal, Corçà, Monells, Ullastret…"></label>
       </div>
       <label class="font" for="fText" style="display:block;margin:0 0 4px">Activitat</label>
       <!-- 31.10.2026: el mateix editor senzill de les notícies del guió -->
@@ -125,10 +125,11 @@ section{background:var(--targeta);border:1px solid var(--linia);border-radius:12
   </section>
 </main>
 <datalist id="municipis">
+  <!-- 06.12.2026: Ullastret puja amb els municipis (abans era l'últim, darrere dels nuclis) -->
   <option value="La Bisbal"><option value="Corçà"><option value="Forallac">
-  <option value="Cruïlles"><option value="Monells"><option value="Sant Sadurní de l'Heura"><option value="Vulpellac">
-  <option value="Peratallada"><option value="Canapost"><option value="Sant Climent de Peralta"><option value="Casavells">
-  <option value="Cassà de Pelràs"><option value="Fonteta"><option value="Ullastret">
+  <option value="Cruïlles"><option value="Monells"><option value="Sant Sadurní de l'Heura"><option value="Ullastret">
+  <option value="Vulpellac"><option value="Peratallada"><option value="Canapost"><option value="Sant Climent de Peralta">
+  <option value="Casavells"><option value="Cassà de Pelràs"><option value="Fonteta">
 </datalist>
 <script>
 const FONT = "https://raw.githubusercontent.com/latdg/tauler/main/dades/agenda.json";
