@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-06T13:40:15+00:00",
+ "actualitzat": "2026-12-07T15:40:08+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -2021,13 +2021,13 @@
   },
   "17901": {
    "nom": "Cruïlles, Monells i Sant Sadurní de l'Heura",
-   "observacions": 241,
+   "observacions": 242,
    "especies": 179,
-   "observadors": 30,
+   "observadors": 31,
    "grups": [
     [
      "🦋 Insectes",
-     101
+     102
     ],
     [
      "🌿 Plantes",
@@ -2085,7 +2085,7 @@
      "cientific": "Vanessa cardui",
      "nom": "Migradora dels cards",
      "grup": "🦋 Insectes",
-     "n": 3
+     "n": 4
     },
     {
      "cientific": "Salamandra salamandra",
@@ -2286,6 +2286,21 @@
     }
    ],
    "recents": [
+    {
+     "id": 418924382,
+     "data": "2026-12-06",
+     "url": "https://www.inaturalist.org/observations/418924382",
+     "nom": "Migradora dels cards",
+     "cientific": "Vanessa cardui",
+     "rang": "species",
+     "grup": "🦋 Insectes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/771923516/small.jpg",
+     "autor": "carles cortada",
+     "lloc": "Cruïlles, Monells i Sant Sadurní de l'Heura, Girona, ES",
+     "qualitat": "research",
+     "amenacada": false,
+     "introduida": false
+    },
     {
      "id": 417416519,
      "data": "2026-11-28",
@@ -2500,9 +2515,9 @@
      "id": 403529357,
      "data": "2026-09-25",
      "url": "https://www.inaturalist.org/observations/403529357",
-     "nom": "Serp de collaret",
-     "cientific": "Natrix astreptophora",
-     "rang": "species",
+     "nom": "",
+     "cientific": "Natrix astreptophora astreptophora",
+     "rang": "subspecies",
      "grup": "🦎 Rèptils",
      "foto": "https://static.inaturalist.org/photos/740920548/small.jpg",
      "autor": "Laura Justicia",
@@ -2870,21 +2885,6 @@
      "qualitat": "research",
      "amenacada": false,
      "introduida": true
-    },
-    {
-     "id": 375792050,
-     "data": "2026-06-26",
-     "url": "https://www.inaturalist.org/observations/375792050",
-     "nom": "Llagost de sella",
-     "cientific": "Uromenus rugosicollis",
-     "rang": "species",
-     "grup": "🦋 Insectes",
-     "foto": "https://static.inaturalist.org/photos/687038974/small.jpg",
-     "autor": "Laura Justicia",
-     "lloc": "Monells (Dir. la Bisbal), 17121 Monells, Girona, España",
-     "qualitat": "research",
-     "amenacada": false,
-     "introduida": false
     }
    ]
   },
