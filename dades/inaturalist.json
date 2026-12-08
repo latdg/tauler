@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-07T15:40:08+00:00",
+ "actualitzat": "2026-12-08T15:39:52+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -2890,13 +2890,13 @@
   },
   "17205": {
    "nom": "Ullastret",
-   "observacions": 57,
-   "especies": 44,
-   "observadors": 18,
+   "observacions": 53,
+   "especies": 41,
+   "observadors": 17,
    "grups": [
     [
      "🌿 Plantes",
-     45
+     41
     ],
     [
      "🦋 Insectes",
@@ -2953,12 +2953,6 @@
      "n": 2
     },
     {
-     "cientific": "Heliotropium arborescens",
-     "nom": "",
-     "grup": "🌿 Plantes",
-     "n": 2
-    },
-    {
      "cientific": "Bellis sylvestris",
      "nom": "margalida",
      "grup": "🌿 Plantes",
@@ -2985,6 +2979,12 @@
     {
      "cientific": "Papaver rhoeas",
      "nom": "Rosella",
+     "grup": "🌿 Plantes",
+     "n": 1
+    },
+    {
+     "cientific": "Silybum marianum",
+     "nom": "Card marià",
      "grup": "🌿 Plantes",
      "n": 1
     }
