@@ -1,7 +1,7 @@
 {
- "generat": "2026-11-10T13:35:47+00:00",
- "versioCelda": "sitios@2026-11-07T23:30:01Z",
- "dataCelda": "2026-11-07T23:30:01.000Z",
+ "generat": "2026-12-10T21:00:13+00:00",
+ "versioCelda": "sitios@2026-12-05T20:47:46Z",
+ "dataCelda": "2026-12-05T20:47:46.000Z",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -63,11 +63,161 @@
  },
  "emplacaments": [
   {
-   "clau": "movistar-1700349",
-   "lat": 41.962037,
-   "lon": 3.036311,
+   "clau": "movistar-1700923",
+   "lat": 41.971348,
+   "lon": 3.03145,
    "mun": "17022",
-   "adreca": "CL AIGUETA, L 1(-) N2-11 TORRE BISBAL, S/N. BISBAL DEMPORDÀ (LA), GIRONA",
+   "adreca": "CL LAigüeta, 244. BISBAL DEMPORDÀ (LA), GIRONA",
+   "estat": "verificado",
+   "operadors": [
+    {
+     "op": "movistar",
+     "mhz": [
+      1800,
+      2100
+     ],
+     "senseLlegir": false,
+     "mesures": [
+      {
+       "m": 51,
+       "az": 65,
+       "uw": 0.06112
+      },
+      {
+       "m": 75,
+       "az": 100,
+       "uw": 0.03631
+      },
+      {
+       "m": 90,
+       "az": 120,
+       "uw": 0.02231
+      },
+      {
+       "m": 80,
+       "az": 140,
+       "uw": 0.0383
+      },
+      {
+       "m": 60,
+       "az": 180,
+       "uw": 0.04244
+      },
+      {
+       "m": 60,
+       "az": 220,
+       "uw": 0.05371
+      }
+     ],
+     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700923&codEmplazamiento=TELEFONICA%20MOVILES%20ESPA%C3%91A%2C%20S.A.U.%20-%201700923"
+    }
+   ],
+   "enllac": "https://celda.elies.site/?emplazamiento=movistar-1700923&provincia=17"
+  },
+  {
+   "clau": "digi-1700045",
+   "lat": 41.961338,
+   "lon": 3.040069,
+   "mun": "17022",
+   "adreca": "CL SOLIDARITAT, 33. BISBAL DEMPORDÀ (LA), GIRONA",
+   "estat": "verificado",
+   "operadors": [
+    {
+     "op": "digi",
+     "mhz": [
+      1800,
+      2100
+     ],
+     "senseLlegir": false,
+     "mesures": [
+      {
+       "m": 53,
+       "az": 78,
+       "uw": 0.22942
+      },
+      {
+       "m": 32,
+       "az": 93,
+       "uw": 0.69614
+      },
+      {
+       "m": 47,
+       "az": 137,
+       "uw": 0.49786
+      },
+      {
+       "m": 13,
+       "az": 208,
+       "uw": 0.86901
+      },
+      {
+       "m": 47,
+       "az": 282,
+       "uw": 0.3508
+      },
+      {
+       "m": 40,
+       "az": 328,
+       "uw": 0.24446
+      }
+     ],
+     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700045&codEmplazamiento=DS%20MOBILE%20NETWORKS%2C%20S.L.%20-%201700045"
+    },
+    {
+     "op": "movistar",
+     "mhz": [
+      700,
+      800,
+      900,
+      1800,
+      2100,
+      2600,
+      3500
+     ],
+     "senseLlegir": false,
+     "mesures": [
+      {
+       "m": 53,
+       "az": 78,
+       "uw": 0.22942
+      },
+      {
+       "m": 32,
+       "az": 93,
+       "uw": 0.69614
+      },
+      {
+       "m": 47,
+       "az": 137,
+       "uw": 0.49786
+      },
+      {
+       "m": 13,
+       "az": 208,
+       "uw": 0.86901
+      },
+      {
+       "m": 47,
+       "az": 282,
+       "uw": 0.3508
+      },
+      {
+       "m": 40,
+       "az": 328,
+       "uw": 0.24446
+      }
+     ],
+     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700045&codEmplazamiento=TELEFONICA%20MOVILES%20ESPA%C3%91A%2C%20S.A.U.%20-%201700045"
+    }
+   ],
+   "enllac": "https://celda.elies.site/?emplazamiento=digi-1700045&provincia=17"
+  },
+  {
+   "clau": "movistar-1700349",
+   "lat": 41.961995,
+   "lon": 3.036302,
+   "mun": "17022",
+   "adreca": "JR PAU CASALS, 9. BISBAL DEMPORDÀ (LA), GIRONA",
    "estat": "verificado",
    "operadors": [
     {
@@ -239,156 +389,6 @@
     }
    ],
    "enllac": "https://celda.elies.site/?emplazamiento=movistar-1700349&provincia=17"
-  },
-  {
-   "clau": "movistar-1700923",
-   "lat": 41.971348,
-   "lon": 3.03145,
-   "mun": "17022",
-   "adreca": "CL LAigüeta, 244. BISBAL DEMPORDÀ (LA), GIRONA",
-   "estat": "verificado",
-   "operadors": [
-    {
-     "op": "movistar",
-     "mhz": [
-      1800,
-      2100
-     ],
-     "senseLlegir": false,
-     "mesures": [
-      {
-       "m": 51,
-       "az": 65,
-       "uw": 0.06112
-      },
-      {
-       "m": 75,
-       "az": 100,
-       "uw": 0.03631
-      },
-      {
-       "m": 90,
-       "az": 120,
-       "uw": 0.02231
-      },
-      {
-       "m": 80,
-       "az": 140,
-       "uw": 0.0383
-      },
-      {
-       "m": 60,
-       "az": 180,
-       "uw": 0.04244
-      },
-      {
-       "m": 60,
-       "az": 220,
-       "uw": 0.05371
-      }
-     ],
-     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700923&codEmplazamiento=TELEFONICA%20MOVILES%20ESPA%C3%91A%2C%20S.A.U.%20-%201700923"
-    }
-   ],
-   "enllac": "https://celda.elies.site/?emplazamiento=movistar-1700923&provincia=17"
-  },
-  {
-   "clau": "digi-1700045",
-   "lat": 41.961338,
-   "lon": 3.040069,
-   "mun": "17022",
-   "adreca": "CL SOLIDARITAT, 33. BISBAL DEMPORDÀ (LA), GIRONA",
-   "estat": "verificado",
-   "operadors": [
-    {
-     "op": "digi",
-     "mhz": [
-      1800,
-      2100
-     ],
-     "senseLlegir": false,
-     "mesures": [
-      {
-       "m": 53,
-       "az": 78,
-       "uw": 0.22942
-      },
-      {
-       "m": 32,
-       "az": 93,
-       "uw": 0.69614
-      },
-      {
-       "m": 47,
-       "az": 137,
-       "uw": 0.49786
-      },
-      {
-       "m": 13,
-       "az": 208,
-       "uw": 0.86901
-      },
-      {
-       "m": 47,
-       "az": 282,
-       "uw": 0.3508
-      },
-      {
-       "m": 40,
-       "az": 328,
-       "uw": 0.24446
-      }
-     ],
-     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700045&codEmplazamiento=DS%20MOBILE%20NETWORKS%2C%20S.L.%20-%201700045"
-    },
-    {
-     "op": "movistar",
-     "mhz": [
-      700,
-      800,
-      900,
-      1800,
-      2100,
-      2600,
-      3500
-     ],
-     "senseLlegir": false,
-     "mesures": [
-      {
-       "m": 53,
-       "az": 78,
-       "uw": 0.22942
-      },
-      {
-       "m": 32,
-       "az": 93,
-       "uw": 0.69614
-      },
-      {
-       "m": 47,
-       "az": 137,
-       "uw": 0.49786
-      },
-      {
-       "m": 13,
-       "az": 208,
-       "uw": 0.86901
-      },
-      {
-       "m": 47,
-       "az": 282,
-       "uw": 0.3508
-      },
-      {
-       "m": 40,
-       "az": 328,
-       "uw": 0.24446
-      }
-     ],
-     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700045&codEmplazamiento=TELEFONICA%20MOVILES%20ESPA%C3%91A%2C%20S.A.U.%20-%201700045"
-    }
-   ],
-   "enllac": "https://celda.elies.site/?emplazamiento=digi-1700045&provincia=17"
   },
   {
    "clau": "movistar-1700394",
@@ -672,13 +672,54 @@
    "enllac": "https://celda.elies.site/?emplazamiento=orange-CATR5763A&provincia=17"
   },
   {
-   "clau": "orange-CATR5756A",
-   "lat": 41.99395,
-   "lon": 3.071225,
+   "clau": "movistar-1700367",
+   "lat": 41.993993,
+   "lon": 3.071157,
    "mun": "17205",
    "adreca": "CR GI-644, KM. 4,5. ULLASTRET, GIRONA",
    "estat": "verificado",
    "operadors": [
+    {
+     "op": "movistar",
+     "mhz": [
+      700,
+      800,
+      900,
+      1800,
+      2100,
+      2600,
+      3500
+     ],
+     "senseLlegir": false,
+     "mesures": [
+      {
+       "m": 27,
+       "az": 10,
+       "uw": 0.27597
+      },
+      {
+       "m": 19,
+       "az": 60,
+       "uw": 0.14921
+      },
+      {
+       "m": 36,
+       "az": 108,
+       "uw": 0.09549
+      },
+      {
+       "m": 22,
+       "az": 180,
+       "uw": 0.3094
+      },
+      {
+       "m": 15,
+       "az": 300,
+       "uw": 0.07735
+      }
+     ],
+     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700367&codEmplazamiento=TELEFONICA%20MOVILES%20ESPA%C3%91A%2C%20S.A.U.%20-%201700367"
+    },
     {
      "op": "orange",
      "mhz": [
@@ -752,58 +793,6 @@
       }
      ],
      "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=101491&codEmplazamiento=VODAFONE%20ESPA%C3%91A%2C%20S.A.%20-%20101491"
-    }
-   ],
-   "enllac": "https://celda.elies.site/?emplazamiento=orange-CATR5756A&provincia=17"
-  },
-  {
-   "clau": "movistar-1700367",
-   "lat": 41.99408,
-   "lon": 3.071022,
-   "mun": "17205",
-   "adreca": "VP Polígono 6 Parcela 102 GARRIGA, S/N. ULLASTRET, GIRONA",
-   "estat": "verificado",
-   "operadors": [
-    {
-     "op": "movistar",
-     "mhz": [
-      700,
-      800,
-      900,
-      1800,
-      2100,
-      2600,
-      3500
-     ],
-     "senseLlegir": false,
-     "mesures": [
-      {
-       "m": 27,
-       "az": 10,
-       "uw": 0.27597
-      },
-      {
-       "m": 19,
-       "az": 60,
-       "uw": 0.14921
-      },
-      {
-       "m": 36,
-       "az": 108,
-       "uw": 0.09549
-      },
-      {
-       "m": 22,
-       "az": 180,
-       "uw": 0.3094
-      },
-      {
-       "m": 15,
-       "az": 300,
-       "uw": 0.07735
-      }
-     ],
-     "registre": "https://geoportal.minetur.gob.es/VCTEL/detalleEstacion.do?emplazamiento=1700367&codEmplazamiento=TELEFONICA%20MOVILES%20ESPA%C3%91A%2C%20S.A.U.%20-%201700367"
     }
    ],
    "enllac": "https://celda.elies.site/?emplazamiento=movistar-1700367&provincia=17"
