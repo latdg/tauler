@@ -1,7 +1,20 @@
 {
- "actualitzat": "2026-12-12T14:20:12+00:00",
- "nota": "Telèfons d'interès de La TdG ampliada. Es mostren al públic els «revisat»; els «per revisar» només a l'editor (telefons/).",
+ "actualitzat": "2026-12-12T19:49:33.553Z",
+ "nota": "",
  "entrades": [
+  {
+   "id": "t057",
+   "mun": "17022",
+   "cat": "cultura",
+   "nom": "L'Aguait",
+   "tels": [],
+   "adreca": "Pl. Major",
+   "web": "https://laguait.cat",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
   {
    "id": "t001",
    "mun": "general",
@@ -14,7 +27,8 @@
    "web": "",
    "nota": "Gratuït, 24 hores.",
    "estat": "revisat",
-   "origen": "La TdG"
+   "origen": "La TdG",
+   "revisat": ""
   },
   {
    "id": "t002",
@@ -28,7 +42,8 @@
    "web": "",
    "nota": "Consultes de salut i urgències no greus, 24 hores.",
    "estat": "revisat",
-   "origen": "La TdG"
+   "origen": "La TdG",
+   "revisat": ""
   },
   {
    "id": "t003",
@@ -42,7 +57,8 @@
    "web": "",
    "nota": "Gratuït i confidencial, 24 hores. No deixa rastre a la factura.",
    "estat": "revisat",
-   "origen": "La TdG"
+   "origen": "La TdG",
+   "revisat": ""
   },
   {
    "id": "t004",
@@ -56,7 +72,8 @@
    "web": "",
    "nota": "Gratuït i confidencial, 24 hores.",
    "estat": "revisat",
-   "origen": "La TdG"
+   "origen": "La TdG",
+   "revisat": ""
   },
   {
    "id": "t005",
@@ -70,7 +87,8 @@
    "web": "",
    "nota": "Atenció a infants i adolescents, gratuït, 24 hores.",
    "estat": "revisat",
-   "origen": "La TdG"
+   "origen": "La TdG",
+   "revisat": ""
   },
   {
    "id": "t006",
@@ -84,7 +102,8 @@
    "web": "",
    "nota": "",
    "estat": "revisat",
-   "origen": "La TdG"
+   "origen": "La TdG",
+   "revisat": ""
   },
   {
    "id": "t007",
@@ -94,11 +113,12 @@
    "tels": [
     "972541885"
    ],
-   "adreca": "Josep Irla, s/n",
+   "adreca": "Josep Irla, 43",
    "web": "http://www.gencat.net/mossos",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t008",
@@ -108,11 +128,12 @@
    "tels": [
     "972640292"
    ],
-   "adreca": "Peixateries, 1",
+   "adreca": "Peixateries, s/n",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t009",
@@ -125,8 +146,9 @@
    "adreca": "Tarongers, 12",
    "web": "http://www.baixemporda.cat",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t010",
@@ -139,8 +161,9 @@
    "adreca": "Avda. President Companys, 21",
    "web": "http://www.ruralcat.net",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t011",
@@ -154,7 +177,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t012",
@@ -168,7 +192,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t013",
@@ -182,7 +207,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t014",
@@ -196,7 +222,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t015",
@@ -210,7 +237,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t016",
@@ -224,7 +252,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t017",
@@ -238,7 +267,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t018",
@@ -252,7 +282,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t019",
@@ -266,7 +297,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t020",
@@ -280,7 +312,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t021",
@@ -294,7 +327,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t022",
@@ -304,11 +338,12 @@
    "tels": [
     "972640249"
    ],
-   "adreca": "Pau Casals, 9",
+   "adreca": "Josep Pla, 2 baixos",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t023",
@@ -322,7 +357,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t024",
@@ -336,7 +372,8 @@
    "web": "http://www.esceramicbisbal.net/",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t025",
@@ -349,8 +386,9 @@
    "adreca": "Marcel Ralló, 10",
    "web": "http://www.hosppal.es/index.php?pagina=3&cap=1",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t026",
@@ -364,7 +402,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t027",
@@ -378,7 +417,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t028",
@@ -392,7 +432,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t029",
@@ -402,11 +443,12 @@
    "tels": [
     "972761918"
    ],
-   "adreca": "",
+   "adreca": "c. Rectoria, 9",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t030",
@@ -414,13 +456,14 @@
    "cat": "salut",
    "nom": "Hospital de Palamós",
    "tels": [
-    "972600160"
+    "972600616"
    ],
-   "adreca": "Hospital, 36 (Palamós)",
+   "adreca": "Hospital, 17 (Palamós)",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t031",
@@ -434,7 +477,8 @@
    "web": "http://www.repsol.com/esp/productosyservicios/productosyservicios/butanopropanoenvasado/atencionalcliente/telefonosdeatencionalcliente/telefonosdeatencionalcliente.asp?PaginaID=533",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t032",
@@ -449,7 +493,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t033",
@@ -463,7 +508,8 @@
    "web": "http://www.sarfa.com/paginas/sarfa_portada.php",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t034",
@@ -477,7 +523,8 @@
    "web": "http://www.correos.es/dinamic/plantillas/home1.asp",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t035",
@@ -488,11 +535,12 @@
     "972642310",
     "972646806"
    ],
-   "adreca": "Camí vell de Corçà, s/n",
+   "adreca": "Paral·lel, 178-180",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t036",
@@ -506,7 +554,8 @@
    "web": "http://portal.gasnatural.com/servlet/ContentServer?gnpage=2-1-1¢ralassetname=2-1-7-2-0-0-0",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t037",
@@ -519,8 +568,9 @@
    "adreca": "Riera, 21",
    "web": "http://www.aiguesbaixemporda.cat/",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t038",
@@ -533,8 +583,9 @@
    "adreca": "Teatre Vell, 8",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t039",
@@ -544,11 +595,12 @@
    "tels": [
     "972640139"
    ],
-   "adreca": "Convent, s/n",
+   "adreca": "Convent, 55",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t040",
@@ -562,7 +614,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t041",
@@ -576,7 +629,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t042",
@@ -590,7 +644,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t043",
@@ -604,7 +659,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t044",
@@ -618,7 +674,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t045",
@@ -632,7 +689,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t046",
@@ -646,7 +704,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t047",
@@ -660,7 +719,8 @@
    "web": "http://site148.webhost4life.com/macatalunya/ullastret/",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t048",
@@ -670,11 +730,12 @@
    "tels": [
     "972642067"
    ],
-   "adreca": "Sis d'octubre de 1869",
+   "adreca": "Sis d'octubre de 1869, 99",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t049",
@@ -688,7 +749,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t050",
@@ -702,7 +764,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t051",
@@ -715,8 +778,9 @@
    "adreca": "Finca Camps i Armet s/núm (Can Geronès)",
    "web": "http://www.gavarres.cat",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t052",
@@ -730,7 +794,8 @@
    "web": "",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t053",
@@ -740,11 +805,12 @@
    "tels": [
     "972641601"
    ],
-   "adreca": "Morró, 37",
+   "adreca": "Mesures, 17",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t054",
@@ -758,7 +824,8 @@
    "web": "http://www.icconsum.org/default.aspx",
    "nota": "",
    "estat": "per revisar",
-   "origen": "totbisbal"
+   "origen": "totbisbal",
+   "revisat": ""
   },
   {
    "id": "t055",
@@ -768,11 +835,12 @@
    "tels": [
     "934174737"
    ],
-   "adreca": "",
-   "web": "http://www.ocuc.org/",
+   "adreca": "Carrer de Casp, 130, planta 2, despatx 3",
+   "web": "http://www.ocuc.cat",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   },
   {
    "id": "t056",
@@ -780,13 +848,15 @@
    "cat": "administracio",
    "nom": "Síndic de greuges",
    "tels": [
-    "900124124"
+    "900124124",
+    "933018075"
    ],
-   "adreca": "Josep Anselm Clavé, 31 · 08002 Barcelona",
+   "adreca": "Pg. de Lluís Companys, 7 · 08003 Barcelona",
    "web": "http://www.sindic.cat/cat/index.asp",
    "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal"
+   "estat": "revisat",
+   "origen": "totbisbal",
+   "revisat": "12.12.2026"
   }
  ]
 }
