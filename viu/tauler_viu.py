@@ -364,7 +364,14 @@ def incidencies():
     except Exception as e:
         print("Incidències viàries: no s'ha pogut llegir el DATEX2:", e)
         regs = []
-    for item in llegeix_rss(r.content):
+    items = llegeix_rss(r.content)
+    # 12.12.2026: el canal de tot Catalunya mai és buit. Si arriba sense cap element
+    # (o una pàgina d'error amb codi 200), és una fallada: es manté l'estat anterior
+    # en lloc de publicar «cap incidència».
+    if not items:
+        raise ValueError("el canal RSS de Trànsit ha arribat buit")
+    print(f"  incidències: {len(items)} al canal de Catalunya")
+    for item in items:
         # "CARRETERA | MUNICIPI | Sentit... | Punt km. X-Y | HH:MM"
         parts = [p.strip() for p in neteja_text(item["description"]).split("|")]
         parts += [""] * (5 - len(parts))
@@ -394,6 +401,18 @@ def incidencies():
             "inici": inici_incidencia(item.get("pubDate"), parts[4]),   # 02.11.2026
         })
     resultat = sense_duplicades(resultat)   # 09.11.2026
+    # 12.12.2026: si abans n'hi havia i ara de cop no en surt cap, no es dona per bo
+    # fins que fa una hora seguida que és així (les obres no s'acaben totes alhora).
+    global INCIDENCIES_BUIDES_DES
+    mem = llegeix(MEMORIA, {})
+    abans = (mem.get("blocs") or {}).get("incidencies") or []
+    des = (mem.get("moments") or {}).get("incidenciesBuides") or ""
+    if resultat or not abans:
+        INCIDENCIES_BUIDES_DES = ""
+    else:
+        INCIDENCIES_BUIDES_DES = des or ara().isoformat()
+        if (ara() - dt.datetime.fromisoformat(INCIDENCIES_BUIDES_DES)).total_seconds() < 3600:
+            raise ValueError("cap incidència de cop (abans n'hi havia): es manté l'estat anterior")
     # 02.11.2026: situa cada incidència al mapa amb el DATEX2 del mateix Servei Català
     # de Trànsit (al punt d'accés de la DGT), que dona els punts d'inici i de final.
     if resultat:
@@ -402,6 +421,9 @@ def incidencies():
         except Exception as e:
             print("Incidències viàries: no s'han pogut situar al mapa:", e)
     return resultat   # una llista buida també és una dada: «cap incidència»
+
+
+INCIDENCIES_BUIDES_DES = None   # 12.12.2026 (vegeu incidencies)
 
 
 SCT_GML_URL = "http://www.gencat.cat/transit/opendata/incidenciesGML.xml"
@@ -2831,17 +2853,32 @@ CAMERA_NO_DISPONIBLE = {
 }
 
 
+# 12.12.2026: Trànsit també posa un altre rètol («Servei no disponible. Disculpeu les
+# molèsties») que no era a la llista. Ara, a més, una imatge idèntica a la de la consulta
+# anterior (15 minuts abans) es considera un rètol fix: una càmera en directe no dona
+# mai dues imatges iguals. Els rètols trobats es guarden («fixes») i es reconeixen al moment.
 def cameres():
     import hashlib
-    resultat = {}
+    abans = (llegeix(MEMORIA, {}).get("blocs") or {}).get("cameres") or {}
+    hash_abans = abans.get("hash") or {}
+    fixes = list(abans.get("fixes") or [])
+    resultat, hashos = {}, {}
     for nom in CAMERES_TRANSIT:
         r = requests.get(CAMERA_URL.format(nom), headers=CAPCALERES, timeout=30)
         r.raise_for_status()   # si el servidor no respon, es manté l'estat anterior
+        h = hashlib.sha1(r.content).hexdigest()
+        hashos[nom] = h
+        if h == hash_abans.get(nom) and h not in fixes:
+            fixes.append(h)
+        # Només és activa si la imatge ha canviat respecte de la consulta anterior.
         activa = (r.headers.get("Content-Type", "").startswith("image/")
                   and len(r.content) > 2000
-                  and hashlib.sha1(r.content).hexdigest() not in CAMERA_NO_DISPONIBLE)
+                  and hash_abans.get(nom) is not None and h != hash_abans.get(nom)
+                  and h not in CAMERA_NO_DISPONIBLE and h not in fixes)
         resultat[nom] = activa
-        print(f"  càmera {nom}: {'activa' if activa else 'desconnectada'}")
+        print(f"  càmera {nom}: {'activa' if activa else 'sense senyal'}")
+    resultat["hash"] = hashos
+    resultat["fixes"] = fixes[-30:]
     return resultat
 
 
@@ -2940,6 +2977,8 @@ def calcula():
                     nous_moments["pollen_setmana"] = POLLEN_SETMANA
         except Exception as e:
             print(f"❌ {nom}: {e}", file=sys.stderr)
+        if nom == "incidencies" and INCIDENCIES_BUIDES_DES is not None:
+            nous_moments["incidenciesBuides"] = INCIDENCIES_BUIDES_DES   # 12.12.2026
     try:
         webs = blocs_webs()
         resultat.update(webs)
