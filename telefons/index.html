@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex, nofollow">
+<title>Telèfons d'interès</title>
+<!--
+  TELÈFONS D'INTERÈS — La TdG ampliada · 12.12.2026
+  Editor amb clau (la dels llamps, l'agenda i les necrològiques) dels telèfons que
+  es mantenen a mà (dades/telefons.json, Worker latdg-agenda, accions telefons-*).
+  La base ve de la informació d'interès de totbisbal: dades antigues, totes «per
+  revisar». A La TdG ampliada només surten les «revisat» i les oficials
+  (dades/telefons-oficials.json: ajuntaments i centres docents, que s'actualitzen soles).
+-->
+<style>
+:root{--fons:#f6f5f2;--targeta:#fff;--text:#1d1d1b;--suau:#6b6b66;--linia:#e3e1db;--accent:#b4462c;--verd:#2f7d4f}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--fons);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main{max-width:1100px;margin:0 auto;padding:0 16px}
+header{padding-top:24px}
+h1{margin:0;font-size:1.6rem}
+.capcalera{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.capcalera .acces{font-size:1.6rem;line-height:1;text-decoration:none}
+a{color:var(--accent)}
+.sub{color:var(--suau);margin:4px 0 12px;font-size:.9rem}
+.controls{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;align-items:end;margin:8px 0 14px}
+.controls label{display:flex;flex-direction:column;gap:2px;font-size:.8rem;color:var(--suau)}
+.controls label.cerca{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:6px 8px;border:1px solid var(--linia);border-radius:8px;background:var(--targeta);color:var(--text);max-width:100%;width:100%}
+textarea{min-height:3.2em;resize:vertical}
+section{background:var(--targeta);border:1px solid var(--linia);border-radius:12px;padding:16px;margin-bottom:16px}
+h2{margin:0 0 8px;font-size:1.15rem}
+h3{margin:16px 0 6px;font-size:1rem;color:var(--accent)}
+.llista{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.fitxa{background:var(--fons);border:1px solid var(--linia);border-left:4px solid var(--accent);border-radius:10px;padding:10px 12px;font-size:.93rem;line-height:1.45}
+.fitxa.revisat{border-left-color:var(--verd)}
+.fitxa.nova{outline:2px dashed var(--accent)}
+.fitxa .nom{font-weight:700;display:block}
+.fitxa .tels{font-weight:700;color:var(--accent)}
+.fitxa .etiq{display:inline-block;font-size:.75rem;padding:0 8px;border-radius:999px;border:1px solid var(--linia);background:var(--targeta);color:var(--suau);margin:2px 4px 2px 0}
+.fitxa .etiq.ok{border-color:var(--verd);color:var(--verd)}
+.fitxa .suau{color:var(--suau);font-size:.85rem;display:block}
+.ed{display:grid;gap:6px;margin-top:6px}
+.ed label{display:flex;flex-direction:column;font-size:.78rem;color:var(--suau)}
+.accions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn{font:inherit;font-size:.88rem;padding:5px 12px;border:1px solid var(--accent);border-radius:999px;background:var(--targeta);color:var(--accent);cursor:pointer}
+.btn.ple{background:var(--accent);color:#fff}
+.btn.verd{border-color:var(--verd);color:var(--verd)}
+.btn:disabled{opacity:.45;cursor:default}
+.gestio{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.gestio input{width:auto}
+.barra{position:sticky;top:0;z-index:5;background:#fff8f5;border:1px solid var(--accent);border-radius:12px;padding:10px 12px;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.barra #estat{flex:1 1 220px;font-size:.9rem}
+.buit,.avis{color:var(--suau);font-size:.9rem}
+.font{color:var(--suau);font-size:.85rem;margin:8px 0 0}
+@media (max-width:600px){.llista{grid-template-columns:minmax(0,1fr)}h1{font-size:1.3rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="capcalera"><h1>☎️ Telèfons d'interès</h1><a class="acces" href="../" title="La TdG ampliada">➕</a></div>
+  <p class="sub">Els telèfons que surten a La TdG ampliada. Els oficials (ajuntaments i centres educatius) s'actualitzen sols; la resta es revisen i s'editen aquí amb la clau.</p>
+  <div class="gestio">
+    <button type="button" class="btn" id="obre">🔒 Editar (amb clau)</button>
+    <span id="clau" hidden>
+      <input type="password" id="pin" placeholder="Clau" autocomplete="current-password" size="10">
+      <button type="button" class="btn ple" id="entra">Entra</button>
+      <label style="font-size:.85rem"><input type="checkbox" id="recorda" style="width:auto"> Recorda la clau</label>
+    </span>
+    <button type="button" class="btn" id="surt" hidden>Surt de l'edició</button>
+  </div>
+  <div class="barra" id="barra" hidden>
+    <span id="estat"></span>
+    <button type="button" class="btn" id="nou">➕ Afegeix un telèfon</button>
+    <button type="button" class="btn" id="descarta" disabled>Desfés els canvis</button>
+    <button type="button" class="btn ple" id="desa" disabled>Desa els canvis</button>
+  </div>
+  <div class="controls">
+    <label class="cerca">Cerca<input type="search" id="q" placeholder="Nom, telèfon, adreça…"></label>
+    <label>Municipi<select id="fMun"></select></label>
+    <label>Tipus<select id="fCat"></select></label>
+    <label>Estat<select id="fEstat"><option value="">Tots</option><option value="per revisar">Per revisar</option><option value="revisat">Revisats</option></select></label>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Telèfons que es mantenen a mà</h2>
+    <p class="avis" id="resum"></p>
+    <div id="cos"><p class="buit">Carregant…</p></div>
+  </section>
+  <section>
+    <h2>Telèfons oficials (s'actualitzen sols)</h2>
+    <p class="avis">Ajuntaments (Municat) i centres educatius (Directori de centres docents del Departament d'Educació), cada setmana. No s'editen aquí: si n'hi ha algun d'equivocat, afegeix-ne un de revisat amb el mateix nom i passarà al davant.</p>
+    <div id="oficials"><p class="buit">Carregant…</p></div>
+  </section>
+  <p class="font"><a href="../">Tornar a La TdG ampliada</a></p>
+</main>
+<script>
+const WORKER = "https://latdg-agenda.ignasicorney.workers.dev";
+const CLAU_DESADA = "llampsPin";
+const MUNS = [["general", "Tots els municipis (generals)"], ["17022", "La Bisbal d'Empordà"], ["17902", "Forallac"], ["17057", "Corçà"],
+  ["17901", "Cruïlles, Monells i Sant Sadurní de l'Heura"], ["17205", "Ullastret"]];
+const CATS = [["emergencies", "🚨 Emergències i seguretat"], ["administracio", "🏛️ Administració"], ["salut", "🩺 Salut"],
+  ["ensenyament", "🎓 Ensenyament"], ["serveis", "🔧 Serveis i avaries"], ["equipaments", "🏟️ Equipaments"],
+  ["cultura", "🎭 Cultura i lleure"], ["territori", "🌳 Territori i turisme"], ["altres", "📌 Altres"]];
+const NOM_MUN = Object.fromEntries(MUNS), NOM_CAT = Object.fromEntries(CATS);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pla = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const llegeixLS = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const escriuLS = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+const copia = o => JSON.parse(JSON.stringify(o));
+const avui = () => { const d = new Date(), z = n => String(n).padStart(2, "0"); return z(d.getDate()) + "." + z(d.getMonth() + 1) + "." + d.getFullYear(); };
+const telFmt = t => {
+  t = String(t || "").replace(/\D/g, "");
+  if (t.length === 9 && /^[89]0/.test(t)) return t.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");
+  if (t.length === 9 && /^[89]/.test(t)) return t.replace(/(\d{3})(\d{2})(\d{2})(\d{2})/, "$1 $2 $3 $4");
+  if (t.length === 9) return t.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");
+  if (t.length === 6) return t.replace(/(\d{3})(\d{3})/, "$1 $2");
+  return t;
+};
+let DESAT = { entrades: [] }, TRIA = { entrades: [] }, SHA = null, PIN = "", EDITANT = false, OBERTA = null;
+
+$("fMun").innerHTML = '<option value="">Tots</option>' + MUNS.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("");
+$("fCat").innerHTML = '<option value="">Tots</option>' + CATS.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("");
+
+function editor(x) {
+  const opc = (llista, v) => llista.map(([k, n]) => `<option value="${k}"${k === v ? " selected" : ""}>${esc(n)}</option>`).join("");
+  return `<div class="ed">
+    <label>Nom<input data-c="nom" value="${esc(x.nom)}"></label>
+    <label>Telèfons (separats per comes)<input data-c="tels" inputmode="tel" value="${esc(x.tels.map(telFmt).join(", "))}"></label>
+    <label>Municipi<select data-c="mun">${opc(MUNS, x.mun)}</select></label>
+    <label>Tipus<select data-c="cat">${opc(CATS, x.cat)}</select></label>
+    <label>Adreça<input data-c="adreca" value="${esc(x.adreca)}"></label>
+    <label>Web<input data-c="web" value="${esc(x.web)}"></label>
+    <label>Nota (horari, quan s'hi ha de trucar…)<textarea data-c="nota">${esc(x.nota)}</textarea></label>
+    <div class="accions"><button type="button" class="btn ple" data-aplica="${x.id}">D'acord</button><button type="button" class="btn" data-tanca="1">Cancel·la</button></div>
+  </div>`;
+}
+function fitxa(x) {
+  const rev = x.estat === "revisat";
+  let h = `<article class="fitxa${rev ? " revisat" : ""}${x._nova ? " nova" : ""}" data-id="${x.id}">` +
+    `<span class="nom">${esc(x.nom)}</span>` +
+    (x.tels.length ? `<span class="tels">${x.tels.map(t => esc(telFmt(t))).join(" · ")}</span>` : `<span class="suau">Sense telèfon</span>`) +
+    (x.adreca ? `<span class="suau">${esc(x.adreca)}</span>` : "") + (x.nota ? `<span class="suau">${esc(x.nota)}</span>` : "") +
+    `<span class="etiq">${esc(NOM_MUN[x.mun] || x.mun)}</span><span class="etiq">${esc(NOM_CAT[x.cat] || x.cat)}</span>` +
+    `<span class="etiq${rev ? " ok" : ""}">${rev ? "✓ revisat" + (x.revisat ? " " + esc(x.revisat) : "") : "per revisar"}</span>` +
+    (x.origen ? `<span class="etiq">${esc(x.origen)}</span>` : "");
+  if (EDITANT) {
+    if (OBERTA === x.id) h += editor(x);
+    else h += `<div class="accions">` +
+      (rev ? `<button type="button" class="btn" data-pendent="${x.id}">↩️ Torna a «per revisar»</button>`
+           : `<button type="button" class="btn verd" data-ok="${x.id}">✓ És correcte</button>`) +
+      `<button type="button" class="btn" data-edita="${x.id}">✏️ Edita</button><button type="button" class="btn" data-esborra="${x.id}">🗑️</button></div>`;
+  }
+  return h + `</article>`;
+}
+function pinta() {
+  const q = pla($("q").value.trim()), m = $("fMun").value, c = $("fCat").value, e = $("fEstat").value;
+  const totes = (EDITANT ? TRIA : DESAT).entrades;
+  const llista = totes.filter(x => (!m || x.mun === m) && (!c || x.cat === c) && (!e || x.estat === e) &&
+    (!q || pla([x.nom, x.adreca, x.nota, x.tels.join(" ")].join(" ")).includes(q) || x.tels.join("").includes(q.replace(/\D/g, "") || "~")));
+  const rev = totes.filter(x => x.estat === "revisat").length;
+  $("resum").textContent = `${totes.length} telèfons: ${rev} revisats (surten a La TdG ampliada) i ${totes.length - rev} per revisar.` +
+    (EDITANT ? "" : " Per revisar-los o editar-los, entra amb la clau.");
+  let h = "";
+  for (const [mk, mn] of MUNS) {
+    const l = llista.filter(x => x.mun === mk);
+    if (!l.length) continue;
+    l.sort((a, b) => CATS.findIndex(z => z[0] === a.cat) - CATS.findIndex(z => z[0] === b.cat) || a.nom.localeCompare(b.nom, "ca"));
+    h += `<h3>${esc(mn)} (${l.length})</h3><div class="llista">${l.map(fitxa).join("")}</div>`;
+  }
+  $("cos").innerHTML = h || '<p class="buit">No hi ha cap telèfon amb aquests filtres.</p>';
+  marcaCanvis();
+}
+async function pintaOficials() {
+  try {
+    const d = await fetch("../dades/telefons-oficials.json?v=" + Date.now()).then(r => r.json());
+    const l = d.entrades || [];
+    $("oficials").innerHTML = MUNS.slice(1).map(([mk, mn]) => {
+      const x = l.filter(y => y.mun === mk);
+      return x.length ? `<h3>${esc(mn)}</h3><div class="llista">${x.map(y => `<article class="fitxa revisat"><span class="nom">${esc(y.nom)}</span>` +
+        (y.tels.length ? `<span class="tels">${y.tels.map(t => esc(telFmt(t))).join(" · ")}</span>` : `<span class="suau">Sense telèfon a la font oficial</span>`) +
+        (y.adreca ? `<span class="suau">${esc(y.adreca)}</span>` : "") + `<span class="etiq ok">${esc(y.font || "font oficial")}</span></article>`).join("")}</div>` : "";
+    }).join("") + `<p class="font">Actualitzat el ${esc(new Date(d.generat).toLocaleDateString("ca-ES", { day: "2-digit", month: "2-digit", year: "numeric" }).replace(/\//g, "."))}.</p>`;
+  } catch (e) { $("oficials").innerHTML = '<p class="buit">Encara no s\'han baixat les dades oficials.</p>'; }
+}
+const iguals = () => JSON.stringify(DESAT.entrades) === JSON.stringify(TRIA.entrades.map(({ _nova, ...x }) => x));
+function marcaCanvis() {
+  if (!EDITANT) return;
+  const canvis = !iguals();
+  $("desa").disabled = !canvis; $("descarta").disabled = !canvis;
+  if (canvis && !/^(✅|❌|Desant)/.test($("estat").textContent)) $("estat").textContent = "Hi ha canvis sense desar.";
+}
+async function crida(cos) {
+  const r = await fetch(WORKER, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pin: PIN, ...cos }) });
+  let d = {};
+  try { d = await r.json(); } catch (e) {}
+  if (!r.ok || !d.ok) { const err = new Error(d.error || ("HTTP " + r.status)); err.estat = r.status; throw err; }
+  return d;
+}
+const normal = t => ({ entrades: ((t && t.entrades) || []).map(x => ({ id: x.id, mun: x.mun, cat: x.cat, nom: x.nom || "", tels: x.tels || [],
+  adreca: x.adreca || "", web: x.web || "", nota: x.nota || "", estat: x.estat === "revisat" ? "revisat" : "per revisar", origen: x.origen || "", revisat: x.revisat || "" })) });
+async function entra() {
+  PIN = $("pin").value.trim();
+  if (!PIN) { $("pin").focus(); return; }
+  $("barra").hidden = false;
+  $("estat").textContent = "Comprovant la clau…";
+  try {
+    const d = await crida({ accio: "telefons-llegeix" });
+    DESAT = normal(d.telefons); TRIA = copia(DESAT); SHA = d.sha;
+    escriuLS(CLAU_DESADA, $("recorda").checked ? PIN : "");
+    EDITANT = true; OBERTA = null;
+    $("clau").hidden = true; $("obre").hidden = true; $("surt").hidden = false;
+    $("estat").textContent = "Amb «✓ És correcte» un telèfon passa a sortir a La TdG ampliada. Res no queda fet fins que prems «Desa els canvis».";
+    pinta();
+  } catch (e) {
+    PIN = "";
+    $("estat").textContent = "❌ " + (e.estat === 400 && /desconeguda/i.test(e.message)
+      ? "El Worker latdg-agenda encara no té la part dels telèfons: cal enganxar-hi el codi nou (worker/latdg-agenda.js)."
+      : e instanceof TypeError ? "No s'ha pogut connectar amb el Worker." : e.message);
+  }
+}
+async function desa() {
+  $("desa").disabled = true;
+  $("estat").textContent = "Desant…";
+  try {
+    const d = await crida({ accio: "telefons-desa", telefons: { nota: "", entrades: TRIA.entrades.map(({ _nova, ...x }) => x) }, sha: SHA });
+    DESAT = normal(d.telefons); TRIA = copia(DESAT); SHA = d.sha; OBERTA = null;
+    $("estat").textContent = "✅ Desat. La TdG ampliada ho mostrarà en pocs minuts.";
+    pinta();
+  } catch (e) {
+    $("estat").textContent = "❌ " + (e.estat === 409 ? "Algú ha canviat els telèfons mentrestant. Surt i torna a entrar." : e instanceof TypeError ? "No s'ha pogut connectar amb el Worker." : e.message);
+    marcaCanvis();
+  }
+}
+$("obre").onclick = () => { $("clau").hidden = false; $("pin").value = llegeixLS(CLAU_DESADA); $("recorda").checked = !!$("pin").value; if ($("pin").value) entra(); else $("pin").focus(); };
+$("entra").onclick = entra;
+$("pin").addEventListener("keydown", e => { if (e.key === "Enter") entra(); });
+$("surt").onclick = () => {
+  if (!iguals() && !confirm("Hi ha canvis sense desar. Vols sortir igualment?")) return;
+  EDITANT = false; OBERTA = null; PIN = ""; TRIA = copia(DESAT);
+  $("barra").hidden = true; $("surt").hidden = true; $("obre").hidden = false; pinta();
+};
+$("desa").onclick = desa;
+$("descarta").onclick = () => { TRIA = copia(DESAT); OBERTA = null; $("estat").textContent = "Canvis desfets."; pinta(); };
+$("nou").onclick = () => {
+  const n = Math.max(0, ...TRIA.entrades.map(x => +String(x.id).slice(1) || 0)) + 1;
+  const x = { id: "t" + String(n).padStart(3, "0"), mun: $("fMun").value || "17022", cat: $("fCat").value || "altres", nom: "Telèfon nou", tels: [],
+    adreca: "", web: "", nota: "", estat: "per revisar", origen: "La TdG", revisat: "", _nova: true };
+  TRIA.entrades.unshift(x); OBERTA = x.id; $("q").value = ""; $("fEstat").value = "";
+  pinta(); document.querySelector(`[data-id="${x.id}"]`)?.scrollIntoView({ block: "center" });
+};
+["q", "fMun", "fCat", "fEstat"].forEach(id => $(id).addEventListener("input", pinta));
+$("cos").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || !EDITANT) return;
+  const troba = id => TRIA.entrades.find(x => x.id === id);
+  if (b.dataset.ok) { const x = troba(b.dataset.ok); x.estat = "revisat"; x.revisat = avui(); }
+  else if (b.dataset.pendent) { const x = troba(b.dataset.pendent); x.estat = "per revisar"; x.revisat = ""; }
+  else if (b.dataset.edita) OBERTA = b.dataset.edita;
+  else if (b.dataset.tanca) { const x = troba(OBERTA); if (x && x._nova && x.nom === "Telèfon nou" && !x.tels.length) TRIA.entrades = TRIA.entrades.filter(y => y !== x); OBERTA = null; }
+  else if (b.dataset.esborra) { const x = troba(b.dataset.esborra); if (confirm(`Vols esborrar «${x.nom}»?`)) TRIA.entrades = TRIA.entrades.filter(y => y !== x); }
+  else if (b.dataset.aplica) {
+    const x = troba(b.dataset.aplica), ed = b.closest(".ed");
+    const v = c => ed.querySelector(`[data-c="${c}"]`).value.trim();
+    if (!v("nom")) { alert("Cal posar-hi un nom."); return; }
+    x.nom = v("nom"); x.mun = v("mun"); x.cat = v("cat"); x.adreca = v("adreca"); x.web = v("web"); x.nota = v("nota");
+    x.tels = v("tels").split(/[,;\/]/).map(t => t.replace(/\D/g, "")).filter(t => t.length >= 3);
+    x.estat = "revisat"; x.revisat = avui(); delete x._nova;   // si l'has editat, l'has revisat
+    OBERTA = null;
+  } else return;
+  pinta();
+});
+fetch("../dades/telefons.json?v=" + Date.now()).then(r => r.json()).then(d => { DESAT = normal(d); TRIA = copia(DESAT); pinta(); })
+  .catch(() => { $("cos").innerHTML = '<p class="buit">No s\'han pogut carregar els telèfons.</p>'; });
+pintaOficials();
+</script>
+</body>
+</html>

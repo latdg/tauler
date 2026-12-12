@@ -1,0 +1,792 @@
+{
+ "actualitzat": "2026-12-12T14:20:12+00:00",
+ "nota": "Telèfons d'interès de La TdG ampliada. Es mostren al públic els «revisat»; els «per revisar» només a l'editor (telefons/).",
+ "entrades": [
+  {
+   "id": "t001",
+   "mun": "general",
+   "cat": "emergencies",
+   "nom": "Emergències (Bombers, Mossos, ambulàncies)",
+   "tels": [
+    "112"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "Gratuït, 24 hores.",
+   "estat": "revisat",
+   "origen": "La TdG"
+  },
+  {
+   "id": "t002",
+   "mun": "general",
+   "cat": "emergencies",
+   "nom": "Salut Respon",
+   "tels": [
+    "061"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "Consultes de salut i urgències no greus, 24 hores.",
+   "estat": "revisat",
+   "origen": "La TdG"
+  },
+  {
+   "id": "t003",
+   "mun": "general",
+   "cat": "emergencies",
+   "nom": "Atenció contra la violència masclista",
+   "tels": [
+    "900900120"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "Gratuït i confidencial, 24 hores. No deixa rastre a la factura.",
+   "estat": "revisat",
+   "origen": "La TdG"
+  },
+  {
+   "id": "t004",
+   "mun": "general",
+   "cat": "emergencies",
+   "nom": "Línia d'atenció a la conducta suïcida",
+   "tels": [
+    "024"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "Gratuït i confidencial, 24 hores.",
+   "estat": "revisat",
+   "origen": "La TdG"
+  },
+  {
+   "id": "t005",
+   "mun": "general",
+   "cat": "emergencies",
+   "nom": "Infància Respon",
+   "tels": [
+    "116111"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "Atenció a infants i adolescents, gratuït, 24 hores.",
+   "estat": "revisat",
+   "origen": "La TdG"
+  },
+  {
+   "id": "t006",
+   "mun": "general",
+   "cat": "administracio",
+   "nom": "Atenció ciutadana de la Generalitat",
+   "tels": [
+    "012"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG"
+  },
+  {
+   "id": "t007",
+   "mun": "17022",
+   "cat": "emergencies",
+   "nom": "Mossos d'Esquadra",
+   "tels": [
+    "972541885"
+   ],
+   "adreca": "Josep Irla, s/n",
+   "web": "http://www.gencat.net/mossos",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t008",
+   "mun": "17022",
+   "cat": "emergencies",
+   "nom": "Policia local",
+   "tels": [
+    "972640292"
+   ],
+   "adreca": "Peixateries, 1",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t009",
+   "mun": "general",
+   "cat": "administracio",
+   "nom": "Consell Comarcal del Baix Empordà",
+   "tels": [
+    "972642310"
+   ],
+   "adreca": "Tarongers, 12",
+   "web": "http://www.baixemporda.cat",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t010",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Dep. d'Agricultura, Ramaderia i Pesca (DARP)",
+   "tels": [
+    "972640258"
+   ],
+   "adreca": "Avda. President Companys, 21",
+   "web": "http://www.ruralcat.net",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t011",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Jutjat d'instrucció nº 1",
+   "tels": [
+    "972946240"
+   ],
+   "adreca": "del Teatre Vell, 12",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t012",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Jutjat d'instrucció nº 2",
+   "tels": [
+    "972946244"
+   ],
+   "adreca": "del Teatre Vell, 12",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t013",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Jutjat d'instrucció nº 3",
+   "tels": [
+    "972946248"
+   ],
+   "adreca": "del Teatre Vell, 12",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t014",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Jutjat d'instrucció nº 4",
+   "tels": [
+    "972946252"
+   ],
+   "adreca": "del Teatre Vell, 12",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t015",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Jutjat de Guardia",
+   "tels": [
+    "972946226"
+   ],
+   "adreca": "del Teatre Vell, 12",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t016",
+   "mun": "17902",
+   "cat": "administracio",
+   "nom": "Jutjat de Pau",
+   "tels": [
+    "972642660"
+   ],
+   "adreca": "Empordà, 6, Fonteta",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t017",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Oficina d'atenció al Ciutadà i la Ciutadana",
+   "tels": [
+    "972644811"
+   ],
+   "adreca": "Morró, 37, 2n. pis",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t018",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Oficina de la Seguretat Social",
+   "tels": [
+    "972640086"
+   ],
+   "adreca": "Av. Prat de la Riba, 25",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t019",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Oficina de Treball de la Generalitat (OTG)",
+   "tels": [
+    "972640377"
+   ],
+   "adreca": "Catalunya, 9",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t020",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Oficina tributària d'Hisenda",
+   "tels": [
+    "972642611"
+   ],
+   "adreca": "Solidaritat, 6",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t021",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Registre civil",
+   "tels": [
+    "972946208"
+   ],
+   "adreca": "del Teatre Vell, 12",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t022",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Registre de la propietat",
+   "tels": [
+    "972640249"
+   ],
+   "adreca": "Pau Casals, 9",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t023",
+   "mun": "17022",
+   "cat": "ensenyament",
+   "nom": "Aula d'adults",
+   "tels": [
+    "972646737"
+   ],
+   "adreca": "Coll i Vehí, 6",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t024",
+   "mun": "17902",
+   "cat": "ensenyament",
+   "nom": "Escola de Ceràmica",
+   "tels": [
+    "972640794"
+   ],
+   "adreca": "Ctra. de Fonteta,s/n, Fonteta",
+   "web": "http://www.esceramicbisbal.net/",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t025",
+   "mun": "17022",
+   "cat": "salut",
+   "nom": "Centre d'Assistència Primària (CAP)",
+   "tels": [
+    "972643808"
+   ],
+   "adreca": "Marcel Ralló, 10",
+   "web": "http://www.hosppal.es/index.php?pagina=3&cap=1",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t026",
+   "mun": "17902",
+   "cat": "salut",
+   "nom": "Consultori mèdic de Vulpellac",
+   "tels": [
+    "972645546"
+   ],
+   "adreca": "Vulpellac, Vulpellac",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t027",
+   "mun": "17902",
+   "cat": "salut",
+   "nom": "Consultori mèdic de Fonteta",
+   "tels": [
+    "972642660"
+   ],
+   "adreca": "Fonteta, Fonteta",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t028",
+   "mun": "17902",
+   "cat": "salut",
+   "nom": "Consultori mèdic de Peratallada",
+   "tels": [
+    "972634050"
+   ],
+   "adreca": "Peratallada, Peratallada",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t029",
+   "mun": "17205",
+   "cat": "salut",
+   "nom": "Consultori mèdic d'Ullastret",
+   "tels": [
+    "972761918"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t030",
+   "mun": "general",
+   "cat": "salut",
+   "nom": "Hospital de Palamós",
+   "tels": [
+    "972600160"
+   ],
+   "adreca": "Hospital, 36 (Palamós)",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t031",
+   "mun": "17022",
+   "cat": "serveis",
+   "nom": "Agència del gas butà",
+   "tels": [
+    "972640242"
+   ],
+   "adreca": "",
+   "web": "http://www.repsol.com/esp/productosyservicios/productosyservicios/butanopropanoenvasado/atencionalcliente/telefonosdeatencionalcliente/telefonosdeatencionalcliente.asp?PaginaID=533",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t032",
+   "mun": "17022",
+   "cat": "serveis",
+   "nom": "Aigua (avaries)",
+   "tels": [
+    "900304070",
+    "972640246"
+   ],
+   "adreca": "Barceló i Matas, 18",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t033",
+   "mun": "17022",
+   "cat": "serveis",
+   "nom": "Autobús de línia",
+   "tels": [
+    "972640964"
+   ],
+   "adreca": "Avinguda les Voltes, 14",
+   "web": "http://www.sarfa.com/paginas/sarfa_portada.php",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t034",
+   "mun": "17022",
+   "cat": "serveis",
+   "nom": "Correus",
+   "tels": [
+    "972640837"
+   ],
+   "adreca": "Hospital, 13",
+   "web": "http://www.correos.es/dinamic/plantillas/home1.asp",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t035",
+   "mun": "17022",
+   "cat": "serveis",
+   "nom": "Deixalleria de la Bisbal",
+   "tels": [
+    "972642310",
+    "972646806"
+   ],
+   "adreca": "Camí vell de Corçà, s/n",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t036",
+   "mun": "17022",
+   "cat": "serveis",
+   "nom": "Gas (avaries)",
+   "tels": [
+    "900750750"
+   ],
+   "adreca": "",
+   "web": "http://portal.gasnatural.com/servlet/ContentServer?gnpage=2-1-1¢ralassetname=2-1-7-2-0-0-0",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t037",
+   "mun": "general",
+   "cat": "serveis",
+   "nom": "Mancomunitat intermunicipal d'aigües i serveis del Baix Empordà",
+   "tels": [
+    "972630171"
+   ],
+   "adreca": "Riera, 21",
+   "web": "http://www.aiguesbaixemporda.cat/",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t038",
+   "mun": "general",
+   "cat": "equipaments",
+   "nom": "Arxiu Comarcal del Baix Empordà",
+   "tels": [
+    "972641093"
+   ],
+   "adreca": "Teatre Vell, 8",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t039",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Convent dels pares franciscans",
+   "tels": [
+    "972640139"
+   ],
+   "adreca": "Convent, s/n",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t040",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Llar de jubilats l'Esplai",
+   "tels": [
+    "972640275"
+   ],
+   "adreca": "Avinguda les Voltes, 13",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t041",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Parròquia de Santa Maria",
+   "tels": [
+    "972640096"
+   ],
+   "adreca": "Santa Maria del Puig, 20",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t042",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Pavelló municipal d'esports i pavelló polivalent",
+   "tels": [
+    "972642198"
+   ],
+   "adreca": "Mas Clarà, s/n",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t043",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Piscina municipal",
+   "tels": [
+    "972640630"
+   ],
+   "adreca": "Font de l'Arbre, s/n",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t044",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Residència geriàtrica Zoilo Feliu",
+   "tels": [
+    "972640110"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t045",
+   "mun": "17022",
+   "cat": "cultura",
+   "nom": "Biblioteca",
+   "tels": [
+    "972642179"
+   ],
+   "adreca": "Passeig Marimon Asprer, 10",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t046",
+   "mun": "17022",
+   "cat": "cultura",
+   "nom": "Mundial (centre de cultura, cinema)",
+   "tels": [
+    "972642593"
+   ],
+   "adreca": "Passeig Marimon Asprer, 10",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t047",
+   "mun": "17205",
+   "cat": "cultura",
+   "nom": "Poblat Ibèric d'Ullastret",
+   "tels": [
+    "972179058"
+   ],
+   "adreca": "Puig de Sant Ramon, s/n",
+   "web": "http://site148.webhost4life.com/macatalunya/ullastret/",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t048",
+   "mun": "17022",
+   "cat": "cultura",
+   "nom": "Terracotta Museu",
+   "tels": [
+    "972642067"
+   ],
+   "adreca": "Sis d'octubre de 1869",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t049",
+   "mun": "17022",
+   "cat": "territori",
+   "nom": "ADF Gavarres Nord",
+   "tels": [
+    "972641003"
+   ],
+   "adreca": "Plaça Major, 17",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t050",
+   "mun": "17022",
+   "cat": "territori",
+   "nom": "ADF Puig d'Arques",
+   "tels": [
+    "972488586"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t051",
+   "mun": "general",
+   "cat": "territori",
+   "nom": "Consorci de les Gavarres",
+   "tels": [
+    "972643695"
+   ],
+   "adreca": "Finca Camps i Armet s/núm (Can Geronès)",
+   "web": "http://www.gavarres.cat",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t052",
+   "mun": "17022",
+   "cat": "territori",
+   "nom": "Oficina de turisme",
+   "tels": [
+    "972645166"
+   ],
+   "adreca": "Plaça del Castell, s/n",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t053",
+   "mun": "17022",
+   "cat": "cultura",
+   "nom": "Ràdio Bisbal 107.4 FM",
+   "tels": [
+    "972641601"
+   ],
+   "adreca": "Morró, 37",
+   "web": "",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t054",
+   "mun": "17022",
+   "cat": "administracio",
+   "nom": "Oficina comarcal d'informació al consumidor",
+   "tels": [
+    "972642310"
+   ],
+   "adreca": "Pl. Joan Carreras Dagas, 4, Edifici Niubó",
+   "web": "http://www.icconsum.org/default.aspx",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t055",
+   "mun": "general",
+   "cat": "administracio",
+   "nom": "Organització de Consumidors i Usuaris de Catalunya (OCUC)",
+   "tels": [
+    "934174737"
+   ],
+   "adreca": "",
+   "web": "http://www.ocuc.org/",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  },
+  {
+   "id": "t056",
+   "mun": "general",
+   "cat": "administracio",
+   "nom": "Síndic de greuges",
+   "tels": [
+    "900124124"
+   ],
+   "adreca": "Josep Anselm Clavé, 31 · 08002 Barcelona",
+   "web": "http://www.sindic.cat/cat/index.asp",
+   "nota": "",
+   "estat": "per revisar",
+   "origen": "totbisbal"
+  }
+ ]
+}

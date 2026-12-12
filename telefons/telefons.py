@@ -131,8 +131,9 @@ def ajuntaments():
                     "tels": telefons(camp(f, "telef", "tel")), "correu": camp(f, "mail", "correu").lower(),
                     "web": web(camp(f, "web", "url", excepte=("municat",))), "adreca": adr,
                     "font": "Municat (Generalitat de Catalunya)"})
-    for x in out:   # «Ajuntament de la Bisbal d'Empordà»
-        x["nom"] = "Ajuntament de " + MUNICIPIS[x["mun"]]
+    for x in out:   # «Ajuntament de la Bisbal d'Empordà», «Ajuntament d'Ullastret»
+        n = MUNICIPIS[x["mun"]]
+        x["nom"] = "Ajuntament " + ("d'" if re.match(r"[aeiouàèéíòóúAEIOU]", n) else "de ") + n
     log("Ajuntaments trobats:", len(out), [x["nom"] + " " + ",".join(x["tels"]) for x in out])
     return out
 
@@ -196,7 +197,7 @@ def centres():
             out.append({"mun": c, "cat": "ensenyament", "nom": nomc, "tipus": tipus,
                         "tels": telefons(camp(f, "telef", "tel")), "correu": camp(f, "mail", "correu").lower(),
                         "web": web(camp(f, "web", "url")), "adreca": camp(f, "adre", "domicili"),
-                        "titularitat": camp(f, "naturalesa", "titularitat"), "font": f"Directori de centres docents (Departament d'Educació), {nom}"})
+                        "titularitat": camp(f, "nom_naturalesa", "nom_titularitat"), "font": f"Directori de centres docents (Departament d'Educació), {nom}"})
         log("Centres trobats:", len(out))
         for x in out:
             log("  ", MUNICIPIS[x["mun"]], "|", x["nom"], "|", ",".join(x["tels"]), "|", x["titularitat"])

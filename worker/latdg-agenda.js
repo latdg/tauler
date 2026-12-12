@@ -24,6 +24,11 @@
 //    del repo latdg/tauler, des de la pàgina latdg.github.io/tauler/necrologiques/.
 //    El tauler en directe les aplica a l'historial (i no torna a afegir els esborrats).
 //
+// 7) TELÈFONS D'INTERÈS (afegit el 12.12.2026): desa els telèfons que s'editen a
+//    mà (dades/telefons.json del repo latdg/tauler) des de la pàgina
+//    latdg.github.io/tauler/telefons/. Els oficials (ajuntaments i escoles) els
+//    posa sol el workflow «Telèfons d'interès» a dades/telefons-oficials.json.
+//
 // Sempre amb la mateixa clau que els llamps.
 //
 // Variables secretes del Worker (Settings > Variables and Secrets):
@@ -46,6 +51,8 @@
 //   { accio: "tira-desa", tria, sha }             → desa dades/tira.json
 //   { accio: "necro-llegeix" }                    → { edicions, sha }   (12.12.2026)
 //   { accio: "necro-desa", edicions, sha }        → desa dades/necrologiques-edicions.json
+//   { accio: "telefons-llegeix" }                 → { telefons, sha }   (12.12.2026)
+//   { accio: "telefons-desa", telefons, sha }     → desa dades/telefons.json
 // Si algú altre ha desat entremig (el sha no coincideix), respon 409.
 // =============================================================================
 
@@ -55,6 +62,7 @@ const ESPORTS = { repo: "latdg/tauler", cami: "dades/esports-manual.json" };
 const FONOTECA = { repo: "latdg/tauler", cami: "dades/fonoteca.json" };
 const TIRA = { repo: "latdg/tauler", cami: "dades/tira.json" };   // 15.11.2026
 const NECRO = { repo: "latdg/tauler", cami: "dades/necrologiques-edicions.json" };   // 12.12.2026
+const TELEFONS = { repo: "latdg/tauler", cami: "dades/telefons.json" };   // 12.12.2026
 const FCF = { repo: "latdg/tauler", cami: "dades/esports-fcf.json" };   // 09.11.2026
 const GRUPS_FCF = ["58161863", "58161891", "58161893", "58162320"];
 const EQUIPS_ESPORTS = ["atletic_bisbalenc", "monells_a", "monells_b", "la_pera", "la_pera_femeni", "sol_girones", "sol_girones_sots25", "ctt_la_bisbal"];   // 28.11.2026: + tennis taula
@@ -196,6 +204,19 @@ export default {
         if (!edicions) return resposta({ ok: false, error: "Les correccions de les necrològiques tenen dades que no són vàlides." }, 400);
         const sha = await gh.desa(NECRO.repo, NECRO.cami, edicions, cos.sha, "Necrològiques: " + edicions.esborrats.length + " esborrades, " + Object.keys(edicions.editats).length + " editades", "La TdG (necrològiques)");
         return resposta({ ok: true, edicions, sha });
+      }
+
+      // ---------------- TELÈFONS D'INTERÈS (12.12.2026) ----------------
+      if (cos.accio === "telefons-llegeix") {
+        const { dades, sha } = await gh.llegeix(TELEFONS.repo, TELEFONS.cami, { entrades: [] });
+        return resposta({ ok: true, telefons: dades, sha });
+      }
+
+      if (cos.accio === "telefons-desa") {
+        const telefons = netejaTelefons(cos.telefons);
+        if (!telefons) return resposta({ ok: false, error: "Hi ha telèfons amb dades que no són vàlides." }, 400);
+        const sha = await gh.desa(TELEFONS.repo, TELEFONS.cami, telefons, cos.sha, "Telèfons d'interès: " + telefons.entrades.length + " fitxes", "La TdG (telèfons)");
+        return resposta({ ok: true, telefons, sha });
       }
 
       return resposta({ ok: false, error: "Acció desconeguda" }, 400);
@@ -470,6 +491,29 @@ function netejaTira(t) {
 
 // Necrològiques (12.12.2026): difunts esborrats (per clau) i camps corregits a mà.
 const CAMPS_NECRO = ["nom", "edat", "dataMort", "vetlla", "ceremonia", "dataFuneral", "detall", "biografia"];
+// Telèfons d'interès (12.12.2026)
+const MUNS_TEL = ["general", "17022", "17902", "17057", "17901", "17205"];
+const CATS_TEL = ["emergencies", "administracio", "salut", "ensenyament", "serveis", "equipaments", "cultura", "territori", "altres"];
+function netejaTelefons(t) {
+  if (!t || !Array.isArray(t.entrades) || t.entrades.length > 2000) return null;
+  const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);
+  const vistos = new Set();
+  const entrades = [];
+  for (const e of t.entrades) {
+    if (!e || typeof e !== "object") return null;
+    const id = txt(e.id, 20);
+    if (!/^t\d{1,6}$/.test(id) || vistos.has(id)) return null;
+    vistos.add(id);
+    if (!MUNS_TEL.includes(e.mun) || !CATS_TEL.includes(e.cat)) return null;
+    const nom = txt(e.nom, 200);
+    if (!nom) return null;
+    const tels = (Array.isArray(e.tels) ? e.tels : []).map(x => String(x).replace(/\D/g, "")).filter(x => x.length >= 3 && x.length <= 12).slice(0, 6);
+    entrades.push({ id, mun: e.mun, cat: e.cat, nom, tels, adreca: txt(e.adreca, 300), web: txt(e.web, 300), nota: txt(e.nota, 500),
+                    estat: e.estat === "revisat" ? "revisat" : "per revisar", origen: txt(e.origen, 40), revisat: txt(e.revisat, 30) });
+  }
+  return { actualitzat: new Date().toISOString(), nota: txt(t.nota, 300), entrades };
+}
+
 function netejaNecro(t) {
   if (!t || typeof t !== "object") return null;
   const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);

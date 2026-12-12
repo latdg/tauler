@@ -123,6 +123,15 @@ table.aigua th.num{text-align:right}
 table.aigua td.nostre{white-space:normal;min-width:110px}
 table.aigua td.gest{white-space:normal;min-width:140px}
 /* 27.10.2026: fitxes plegades per municipi (com a La TdG redacció): l'escut i el nom a la vista; s'amplia en clicar-lo */
+/* ☎️ Telèfons d'interès (12.12.2026) */
+.tel-graella{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin:6px 0 4px}
+.tel-generals{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tel-generals .tel-fitxa{border-left-color:#b4462c;background:#fbf1ee}
+.tel-fitxa{display:flex;flex-direction:column;gap:2px;background:var(--fons);border:1px solid var(--linia);border-left:4px solid var(--accent);border-radius:10px;padding:8px 12px}
+.tel-nom{font-weight:600;font-size:.95rem;line-height:1.3}
+.tel-num{font-size:1.05rem;font-weight:700;text-decoration:none;color:var(--accent);font-variant-numeric:tabular-nums}
+.tel-nota{color:var(--suau);font-size:.82rem;line-height:1.35}
+.tel-cat{font-size:.92rem;margin:12px 0 2px;color:var(--text)}
 details.plegable{border:1px solid var(--linia);border-radius:10px;padding:10px 14px;margin-top:10px;background:var(--targeta)}
 details.plegable>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}
 details.plegable>summary::-webkit-details-marker{display:none}
@@ -438,7 +447,7 @@ const NOMS_CURTS = [
   [/llamps/i, "Llamps"], [/dar[óo]/i, "Riu Daró"], [/piez[òo]metres/i, "Piezòmetres"], [/ultraviolada/i, "Radiació UV"],
   [/clima en context/i, "Clima"], [/qualitat de l'aire/i, "Aire"], [/p[òo]l·lens/i, "Pòl·lens"],
   [/carburants/i, "Carburants"], [/rec[àa]rrega/i, "Recàrrega"], [/plaques solars/i, "Plaques solars i consum elèctric"], [/preu de l'aigua/i, "Preu de l'aigua"],
-  [/farm[àa]cies/i, "Farmàcies"], [/natura a prop/i, "Natura"], [/atur/i, "Atur i afiliació"],
+  [/farm[àa]cies/i, "Farmàcies"], [/tel[èe]fons d'inter/i, "Telèfons"], [/natura a prop/i, "Natura"], [/atur/i, "Atur i afiliació"],
   [/radar 3d/i, "Radar 3D"], [/pluja d'ahir/i, "Pluja d'ahir"], [/verdor/i, "Verdor"],
   [/focus de calor/i, "Focus de calor"], [/preu de la llum/i, "Preu de la llum"],
   [/borme/i, "BORME"], [/subhastes/i, "Subhastes"], [/classificacions/i, "Classificacions"], [/pel·l[ií]cules/i, "Cartellera"], [/darrers [àa]udios/i, "Fonoteca"]
@@ -472,7 +481,7 @@ const kmCa = k => String(k || "").replace(/(\d)\.(\d)/g, "$1,$2");
 
 // 09.11.2026: BLOCS PLEGATS a La TdG ampliada (només es veu el títol; s'obren en clicar-hi).
 // Incendis i sequera i focus de calor, plegats tot l'any excepte a l'estiu (del 21.06 al 22.09).
-const RX_PLEGAT = /rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada/i;   // 12.11.2026: també la radiació ultraviolada
+const RX_PLEGAT = /tel[èe]fons d'inter|rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada/i;   // 12.11.2026: també la radiació ultraviolada
 const RX_PLEGAT_FORA_ESTIU = /incendi|focus de calor/i;
 function esEstiu(d = new Date()) {
   const md = (d.getMonth() + 1) * 100 + d.getDate();
@@ -1703,6 +1712,10 @@ function pinta(d) {
   h += seccio("💊 Farmàcies de guàrdia",
     '<p class="font dalt" id="farmPeu"></p><div id="farmCos"><p class="buit">Carregant…</p></div>', "", false);
 
+  // 0b-bis. ☎️ TELÈFONS D'INTERÈS (12.12.2026): els oficials (ajuntaments i escoles, dades
+  // obertes) i els revisats a mà a telefons/ amb la clau. El contingut arriba després.
+  h += seccio("☎️ Telèfons d'interès", '<div id="telCos"><p class="buit">Carregant…</p></div>', "", false);
+
   // 0c. 🕯️ NECROLOGIQUES (31.10.2026): les del dia (Mémora i Diari de Girona, amb la
   // mateixa lògica del guió); l'historial, a necrologiques/. El contingut arriba després.
   h += seccio("🕯️ Necrològiques",
@@ -2074,6 +2087,62 @@ function textHorari(fr) {
 // NATURA A PROP (31.10.2026): observacions de flora i fauna penjades a
 // iNaturalist als cinc municipis (darrers 90 dies). Fitxa plegada per municipi.
 // -----------------------------------------------------------------------------
+// ☎️ TELÈFONS D'INTERÈS (12.12.2026). Es mostren els oficials (dades/telefons-oficials.json:
+// ajuntaments de Municat i centres docents del Departament d'Educació, cada setmana) i
+// els de dades/telefons.json que estan «revisat» (s'editen a telefons/ amb la clau).
+const CATS_TEL = [["emergencies", "🚨 Emergències i seguretat"], ["administracio", "🏛️ Administració"], ["salut", "🩺 Salut"],
+  ["ensenyament", "🎓 Ensenyament"], ["serveis", "🔧 Serveis i avaries"], ["equipaments", "🏟️ Equipaments"],
+  ["cultura", "🎭 Cultura i lleure"], ["territori", "🌳 Territori i turisme"], ["altres", "📌 Altres"]];
+const telFmt = t => {
+  t = String(t || "").replace(/\D/g, "");
+  if (t.length === 9 && /^[89]0/.test(t)) return t.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");
+  if (t.length === 9 && /^[89]/.test(t)) return t.replace(/(\d{3})(\d{2})(\d{2})(\d{2})/, "$1 $2 $3 $4");
+  if (t.length === 9) return t.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");
+  if (t.length === 6) return t.replace(/(\d{3})(\d{3})/, "$1 $2");
+  return t;
+};
+const plaTel = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ");
+function telMateix(a, b) {
+  const buit = new Set("ajuntament escola institut llar infants de la el les d l i del ceip zer".split(" "));
+  const fa = new Set(plaTel(a).split(/\s+/).filter(w => w.length > 2 && !buit.has(w)));
+  const fb = plaTel(b).split(/\s+/).filter(w => w.length > 2 && !buit.has(w));
+  return fb.some(w => fa.has(w));
+}
+async function carregaTelefons() {
+  const cos = document.getElementById("telCos");
+  if (!cos) return;
+  const [ma, of] = await Promise.all([json("dades/telefons.json").catch(() => null), json("dades/telefons-oficials.json").catch(() => null)]);
+  if (!ma && !of) { cos.innerHTML = '<p class="buit">Encara no hi ha telèfons publicats.</p>'; return; }
+  const oficials = ((of && of.entrades) || []).filter(x => x.tels && x.tels.length).map(x => ({ ...x, cat: x.cat === "ajuntament" ? "administracio" : x.cat, oficial: true }));
+  const revisats = ((ma && ma.entrades) || []).filter(x => x.estat === "revisat" && x.tels && x.tels.length &&
+    !oficials.some(o => o.mun === x.mun && o.cat === x.cat && telMateix(o.nom, x.nom)));
+  const totes = [...oficials, ...revisats];
+  const fitxa = x => `<div class="tel-fitxa"><span class="tel-nom">${esc(x.nom)}</span>` +
+    x.tels.map(t => `<a class="tel-num" href="tel:${esc(t)}">${esc(telFmt(t))}</a>`).join("") +
+    (x.nota ? `<span class="tel-nota">${esc(x.nota)}</span>` : "") +
+    (x.adreca ? `<span class="tel-nota">${esc(x.adreca)}</span>` : "") + `</div>`;
+  const perCat = llista => CATS_TEL.map(([c, nom]) => {
+    const l = llista.filter(x => x.cat === c);
+    if (!l.length) return "";
+    if (c === "administracio") l.sort((a, b) => (b.nom.startsWith("Ajuntament") - a.nom.startsWith("Ajuntament")) || a.nom.localeCompare(b.nom, "ca"));
+    else l.sort((a, b) => a.nom.localeCompare(b.nom, "ca"));
+    return `<h3 class="tel-cat">${nom}</h3><div class="tel-graella">${l.map(fitxa).join("")}</div>`;
+  }).join("");
+  const generals = totes.filter(x => x.mun === "general");
+  cos.innerHTML = (generals.length ? `<div class="tel-graella tel-generals">${generals.filter(x => x.cat === "emergencies").map(fitxa).join("")}</div>` +
+      (generals.some(x => x.cat !== "emergencies") ? perCat(generals.filter(x => x.cat !== "emergencies")) : "") : "") +
+    `<p class="pista-plega">Clica el nom d'un municipi per veure'n els telèfons.</p>` +
+    MUN_ANTENES.map(c => {
+      const l = totes.filter(x => x.mun === c);
+      if (!l.length) return "";
+      return `<details class="plegable" data-mun="${c}"><summary><img src="${ESCUT_MUN[c]}" alt="" onerror="this.remove()">` +
+        `<b>${esc(NOMS_LLARGS_MUN[c].replace(/^./, x => x.toUpperCase()))}</b><span class="resum-mun">${l.length} telèfons</span></summary>` +
+        `<div class="cos-plega">${perCat(l)}</div></details>`;
+    }).join("") +
+    `<p class="font">Fonts: Municat i Directori de centres docents (dades obertes de la Generalitat), i La TdG. ` +
+    `Per a qualsevol emergència, truca al 112.${of && of.generat ? " Dades oficials actualitzades el " + esc(dataDMA(of.generat)) + "." : ""}</p>`;
+}
+
 async function carregaNatura() {
   const cos = document.getElementById("naturaCos");
   if (!cos) return;
@@ -2743,6 +2812,7 @@ async function inicia() {
     carregaDea();
     carregaNatura();
     carregaServeis();
+    carregaTelefons();
     carregaEsports();
   } catch (e) {
     document.getElementById("sub").textContent = triat ? "No hi ha dades d'aquest dia." : "Encara no hi ha dades publicades.";
