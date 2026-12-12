@@ -15,26 +15,35 @@
 //    s'entren a mà (dades/esports-manual.json del repo latdg/tauler) des de la
 //    pàgina latdg.github.io/tauler/esports/.
 //
-// 5) TIRA DE TITULARS (afegit el 15.11.2026): desa la tria de les notícies que
-//    surten a la tira «Últimes notícies» de La TdG ampliada (dades/tira.json
-//    del repo latdg/tauler) des de la pàgina latdg.github.io/tauler/tira/.
+// 5) INSTITUT (afegit el 10.11.2026): calendari escolar, reunions, notes de
+//    feina i qualificacions del tauler personal (ignasicorney.github.io/tauler/),
+//    a la carpeta institut/ del repo PRIVAT latdg/noticies.
 //
-// 6) NECROLÒGIQUES (afegit el 12.12.2026): desa les correccions fetes a mà
+// 6) ASSISTENT (afegit l'11.11.2026): IA (Gemini) i corrector ortogràfic per a
+//    l'Institut del tauler personal: corregir redaccions, generar activitats,
+//    adaptar materials, crear rúbriques i comentaris de butlletí. Els textos
+//    arriben sense noms d'alumnes.
+//
+// 7) NECROLÒGIQUES (afegit el 12.12.2026): desa les correccions fetes a mà
 //    (difunts esborrats i camps editats) a dades/necrologiques-edicions.json
 //    del repo latdg/tauler, des de la pàgina latdg.github.io/tauler/necrologiques/.
 //    El tauler en directe les aplica a l'historial (i no torna a afegir els esborrats).
 //
-// 7) TELÈFONS D'INTERÈS (afegit el 12.12.2026): desa els telèfons que s'editen a
+// 8) TELÈFONS D'INTERÈS (afegit el 12.12.2026): desa els telèfons que s'editen a
 //    mà (dades/telefons.json del repo latdg/tauler) des de la pàgina
 //    latdg.github.io/tauler/telefons/. Els oficials (ajuntaments i escoles) els
 //    posa sol el workflow «Telèfons d'interès» a dades/telefons-oficials.json.
 //
 // Sempre amb la mateixa clau que els llamps.
 //
+// 08.12.2026: lectura i desament de GitHub alleugerits (llegeix i shaActual)
+// perquè el Worker no passi del límit de CPU del pla gratuït (10 ms).
+//
 // Variables secretes del Worker (Settings > Variables and Secrets):
 //   PIN       la clau (la mateixa que el Worker latdg-llamps)
 //   GH_TOKEN  testimoni de GitHub (fine-grained) amb permís «Contents: Read and
 //             write» sobre latdg/tauler i latdg/noticies
+//   GEMINI_KEY clau de l'API de Gemini (aistudio.google.com) per a l'assistent (11.11.2026)
 //
 // Peticions (POST, JSON, sempre amb «pin»):
 //   { accio: "llegeix" }                          → agenda
@@ -49,6 +58,10 @@
 //   { accio: "fonoteca-desa", fonoteca, sha }     → desa dades/fonoteca.json
 //   { accio: "tira-llegeix" }                     → { tria, sha }       (15.11.2026)
 //   { accio: "tira-desa", tria, sha }             → desa dades/tira.json
+//   { accio: "institut-llegeix" }                 → { dades, sha, alumnes }   (10.11.2026)
+//   { accio: "institut-desa", dades, sha }        → desa institut/dades.json
+//   { accio: "ia", sistema, text, imatge, json }  → { resposta }   (Gemini; imatge en base64 JPEG/PNG)
+//   { accio: "ortografia", text, llengua }        → { errors }     (ca: Softcatalà · es: LanguageTool)
 //   { accio: "necro-llegeix" }                    → { edicions, sha }   (12.12.2026)
 //   { accio: "necro-desa", edicions, sha }        → desa dades/necrologiques-edicions.json
 //   { accio: "telefons-llegeix" }                 → { telefons, sha }   (12.12.2026)
@@ -66,7 +79,9 @@ const TELEFONS = { repo: "latdg/tauler", cami: "dades/telefons.json" };   // 12.
 const FCF = { repo: "latdg/tauler", cami: "dades/esports-fcf.json" };   // 09.11.2026
 const GRUPS_FCF = ["58161863", "58161891", "58161893", "58162320"];
 const EQUIPS_ESPORTS = ["atletic_bisbalenc", "monells_a", "monells_b", "la_pera", "la_pera_femeni", "sol_girones", "sol_girones_sots25", "ctt_la_bisbal"];   // 28.11.2026: + tennis taula
-const ORIGENS = ["https://latdg.github.io"];
+const INSTITUT = { repo: "latdg/noticies", dades: "institut/dades.json", alumnes: "institut/alumnes.json" };   // 10.11.2026
+const ORIGENS = ["https://latdg.github.io", "https://ignasicorney.github.io"];
+const MODELS_IA = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash"];   // si un s'esgota, prova el següent
 
 export default {
   async fetch(req, env) {
@@ -161,8 +176,11 @@ export default {
       if (cos.accio === "esports-fcf-desa") {
         const fcf = netejaFcf(cos.fcf);
         if (!fcf) return resposta({ ok: false, error: "El fitxer no és el del marcador de la FCF (futbol-tdg.json)." }, 400);
-        const { sha } = await gh.llegeix(FCF.repo, FCF.cami, null);
-        await gh.desa(FCF.repo, FCF.cami, fcf, sha, "Futbol: fitxer de la FCF pujat des de casa", "La TdG (esports)");
+        // 08.12.2026: el fitxer de la FCF fa més de mig MB. Abans es descarregava
+        // sencer (dues vegades) només per saber-ne el sha i el Worker passava del
+        // límit de CPU; ara se'n demana només el sha i es desa sense sagnat.
+        const sha = await gh.sha(FCF.repo, FCF.cami);
+        await gh.desa(FCF.repo, FCF.cami, fcf, sha, "Futbol: fitxer de la FCF pujat des de casa", "La TdG (esports)", true);
         return resposta({ ok: true, generat: fcf.generat });
       }
 
@@ -178,6 +196,66 @@ export default {
         const fonoteca = { actualitzat: new Date().toISOString(), audios: audios.sort((a, b) => (b.data + b.fitxer).localeCompare(a.data + a.fitxer)) };
         const sha = await gh.desa(FONOTECA.repo, FONOTECA.cami, fonoteca, cos.sha, "Fonoteca (" + audios.length + " fitxes)", "La TdG (fonoteca)");
         return resposta({ ok: true, fonoteca, sha });
+      }
+
+      // ---------------- INSTITUT (10.11.2026) ----------------
+      if (cos.accio === "institut-llegeix") {
+        const [d, a] = await Promise.all([
+          gh.llegeix(INSTITUT.repo, INSTITUT.dades, null),
+          gh.llegeix(INSTITUT.repo, INSTITUT.alumnes, null)
+        ]);
+        return resposta({ ok: true, dades: d.dades, sha: d.sha, alumnes: a.dades });
+      }
+
+      if (cos.accio === "institut-desa") {
+        const d = cos.dades;
+        if (!d || typeof d !== "object" || !Array.isArray(d.activitats) || !Array.isArray(d.reunions) || typeof d.notes !== "string")
+          return resposta({ ok: false, error: "Les dades de l'Institut no són vàlides." }, 400);
+        if (JSON.stringify(d).length > 900000) return resposta({ ok: false, error: "Les dades de l'Institut són massa grans." }, 413);
+        const sha = await gh.desa(INSTITUT.repo, INSTITUT.dades, d, cos.sha, "Institut: dades actualitzades", "Tauler personal");
+        return resposta({ ok: true, sha });
+      }
+
+      // ---------------- ASSISTENT (11.11.2026) ----------------
+      if (cos.accio === "ia") {
+        if (!env.GEMINI_KEY) return resposta({ ok: false, error: "Falta la variable secreta GEMINI_KEY al Worker." }, 500);
+        const text = String(cos.text || "").slice(0, 60000);
+        const parts = [];
+        if (cos.imatge && typeof cos.imatge === "object" && /^image\/(jpeg|png|webp)$/.test(cos.imatge.tipus || "") && String(cos.imatge.dades || "").length < 7000000)
+          parts.push({ inline_data: { mime_type: cos.imatge.tipus, data: String(cos.imatge.dades) } });
+        if (text) parts.push({ text });
+        if (!parts.length) return resposta({ ok: false, error: "No hi ha res per enviar." }, 400);
+        const peticio = {
+          system_instruction: { parts: [{ text: String(cos.sistema || "").slice(0, 20000) }] },
+          contents: [{ role: "user", parts }],
+          generationConfig: Object.assign({ temperature: 0.4 }, cos.json ? { response_mime_type: "application/json" } : {})
+        };
+        let darrerError = "";
+        for (const model of MODELS_IA) {
+          const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
+            method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_KEY }, body: JSON.stringify(peticio)
+          });
+          if (r.status === 429 || r.status === 404 || r.status >= 500) { darrerError = model + ": " + r.status; continue; }
+          const d = await r.json();
+          if (!r.ok) return resposta({ ok: false, error: "Gemini: " + ((d.error && d.error.message) || r.status) }, 502);
+          const out = ((d.candidates || [])[0] || {}).content;
+          const resp = out && out.parts ? out.parts.map(p => p.text || "").join("") : "";
+          if (!resp) { darrerError = model + ": resposta buida"; continue; }
+          return resposta({ ok: true, resposta: resp, model });
+        }
+        return resposta({ ok: false, error: "La IA no està disponible ara mateix (" + darrerError + "). Torna-ho a provar d'aquí a una estona." }, 503);
+      }
+
+      if (cos.accio === "ortografia") {
+        const text = String(cos.text || "").slice(0, 20000);
+        if (!text.trim()) return resposta({ ok: true, errors: [] });
+        const es = cos.llengua === "es";
+        const url = es ? "https://api.languagetool.org/v2/check" : "https://api.softcatala.org/corrector/v2/check";
+        const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ text, language: es ? "es" : "ca-ES" }) });
+        if (!r.ok) return resposta({ ok: false, error: "El corrector no ha respost (" + r.status + ")." }, 502);
+        const d = await r.json();
+        const errors = (d.matches || []).map(m => ({ inici: m.offset, llarg: m.length, original: text.substr(m.offset, m.length), missatge: m.message, suggeriments: (m.replacements || []).slice(0, 3).map(x => x.value), tipus: (m.rule && m.rule.issueType) || "" }));
+        return resposta({ ok: true, errors });
       }
 
       // ---------------- TIRA DE TITULARS (15.11.2026) ----------------
@@ -241,11 +319,25 @@ function github(token) {
     }
   });
 
+  // 08.12.2026: el sha es treu de la llista de la carpeta (petita) en lloc de
+  // descarregar el fitxer sencer, que amb la fonoteca o l'Institut feia passar
+  // el Worker del límit de CPU del pla gratuït.
   async function shaActual(repo, cami) {
-    const r = await crida(repo, "/contents/" + cami + "?ref=main");
+    const tall = cami.lastIndexOf("/");
+    const carpeta = tall === -1 ? "" : cami.slice(0, tall);
+    const nom = cami.slice(tall + 1);
+    const r = await crida(repo, "/contents/" + carpeta + "?ref=main");
     if (r.status === 404) return null;
     if (!r.ok) throw new Error("GitHub " + r.status);
-    return (await r.json()).sha;
+    const llista = await r.json();
+    const fitxer = Array.isArray(llista) ? llista.find(f => f.name === nom && f.type === "file") : null;
+    if (fitxer) return fitxer.sha;
+    // Si no surt a la llista (fitxer nou o carpeta de més de 1.000 fitxers),
+    // es pregunta pel fitxer directament, com abans.
+    const d = await crida(repo, "/contents/" + cami + "?ref=main");
+    if (d.status === 404) return null;
+    if (!d.ok) throw new Error("GitHub " + d.status);
+    return (await d.json()).sha;
   }
 
   return {
@@ -254,7 +346,11 @@ function github(token) {
       if (r.status === 404) return { dades: perDefecte, sha: null };
       if (!r.ok) throw new Error("GitHub " + r.status + (r.status === 404 || r.status === 403 ? " (revisa el permís del testimoni)" : ""));
       const d = await r.json();
-      const bytes = Uint8Array.from(atob(d.content.replace(/\n/g, "")), c => c.charCodeAt(0));
+      // 08.12.2026: bucle normal en lloc de Uint8Array.from amb una funció per
+      // caràcter (molt més ràpid amb els fitxers grossos).
+      const bin = atob(d.content.replace(/\n/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
       return { dades: JSON.parse(new TextDecoder().decode(bytes)), sha: d.sha };
     },
 
@@ -266,13 +362,27 @@ function github(token) {
       return Array.isArray(d) ? d : [];
     },
 
-    async desa(repo, cami, dades, shaPagina, missatge, autor) {
+    // 08.12.2026: per saber el sha d'un fitxer sense descarregar-lo.
+    async sha(repo, cami) {
+      return shaActual(repo, cami);
+    },
+
+    async desa(repo, cami, dades, shaPagina, missatge, autor, compacte) {
       const actual = await shaActual(repo, cami);
       if (actual && shaPagina !== actual) { const e = new Error("conflicte"); e.conflicte = true; throw e; }
-      const text = JSON.stringify(dades, null, 1) + "\n";
-      const bytes = new TextEncoder().encode(text);
-      let bin = "";
-      for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode(...bytes.subarray(i, i + 8192));
+      const text = (compacte ? JSON.stringify(dades) : JSON.stringify(dades, null, 1)) + "\n";
+      // 08.12.2026: base64 en UTF-8 per la via ràpida (el resultat és idèntic
+      // al d'abans, però gasta menys de la meitat de CPU).
+      let bin;
+      try {
+        bin = unescape(encodeURIComponent(text));
+      } catch (e) {
+        // Un emoji partit per la meitat (en retallar un text llarg) fa fallar la
+        // via ràpida: llavors es fa com abans.
+        const bytes = new TextEncoder().encode(text);
+        bin = "";
+        for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode(...bytes.subarray(i, i + 8192));
+      }
       const r = await crida(repo, "/contents/" + cami, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
@@ -437,17 +547,18 @@ function netejaFonoteca(llista) {
   return surt;
 }
 
-// Tira de titulars (15.11.2026). Les notícies amagades i les editades es guarden amb el dia en
-// què es van amagar i se'n van soles al cap de 10 dies (ja no surten al resum).
+// Tira de titulars (15.11.2026). Les notícies amagades i les editades (19.11.2026)
+// es guarden amb el dia en què es van amagar o editar i se'n van soles al cap de
+// 10 dies (ja no surten al resum).
 // Les afegides a mà poden tenir data de caducitat («fins»).
 function netejaTira(t) {
   if (!t || typeof t !== "object") return null;
   const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);
   const amagats = Array.isArray(t.amagats) ? t.amagats : [];
   const mitjans = Array.isArray(t.mitjansAmagats) ? t.mitjansAmagats : [];
-  const editats = Array.isArray(t.editats) ? t.editats : [];
-  if (editats.length > 2000) return null;
+  const editats = Array.isArray(t.editats) ? t.editats : [];   // 19.11.2026
   const afegits = Array.isArray(t.afegits) ? t.afegits : [];
+  if (editats.length > 2000) return null;
   if (amagats.length > 2000 || mitjans.length > 200 || afegits.length > 50) return null;
   const limit = new Date(Date.now() - 10 * 864e5).toISOString().slice(0, 10);
   const avui = new Date().toISOString().slice(0, 10);
@@ -461,6 +572,7 @@ function netejaTira(t) {
     vistos.add(clau);
     nets.push({ clau, dia });
   }
+  // Titulars editats a mà (19.11.2026): text nou i, si cal, mitjà nou.
   const nousEditats = [], vistosE = new Set();
   for (const a of editats) {
     if (!a || typeof a !== "object") return null;
