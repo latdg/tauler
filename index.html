@@ -481,7 +481,7 @@ const kmCa = k => String(k || "").replace(/(\d)\.(\d)/g, "$1,$2");
 
 // 09.11.2026: BLOCS PLEGATS a La TdG ampliada (només es veu el títol; s'obren en clicar-hi).
 // Incendis i sequera i focus de calor, plegats tot l'any excepte a l'estiu (del 21.06 al 22.09).
-const RX_PLEGAT = /tel[èe]fons d'inter|rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada/i;   // 12.11.2026: també la radiació ultraviolada
+const RX_PLEGAT = /rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada/i;   // 12.11.2026: també la radiació ultraviolada
 const RX_PLEGAT_FORA_ESTIU = /incendi|focus de calor/i;
 function esEstiu(d = new Date()) {
   const md = (d.getMonth() + 1) * 100 + d.getDate();
@@ -1650,7 +1650,7 @@ const BISBAL_LL = [41.9597, 3.0386];
 // Cada bloc va al seu apartat, pel nom curt de la barra de navegació. Un bloc que
 // no surt a la llista va al final (així no se'n perd cap si se n'afegeix un de nou).
 const APARTATS = [
-  ["📌 El que cal saber avui", ["Agenda", "Farmàcies", "Telèfons", "Necrològiques"]],
+  ["📌 El que cal saber avui", ["Telèfons", "Agenda", "Farmàcies", "Necrològiques"]]   // 12.12.2026: telèfons a dalt de tot, desplegats,
   ["⚠️ Avisos i emergències", ["Avisos meteorològics", "Protecció Civil", "Bombers", "Incendis i sequera", "Focus de calor", "Llamps", "Terratrèmols"]],
   ["🚗 Trànsit i mobilitat", ["Trànsit", "Busos", "Balises V16", "Carburants", "Recàrrega", "Aviació"]],
   ["💡 Subministraments i serveis", ["Preu de la llum", "Talls de llum", "Talls d'aigua", "Desfibril·ladors", "Antenes", "Cobertura del 112"]],
