@@ -1,8 +1,9 @@
 {
- "generat": "2026-12-11T23:46:40+00:00",
+ "generat": "2026-12-12T22:30:39+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)"
+  "Odeón Girona (Salt)",
+  "Cinema Montgrí"
  ],
  "films": [
   {
@@ -1388,64 +1389,6 @@
    "vots": 302,
    "plataformes": [],
    "plataformesUrl": ""
-  },
-  {
-   "key": "en el corazon de la bestia",
-   "titol": "En el cor de la bèstia",
-   "titolFont": "En el corazón de la bestia",
-   "sinopsi": "Després de sobreviure a un brutal accident aeri, un oficial de Forces Especials i el seu gos de combat queden atrapats en el cor indomable d'Alaska. Enfront d'una naturalesa implacable, tots dos hauran de lluitar al límit per sobreviure. Dirigida per David Ahir, EN EL CORAZÓN DE LA BÈSTIA és un intens i emocionant thriller d'aventures sobre lleialtat, coratge i el vincle indestructible entre un soldat i el seu company més fidel en el seu major desafiament.",
-   "durada": "101",
-   "genere": "Acció",
-   "edat": "12 anys",
-   "director": "David Ayer",
-   "actors": "Brad Pitt, Anna Lambe, J.K. Simmons",
-   "estrena": "2026-09-25",
-   "poster": "https://image.tmdb.org/t/p/w342/tYZ0SvlKOEj6BMHD8gfufRRd1sm.jpg",
-   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-12",
-     "hora": "22:40",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-14",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-15",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-16",
-     "hora": "22:40",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "22:40",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10509"
-   },
-   "nota": 7.925,
-   "vots": 1494,
-   "plataformes": [],
-   "plataformesUrl": "https://www.themoviedb.org/movie/1263337-heart-of-the-beast/watch?locale=ES"
   },
   {
    "key": "la odisea",
@@ -3111,6 +3054,34 @@
    "plataformesUrl": ""
   },
   {
+   "key": "la pieta",
+   "titol": "La Pietà",
+   "titolFont": "La pietà",
+   "sinopsi": "Fa més d’un segle, Flosi Björnsson i els seus germans es van aïllar als peus de la glacera més gran d’Islàndia. Cap es va casar ni va tenir fills; van dedicar la seva vida a la glacera abans que ningú parlés del desgel. La granja ha restat tancada fins ara. El fotògraf Ragnar Axelsson hi torna i invoca la veu de Flosi, que atrau pelegrins. La glacera canta un rèquiem sota un sudari blanc.",
+   "durada": "",
+   "genere": "",
+   "edat": "",
+   "director": "Rafa Molés i Pepe Andreu",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
+   "web": "https://www.teatremundial.cat/ca/programacio/c/1141-la-pieta.html",
+   "sessions": [
+    {
+     "cinema": "Teatre Mundial",
+     "data": "2026-12-13",
+     "hora": "18:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 0,
+   "vots": 0,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "tiempos de ilusion",
    "titol": "Temps d'il·lusió",
    "titolFont": "Tiempos de ilusión",
@@ -3146,34 +3117,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "la pieta",
-   "titol": "La Pietà",
-   "titolFont": "La pietà",
-   "sinopsi": "Fa més d’un segle, Flosi Björnsson i els seus germans es van aïllar als peus de la glacera més gran d’Islàndia. Cap es va casar ni va tenir fills; van dedicar la seva vida a la glacera abans que ningú parlés del desgel. La granja ha restat tancada fins ara. El fotògraf Ragnar Axelsson hi torna i invoca la veu de Flosi, que atrau pelegrins. La glacera canta un rèquiem sota un sudari blanc.",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Rafa Molés i Pepe Andreu",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
-   "web": "https://www.teatremundial.cat/ca/programacio/c/1141-la-pieta.html",
-   "sessions": [
-    {
-     "cinema": "Teatre Mundial",
-     "data": "2026-12-13",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 0,
-   "vots": 0,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "la llagrima de buda sri lanka",
    "titol": "La llàgrima de buda - Sri lanka",
    "titolFont": "La llàgrima de buda - Sri lanka",
@@ -3196,6 +3139,64 @@
     }
    ],
    "entrades": {}
+  },
+  {
+   "key": "en el corazon de la bestia",
+   "titol": "En el cor de la bèstia",
+   "titolFont": "En el corazón de la bestia",
+   "sinopsi": "Després de sobreviure a un brutal accident aeri, un oficial de Forces Especials i el seu gos de combat queden atrapats en el cor indomable d'Alaska. Enfront d'una naturalesa implacable, tots dos hauran de lluitar al límit per sobreviure. Dirigida per David Ahir, EN EL CORAZÓN DE LA BÈSTIA és un intens i emocionant thriller d'aventures sobre lleialtat, coratge i el vincle indestructible entre un soldat i el seu company més fidel en el seu major desafiament.",
+   "durada": "101",
+   "genere": "Acció",
+   "edat": "12 anys",
+   "director": "David Ayer",
+   "actors": "Brad Pitt, Anna Lambe, J.K. Simmons",
+   "estrena": "2026-09-25",
+   "poster": "https://image.tmdb.org/t/p/w342/tYZ0SvlKOEj6BMHD8gfufRRd1sm.jpg",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-12",
+     "hora": "22:40",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-14",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-15",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-16",
+     "hora": "22:40",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-17",
+     "hora": "22:40",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10509"
+   },
+   "nota": 7.925,
+   "vots": 1494,
+   "plataformes": [],
+   "plataformesUrl": "https://www.themoviedb.org/movie/1263337-heart-of-the-beast/watch?locale=ES"
   },
   {
    "key": "dune parte tres",
@@ -4471,41 +4472,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "iron boy",
-   "titol": "Iron Boy",
-   "titolFont": "Iron Boy",
-   "sinopsi": "En una granja francesa dels anys vuitanta, en Christophe somia que un dia treballarà al costat del pare. Quan el metge li prescriu una cotilla metàl·lica, les",
-   "durada": "90",
-   "genere": "Animació",
-   "edat": "",
-   "director": "Louis Clichy",
-   "actors": "Gary Clichy (veu original), Rod Paradot (veu original), Dimitri Colas (veu original), Aurélie Vassort (veu original), Brune Moulin (veu original), Alexandre Astier (veu original), Jean-Pascal Zadi (veu original)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-   "web": "https://cinemamontgri.cat/iron-boy/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-19",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-20",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.147,
-   "vots": 68,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "el mal padre",
    "titol": "El mal padre",
    "titolFont": "El mal padre",
@@ -4517,7 +4483,7 @@
    "actors": "Eduard Fernández, Adam Jezierski, Francesco Carril, Meritxell Calvo, Cristina Plazas",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-   "web": "https://cinemamontgri.cat/el-mal-padre/",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6926-cinema-el-mal-padre.html",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -4583,6 +4549,41 @@
    "plataformesUrl": ""
   },
   {
+   "key": "iron boy",
+   "titol": "Iron Boy",
+   "titolFont": "Iron Boy",
+   "sinopsi": "En una granja francesa dels anys vuitanta, en Christophe somia que un dia treballarà al costat del pare. Quan el metge li prescriu una cotilla metàl·lica, les",
+   "durada": "90",
+   "genere": "Animació",
+   "edat": "",
+   "director": "Louis Clichy",
+   "actors": "Gary Clichy (veu original), Rod Paradot (veu original), Dimitri Colas (veu original), Aurélie Vassort (veu original), Brune Moulin (veu original), Alexandre Astier (veu original), Jean-Pascal Zadi (veu original)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
+   "web": "https://cinemamontgri.cat/iron-boy/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-19",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-20",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 8.147,
+   "vots": 68,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "projeccio del documental la llum de les hores",
    "titol": "Projecció del documental \"La Llum de les Hores\"",
    "titolFont": "Projecció del documental \"La Llum de les Hores\"",
@@ -4607,39 +4608,9 @@
    "entrades": {}
   },
   {
-   "key": "dumbo",
-   "titol": "Dumbo",
-   "titolFont": "Dumbo (1941)",
-   "sinopsi": "En Dumbo, un elefant que acaba de néixer en un circ, és objecte de burla per les seves orelles enormes. Quan el separen de la mare, el ratolí Timoteu es fa",
-   "durada": "64",
-   "genere": "Animació, Familiar",
-   "edat": "",
-   "director": "Ben Sharpsteen (direcció supervisada), Norman Ferguson, Bill Roberts, Jack Kinney, Wilfred Jackson i Samuel Armstrong",
-   "actors": "Edward Brophy, Verna Felton, Sterling Holloway i Cliff Edwards (veus originals)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/7CRYPZjqkyzUK2sBNq83pvmEUvn.jpg",
-   "web": "https://cinemamontgri.cat/dumbo-1941/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-22",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 6.99,
-   "vots": 5477,
-   "plataformes": [
-    "Disney+"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/11360-dumbo/watch?locale=ES"
-  },
-  {
    "key": "que bello es vivir",
    "titol": "Que bonic que és viure",
-   "titolFont": "¡Qué bello es vivir! (1946)",
+   "titolFont": "¡Que bello es vivir!",
    "sinopsi": "La nit de Nadal, un problema a l’entitat de crèdit familiar porta George Bailey a pensar que ha fallat a tothom. A Bedford Falls, però, moltes persones li",
    "durada": "130",
    "genere": "Drama, Fantàstic",
@@ -4648,7 +4619,7 @@
    "actors": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/v10JOzUUJBvq9exvDSfDjDTISOt.jpg",
-   "web": "https://cinemamontgri.cat/que-bello-es-vivir-1946/",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6927-cinema-que-bello-es-vivir.html",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -4679,6 +4650,36 @@
     "Filmin"
    ],
    "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
+  },
+  {
+   "key": "dumbo",
+   "titol": "Dumbo",
+   "titolFont": "Dumbo (1941)",
+   "sinopsi": "En Dumbo, un elefant que acaba de néixer en un circ, és objecte de burla per les seves orelles enormes. Quan el separen de la mare, el ratolí Timoteu es fa",
+   "durada": "64",
+   "genere": "Animació, Familiar",
+   "edat": "",
+   "director": "Ben Sharpsteen (direcció supervisada), Norman Ferguson, Bill Roberts, Jack Kinney, Wilfred Jackson i Samuel Armstrong",
+   "actors": "Edward Brophy, Verna Felton, Sterling Holloway i Cliff Edwards (veus originals)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/7CRYPZjqkyzUK2sBNq83pvmEUvn.jpg",
+   "web": "https://cinemamontgri.cat/dumbo-1941/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-22",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 6.99,
+   "vots": 5477,
+   "plataformes": [
+    "Disney+"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/11360-dumbo/watch?locale=ES"
   },
   {
    "key": "101 dalmates",
@@ -4739,10 +4740,24 @@
      "preu": ""
     },
     {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-26",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
      "cinema": "Cinema Montgrí",
      "data": "2026-12-27",
      "hora": "17:00",
      "format": "CAT",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-27",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     },
     {
@@ -4753,10 +4768,31 @@
      "preu": ""
     },
     {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-28",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
      "cinema": "Cinema Montgrí",
      "data": "2026-12-29",
      "hora": "17:00",
      "format": "CAT",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-29",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-30",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     }
    ],
