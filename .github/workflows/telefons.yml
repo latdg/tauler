@@ -1,0 +1,40 @@
+# Telèfons d'interès: dades oficials — La TdG · 12.12.2026
+# Ajuntaments (Municat) i centres docents (Departament d'Educació), un cop per setmana.
+name: Telèfons d'interès
+
+on:
+  schedule:
+    - cron: "17 6 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telefons
+  cancel-in-progress: false
+
+jobs:
+  telefons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Genera i desa
+        run: |
+          python telefons/telefons.py || true
+          git config user.name "La TdG (telèfons)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add telefons/registre.txt; git add dades/telefons-oficials.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Sense canvis"; exit 0; fi
+          git commit -qm "Telèfons d'interès: dades oficials ($(TZ=Europe/Madrid date '+%d.%m.%Y'))"
+          for intent in 1 2 3 4 5 6; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((intent * 10))
+            git fetch -q origin main && git rebase -q origin/main || { git rebase --abort; exit 1; }
+          done
+          exit 1
