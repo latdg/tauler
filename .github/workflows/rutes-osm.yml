@@ -1,0 +1,31 @@
+# Rutes de La Palanca — La TdG · 12.12.2026
+# Baixa un cop les dades d'OpenStreetMap de la zona per traçar les rutes (es pot tornar a llançar a mà).
+name: Rutes (dades d'OpenStreetMap)
+on:
+  workflow_dispatch:
+  push:
+    paths: ['rutes/eines/baixa_osm.py', '.github/workflows/rutes-osm.yml']
+permissions:
+  contents: write
+concurrency:
+  group: rutes-osm
+  cancel-in-progress: false
+jobs:
+  baixa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar camins i llocs d'OpenStreetMap
+        run: python3 rutes/eines/baixa_osm.py
+      - name: Desar al repositori
+        run: |
+          git config user.name "La TdG (rutes)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rutes/eines/osm.json
+          git commit -qm "Rutes: dades d'OpenStreetMap de la zona" || exit 0
+          for intent in 1 2 3 4 5 6; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((intent * 5)); git pull -q --rebase origin main
+          done
+          exit 1
