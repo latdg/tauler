@@ -493,7 +493,7 @@ function netejaTira(t) {
 const CAMPS_NECRO = ["nom", "edat", "dataMort", "vetlla", "ceremonia", "dataFuneral", "detall", "biografia"];
 // Telèfons d'interès (12.12.2026)
 const MUNS_TEL = ["general", "17022", "17902", "17057", "17901", "17205"];
-const CATS_TEL = ["emergencies", "administracio", "salut", "ensenyament", "serveis", "equipaments", "cultura", "territori", "altres"];
+const CATS_TEL = ["emergencies", "administracio", "salut", "ensenyament", "serveis", "equipaments", "cultura", "mitjans", "territori", "altres"];   // 12.12.2026: + mitjans de comunicació
 function netejaTelefons(t) {
   if (!t || !Array.isArray(t.entrades) || t.entrades.length > 2000) return null;
   const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);

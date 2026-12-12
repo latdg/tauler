@@ -2097,7 +2097,7 @@ function textHorari(fr) {
 // els de dades/telefons.json que estan «revisat» (s'editen a telefons/ amb la clau).
 const CATS_TEL = [["emergencies", "🚨 Emergències i seguretat"], ["administracio", "🏛️ Administració"], ["salut", "🩺 Salut"],
   ["ensenyament", "🎓 Ensenyament"], ["serveis", "🔧 Serveis i avaries"], ["equipaments", "🏟️ Equipaments"],
-  ["cultura", "🎭 Cultura i lleure"], ["territori", "🌳 Territori i turisme"], ["altres", "📌 Altres"]];
+  ["cultura", "🎭 Cultura i lleure"], ["mitjans", "📻 Mitjans de comunicació"], ["territori", "🌳 Territori i turisme"], ["altres", "📌 Altres"]];
 const telFmt = t => {
   t = String(t || "").replace(/\D/g, "");
   if (t.length === 9 && /^[89]0/.test(t)) return t.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3");

@@ -105,7 +105,7 @@ const MUNS = [["general", "Tots els municipis (generals)"], ["17022", "La Bisbal
   ["17901", "Cruïlles, Monells i Sant Sadurní de l'Heura"], ["17205", "Ullastret"]];
 const CATS = [["emergencies", "🚨 Emergències i seguretat"], ["administracio", "🏛️ Administració"], ["salut", "🩺 Salut"],
   ["ensenyament", "🎓 Ensenyament"], ["serveis", "🔧 Serveis i avaries"], ["equipaments", "🏟️ Equipaments"],
-  ["cultura", "🎭 Cultura i lleure"], ["territori", "🌳 Territori i turisme"], ["altres", "📌 Altres"]];
+  ["cultura", "🎭 Cultura i lleure"], ["mitjans", "📻 Mitjans de comunicació"], ["territori", "🌳 Territori i turisme"], ["altres", "📌 Altres"]];
 const NOM_MUN = Object.fromEntries(MUNS), NOM_CAT = Object.fromEntries(CATS);
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
