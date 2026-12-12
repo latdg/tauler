@@ -2148,7 +2148,7 @@ async function carregaTelefons() {
         `<div class="cos-plega">${perCat(l)}</div></details>`;
     }).join("") +
     `<p class="font">Fonts: Municat i Directori de centres docents (dades obertes de la Generalitat), i La TdG. ` +
-    `Per a qualsevol emergència, truca al 112.${of && of.generat ? " Dades oficials actualitzades el " + esc(dataDMA(of.generat)) + "." : ""}</p>`;
+    `${of && of.generat ? "Dades oficials actualitzades el " + esc(dataDMA(of.generat)) + "." : ""}</p>`;
 }
 
 async function carregaNatura() {
