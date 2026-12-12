@@ -1,11 +1,56 @@
 {
- "actualitzat": "2026-12-12T22:11:39.869Z",
+ "actualitzat": "2026-12-12T22:16:33.053Z",
  "nota": "",
  "entrades": [
   {
+   "id": "t067",
+   "mun": "17022",
+   "cat": "equipaments",
+   "nom": "Parròquia de Cruïlles, Monells i Sant Sadurní de l'Heura",
+   "tels": [
+    "972640525"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
+  {
+   "id": "t066",
+   "mun": "17901",
+   "cat": "salut",
+   "nom": "Farmàcia de Cruïlles",
+   "tels": [
+    "972643284"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
+  {
+   "id": "t065",
+   "mun": "17022",
+   "cat": "territori",
+   "nom": "Forestals",
+   "tels": [
+    "972640258"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
+  {
    "id": "t064",
    "mun": "17901",
-   "cat": "altres",
+   "cat": "salut",
    "nom": "Consultori mèdic de Sant Sadurní de l'Heura",
    "tels": [
     "972646963"
@@ -20,7 +65,7 @@
   {
    "id": "t063",
    "mun": "17901",
-   "cat": "altres",
+   "cat": "salut",
    "nom": "Consultori mèdic de Monells",
    "tels": [
     "972630124"
@@ -35,7 +80,7 @@
   {
    "id": "t062",
    "mun": "17901",
-   "cat": "altres",
+   "cat": "salut",
    "nom": "Consultori mèdic de Cruïlles",
    "tels": [
     "972640573"
