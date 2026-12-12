@@ -14,6 +14,9 @@
   01.11.2026: cerca per camp (nom, vetlla, cerimònia, biografia) i filtres per mes i
   per municipi, que s'omplen sols amb el que hi ha a l'historial.
   02.11.2026: cerca per data de mort (un dia concret o, amb «Fins al», un interval).
+  12.12.2026: amb la clau (la dels llamps i l'agenda) es poden esborrar i editar difunts.
+  Les correccions es desen a dades/necrologiques-edicions.json (Worker latdg-agenda) i el
+  tauler en directe les aplica a l'historial: un difunt esborrat ja no hi torna a entrar.
 -->
 <style>
 :root{--fons:#f6f5f2;--targeta:#fff;--text:#1d1d1b;--suau:#6b6b66;--linia:#e3e1db;--accent:#b4462c}
@@ -51,6 +54,23 @@ section{background:var(--targeta);border:1px solid var(--linia);border-radius:12
 .buit{color:var(--suau)}
 .avis{color:var(--suau);font-size:.85rem;margin:0 0 12px}
 .font{color:var(--suau);font-size:.85rem;margin:8px 0 0}
+/* 12.12.2026: edició amb clau */
+.gestio{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.gestio input{width:auto;height:auto}
+.btn{font:inherit;font-size:.9rem;padding:6px 12px;border:1px solid var(--accent);border-radius:999px;background:var(--targeta);color:var(--accent);cursor:pointer}
+.btn.ple{background:var(--accent);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.accions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.accions .btn{padding:3px 10px;font-size:.85rem}
+.fitxa.editada{border-left-color:#c98a1a}
+.ed{display:grid;gap:6px}
+.ed label{display:flex;flex-direction:column;font-size:.8rem;color:var(--suau)}
+.ed input,.ed textarea{font:inherit;font-size:.95rem;width:100%;padding:6px 8px;border:1px solid var(--linia);border-radius:8px;background:var(--targeta);color:var(--text)}
+.ed textarea{min-height:4.5em;resize:vertical}
+.barra{position:sticky;bottom:0;z-index:5;background:var(--targeta);border:1px solid var(--linia);border-radius:12px;padding:10px 12px;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;box-shadow:0 -2px 10px rgba(0,0,0,.06)}
+.barra .estat{flex:1 1 100%;font-size:.9rem;color:var(--suau);margin:0}
+.esborrades{font-size:.9rem;margin:0 0 12px}
+.esborrades li{margin:4px 0}
 </style>
 <!-- Visites (GoatCounter, sense galetes) · 01.11.2026 -->
 <script data-goatcounter="https://latdg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -90,15 +110,30 @@ section{background:var(--targeta);border:1px solid var(--linia);border-radius:12
     </label>
     <button type="button" id="netejar" hidden>Treure els filtres</button>
   </div>
+  <div class="gestio" id="gestio">
+    <button type="button" class="btn" id="obre">🔒 Editar o esborrar (amb clau)</button>
+    <span id="clau" hidden>
+      <input type="password" id="pin" placeholder="Clau" autocomplete="current-password" size="10">
+      <button type="button" class="btn ple" id="entra">Entra</button>
+      <label style="font-size:.85rem"><input type="checkbox" id="recorda"> Recorda la clau</label>
+    </span>
+    <button type="button" class="btn" id="surt" hidden>Surt de l'edició</button>
+  </div>
 </header>
 <main>
   <section>
     <p class="avis" id="avisMes" hidden></p>
     <div id="cos"><p class="buit">Carregant…</p></div>
     <div class="pagines" id="pagines"></div>
+    <div id="esborrades" class="esborrades" hidden></div>
     <p class="font">Necrològiques dels cinc municipis recollides de Mémora i del Diari de Girona.
       <a href="../">Tornar a La TdG ampliada</a></p>
   </section>
+  <div class="barra" id="barra" hidden>
+    <button type="button" class="btn ple" id="desa" disabled>Desa els canvis</button>
+    <button type="button" class="btn" id="descarta" disabled>Descarta</button>
+    <p class="estat" id="estat"></p>
+  </div>
 </main>
 <script>
 const PER_PAGINA = 20;
@@ -209,9 +244,141 @@ function fitxa(x) {
   else if (cerimoniaDetall(x)) l.push(`Cerimònia: ${esc(cerimoniaDetall(x))}.`);
   else if (dataNecro(x.dataFuneral)) l.push(`Funeral: ${dataCa(dataNecro(x.dataFuneral))}`);
   const det = detallNecro(x);
-  return `<article class="fitxa"><b>${esc(String(x.nom).toLocaleUpperCase("ca"))}</b>${l.length ? "<br>" + l.join("<br>") : ""}` +
-    (det ? `<br>${esc(det)}` : "") + `</article>`;
+  if (EDITANT && OBERTA === x._k) return editorFitxa(x);
+  const editada = EDITANT && TRIA.editats[x._k];
+  const accions = EDITANT ? `<div class="accions"><button type="button" class="btn" data-edita="${esc(x._k)}">✏️ Edita</button>` +
+    `<button type="button" class="btn" data-esborra="${esc(x._k)}">🗑️ Esborra</button></div>` : "";
+  return `<article class="fitxa${editada ? " editada" : ""}"><b>${esc(String(x.nom).toLocaleUpperCase("ca"))}</b>${l.length ? "<br>" + l.join("<br>") : ""}` +
+    (det ? `<br>${esc(det)}` : "") + accions + `</article>`;
 }
+
+// ---------------------------------------------------------------------------
+// 12.12.2026: EDICIÓ AMB CLAU. Les correccions (esborrats i camps editats) són a
+// dades/necrologiques-edicions.json; aquí s'apliquen en pantalla de seguida.
+// ---------------------------------------------------------------------------
+const WORKER = "https://latdg-agenda.ignasicorney.workers.dev";
+const CLAU_DESADA = "llampsPin";   // la mateixa clau que es desa a la pàgina dels llamps
+const CAMPS_ED = [["nom", "Nom"], ["edat", "Edat"], ["dataMort", "Data de mort (dd.mm.aaaa)"], ["vetlla", "Vetlla"],
+  ["ceremonia", "Cerimònia"], ["dataFuneral", "Data del funeral (dd/mm/aaaa)"], ["detall", "Text (Diari de Girona)"]];
+const $ = id => document.getElementById(id);
+const llegeixLS = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+const escriuLS = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+const copia = o => JSON.parse(JSON.stringify(o));
+const normalEd = e => ({ esborrats: (e && Array.isArray(e.esborrats)) ? e.esborrats : [], editats: (e && e.editats && typeof e.editats === "object") ? e.editats : {} });
+let ORIG = [], PUBLICA = normalEd(null), DESADA = null, TRIA = normalEd(null), SHA = null, PIN = "", EDITANT = false, OBERTA = null;
+
+function editorFitxa(x) {
+  const camps = CAMPS_ED.map(([c, nom]) => {
+    const v = esc(x[c] || "");
+    const gran = ["vetlla", "ceremonia", "detall"].includes(c);
+    return `<label>${nom}${gran ? `<textarea data-camp="${c}">${v}</textarea>` : `<input type="text" data-camp="${c}" value="${v}">`}</label>`;
+  }).join("");
+  return `<article class="fitxa"><div class="ed" data-ed="${esc(x._k)}">${camps}` +
+    `<div class="accions"><button type="button" class="btn ple" data-aplica="${esc(x._k)}">D'acord</button>` +
+    `<button type="button" class="btn" data-tanca="1">Cancel·la</button></div></div></article>`;
+}
+
+// Aplica les correccions a la llista original i torna a pintar.
+function recalcula() {
+  const ed = EDITANT ? TRIA : PUBLICA;
+  const fora = new Set(ed.esborrats);
+  TOTES = ORIG.filter(x => !fora.has(x._k)).map(x => {
+    const y = { ...x, ...(ed.editats[x._k] || {}) };
+    return { ...y, municipi: municipi(y) };
+  }).sort((a, b) => diaNecro(b).localeCompare(diaNecro(a)) || a.nom.localeCompare(b.nom, "ca"));
+  omplirFiltres();
+  pinta();
+  pintaEsborrades();
+  marcaCanvis();
+}
+function pintaEsborrades() {
+  const caixa = $("esborrades");
+  if (!EDITANT || !TRIA.esborrats.length) { caixa.hidden = true; return; }
+  const perClau = new Map(ORIG.map(x => [x._k, x]));
+  caixa.hidden = false;
+  caixa.innerHTML = `<b>🗑️ Esborrades (${TRIA.esborrats.length})</b><ul>` + TRIA.esborrats.map(k => {
+    const x = perClau.get(k);
+    return `<li>${esc(x ? x.nom : k)}${x && x.dataMort ? " · " + esc(x.dataMort) : ""} <button type="button" class="btn" data-restaura="${esc(k)}">↩️ Restaura</button></li>`;
+  }).join("") + `</ul>`;
+}
+const iguals = () => JSON.stringify(normalEd(DESADA)) === JSON.stringify(normalEd(TRIA));
+function marcaCanvis() {
+  if (!EDITANT) return;
+  const canvis = !iguals();
+  $("desa").disabled = !canvis; $("descarta").disabled = !canvis;
+  if (canvis && !/^(✅|❌|Desant)/.test($("estat").textContent)) $("estat").textContent = "Hi ha canvis sense desar.";
+  if (!canvis && $("estat").textContent === "Hi ha canvis sense desar.") $("estat").textContent = "";
+}
+async function crida(cos) {
+  const r = await fetch(WORKER, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pin: PIN, ...cos }) });
+  let d = {};
+  try { d = await r.json(); } catch (e) {}
+  if (!r.ok || !d.ok) { const err = new Error(d.error || ("HTTP " + r.status)); err.estat = r.status; err.conflicte = d.conflicte; throw err; }
+  return d;
+}
+const errText = e => e instanceof TypeError ? "No s'ha pogut connectar amb el Worker." : e.message;
+async function entra() {
+  PIN = $("pin").value.trim();
+  if (!PIN) { $("pin").focus(); return; }
+  $("barra").hidden = false;
+  $("estat").textContent = "Comprovant la clau…";
+  try {
+    const d = await crida({ accio: "necro-llegeix" });
+    DESADA = normalEd(d.edicions); TRIA = copia(DESADA); SHA = d.sha;
+    escriuLS(CLAU_DESADA, $("recorda").checked ? PIN : "");
+    EDITANT = true; OBERTA = null;
+    $("clau").hidden = true; $("obre").hidden = true; $("surt").hidden = false;
+    $("estat").textContent = "Amb ✏️ corregeixes una fitxa i amb 🗑️ l'esborres. Res no queda fet fins que prems «Desa els canvis».";
+    recalcula();
+  } catch (e) {
+    PIN = "";
+    $("estat").textContent = "❌ " + (e.estat === 400 && /desconeguda/i.test(e.message) ? "El Worker latdg-agenda encara no té la part de les necrològiques: cal enganxar-hi el codi nou (worker/latdg-agenda.js)." : errText(e));
+  }
+}
+async function desa() {
+  $("desa").disabled = true;
+  $("estat").textContent = "Desant…";
+  try {
+    const d = await crida({ accio: "necro-desa", edicions: TRIA, sha: SHA });
+    DESADA = normalEd(d.edicions); TRIA = copia(DESADA); SHA = d.sha; PUBLICA = copia(DESADA); OBERTA = null;
+    $("estat").textContent = "✅ Desat. L'historial i La TdG ampliada s'actualitzen en pocs minuts.";
+    recalcula();
+  } catch (e) {
+    if (e.conflicte) {
+      try { const d = await crida({ accio: "necro-llegeix" }); DESADA = normalEd(d.edicions); TRIA = copia(DESADA); SHA = d.sha; recalcula(); } catch (e2) {}
+      $("estat").textContent = "❌ Algú ha desat mentrestant. Ja tens les correccions noves carregades: torna a fer els canvis.";
+    } else $("estat").textContent = "❌ " + errText(e);
+    marcaCanvis();
+  }
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b || !EDITANT) return;
+  if (b.dataset.esborra) {
+    const k = b.dataset.esborra;
+    if (!TRIA.esborrats.includes(k)) TRIA.esborrats.push(k);
+    $("estat").textContent = "";
+    recalcula();
+  } else if (b.dataset.restaura) {
+    TRIA.esborrats = TRIA.esborrats.filter(k => k !== b.dataset.restaura);
+    $("estat").textContent = "";
+    recalcula();
+  } else if (b.dataset.edita) {
+    OBERTA = b.dataset.edita; pinta();
+  } else if (b.dataset.tanca) {
+    OBERTA = null; pinta();
+  } else if (b.dataset.aplica) {
+    const k = b.dataset.aplica, orig = ORIG.find(x => x._k === k) || {};
+    const caixa = b.closest(".ed"), canvis = {};
+    caixa.querySelectorAll("[data-camp]").forEach(c => {
+      const v = c.value.trim();
+      if (v !== String(orig[c.dataset.camp] || "").trim()) canvis[c.dataset.camp] = v;
+    });
+    if (Object.keys(canvis).length) TRIA.editats[k] = canvis; else delete TRIA.editats[k];
+    OBERTA = null; $("estat").textContent = "";
+    recalcula();
+  }
+});
 
 function pinta() {
   const t = pla(document.getElementById("cerca").value.trim());
@@ -284,7 +451,11 @@ function pinta() {
     const r = await fetch("../dades/necrologiques.json?v=" + Date.now());
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
-    TOTES = (d.llista || []).filter(x => x && x.nom).map(x => ({ ...x, municipi: municipi(x) })).sort((a, b) => diaNecro(b).localeCompare(diaNecro(a)) || a.nom.localeCompare(b.nom, "ca"));
+    try { const re = await fetch("../dades/necrologiques-edicions.json?v=" + Date.now()); if (re.ok) PUBLICA = normalEd(await re.json()); } catch (e) {}
+    ORIG = (d.llista || []).filter(x => x && x.nom).map(x => ({ ...x, _k: x.clau || String(x.nom).toUpperCase() }));
+    const fora = new Set(PUBLICA.esborrats);
+    TOTES = ORIG.filter(x => !fora.has(x._k)).map(x => { const y = { ...x, ...(PUBLICA.editats[x._k] || {}) }; return { ...y, municipi: municipi(y) }; })
+      .sort((a, b) => diaNecro(b).localeCompare(diaNecro(a)) || a.nom.localeCompare(b.nom, "ca"));
     const q = d.actualitzat ? new Date(d.actualitzat) : null, z = n => String(n).padStart(2, "0");
     document.getElementById("sub").textContent = `${TOTES.length} necrològiques` +
       (q ? ` · Actualitzat el ${z(q.getDate())}.${z(q.getMonth() + 1)}.${q.getFullYear()} a les ${z(q.getHours())}.${z(q.getMinutes())} h` : "");
@@ -302,6 +473,19 @@ function pinta() {
     ["mortDe", "mortFins"].forEach(id => document.getElementById(id).value = "");
     torna();
   };
+  // Edició amb clau (12.12.2026)
+  $("obre").onclick = () => { $("clau").hidden = false; $("pin").value = llegeixLS(CLAU_DESADA); $("recorda").checked = !!$("pin").value; if ($("pin").value) entra(); else $("pin").focus(); };
+  $("entra").onclick = entra;
+  $("pin").onkeydown = e => { if (e.key === "Enter") entra(); };
+  $("desa").onclick = desa;
+  $("descarta").onclick = () => { TRIA = copia(DESADA); OBERTA = null; $("estat").textContent = ""; recalcula(); };
+  $("surt").onclick = () => {
+    if (!iguals()) { $("estat").textContent = "Desa o descarta els canvis abans de sortir."; return; }
+    EDITANT = false; OBERTA = null; PIN = "";
+    $("barra").hidden = true; $("surt").hidden = true; $("obre").hidden = false;
+    recalcula();
+  };
+  window.addEventListener("beforeunload", e => { if (EDITANT && !iguals()) { e.preventDefault(); e.returnValue = ""; } });
   pinta();
 })();
 </script>

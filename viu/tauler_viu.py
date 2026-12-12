@@ -1667,12 +1667,22 @@ def necrologiques():
     return [{k: necro_corregeix(str(x.get(k) or "").strip()) for k in ("clau",) + NECRO_CAMPS} for x in llista if x.get("nom")]
 
 
+# 12.12.2026: correccions fetes a mà des de tauler/necrologiques (Worker latdg-agenda):
+# els difunts esborrats no hi tornen a entrar i els camps editats manen sobre els recollits.
+NECRO_EDICIONS = DADES / "necrologiques-edicions.json"
+
+
 def desa_necrologiques(noves, dia):
     cami = DADES / "necrologiques.json"
     arxiu = llegeix(cami, {})
+    edicions = llegeix(NECRO_EDICIONS, {})
+    esborrats = set(edicions.get("esborrats") or [])
+    editats = edicions.get("editats") or {}
     per_clau = {x["clau"] or x["nom"].upper(): x for x in (arxiu.get("llista") or [])}
     for x in noves:
         clau = x["clau"] or x["nom"].upper()
+        if clau in esborrats:
+            continue
         vell = per_clau.get(clau)
         if vell:
             vell.update({k: v for k, v in x.items() if v})    # un camp buit no esborra el que ja hi havia
@@ -1681,6 +1691,11 @@ def desa_necrologiques(noves, dia):
     def ordre(x):
         m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", x.get("dataMort") or x.get("dataFuneral") or "")
         return (f"{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}" if m else x.get("vist", ""), x.get("nom", ""))
+    for clau in esborrats:
+        per_clau.pop(clau, None)
+    for clau, camps in editats.items():
+        if clau in per_clau and isinstance(camps, dict):
+            per_clau[clau].update({k: str(v) for k, v in camps.items() if k in NECRO_CAMPS})
     for x in per_clau.values():    # 08.11.2026: també a l'historial ja desat
         for k in NECRO_CAMPS:
             if isinstance(x.get(k), str):

@@ -19,6 +19,11 @@
 //    surten a la tira «Últimes notícies» de La TdG ampliada (dades/tira.json
 //    del repo latdg/tauler) des de la pàgina latdg.github.io/tauler/tira/.
 //
+// 6) NECROLÒGIQUES (afegit el 12.12.2026): desa les correccions fetes a mà
+//    (difunts esborrats i camps editats) a dades/necrologiques-edicions.json
+//    del repo latdg/tauler, des de la pàgina latdg.github.io/tauler/necrologiques/.
+//    El tauler en directe les aplica a l'historial (i no torna a afegir els esborrats).
+//
 // Sempre amb la mateixa clau que els llamps.
 //
 // Variables secretes del Worker (Settings > Variables and Secrets):
@@ -39,6 +44,8 @@
 //   { accio: "fonoteca-desa", fonoteca, sha }     → desa dades/fonoteca.json
 //   { accio: "tira-llegeix" }                     → { tria, sha }       (15.11.2026)
 //   { accio: "tira-desa", tria, sha }             → desa dades/tira.json
+//   { accio: "necro-llegeix" }                    → { edicions, sha }   (12.12.2026)
+//   { accio: "necro-desa", edicions, sha }        → desa dades/necrologiques-edicions.json
 // Si algú altre ha desat entremig (el sha no coincideix), respon 409.
 // =============================================================================
 
@@ -47,6 +54,7 @@ const NOTICIES_REPO = "latdg/noticies";
 const ESPORTS = { repo: "latdg/tauler", cami: "dades/esports-manual.json" };
 const FONOTECA = { repo: "latdg/tauler", cami: "dades/fonoteca.json" };
 const TIRA = { repo: "latdg/tauler", cami: "dades/tira.json" };   // 15.11.2026
+const NECRO = { repo: "latdg/tauler", cami: "dades/necrologiques-edicions.json" };   // 12.12.2026
 const FCF = { repo: "latdg/tauler", cami: "dades/esports-fcf.json" };   // 09.11.2026
 const GRUPS_FCF = ["58161863", "58161891", "58161893", "58162320"];
 const EQUIPS_ESPORTS = ["atletic_bisbalenc", "monells_a", "monells_b", "la_pera", "la_pera_femeni", "sol_girones", "sol_girones_sots25", "ctt_la_bisbal"];   // 28.11.2026: + tennis taula
@@ -175,6 +183,19 @@ export default {
         if (!tria) return resposta({ ok: false, error: "La tria de la tira té dades que no són vàlides." }, 400);
         const sha = await gh.desa(TIRA.repo, TIRA.cami, tria, cos.sha, "Tira de titulars: " + tria.editats.length + " editades, " + tria.amagats.length + " amagades, " + tria.afegits.length + " afegides", "La TdG (tira)");
         return resposta({ ok: true, tria, sha });
+      }
+
+      // ---------------- NECROLÒGIQUES (12.12.2026) ----------------
+      if (cos.accio === "necro-llegeix") {
+        const { dades, sha } = await gh.llegeix(NECRO.repo, NECRO.cami, { esborrats: [], editats: {} });
+        return resposta({ ok: true, edicions: dades, sha });
+      }
+
+      if (cos.accio === "necro-desa") {
+        const edicions = netejaNecro(cos.edicions);
+        if (!edicions) return resposta({ ok: false, error: "Les correccions de les necrològiques tenen dades que no són vàlides." }, 400);
+        const sha = await gh.desa(NECRO.repo, NECRO.cami, edicions, cos.sha, "Necrològiques: " + edicions.esborrats.length + " esborrades, " + Object.keys(edicions.editats).length + " editades", "La TdG (necrològiques)");
+        return resposta({ ok: true, edicions, sha });
       }
 
       return resposta({ ok: false, error: "Acció desconeguda" }, 400);
@@ -445,4 +466,24 @@ function netejaTira(t) {
     mitjansAmagats: [...new Set(mitjans.map(m => txt(m, 80)).filter(Boolean))],
     afegits: nousAfegits
   };
+}
+
+// Necrològiques (12.12.2026): difunts esborrats (per clau) i camps corregits a mà.
+const CAMPS_NECRO = ["nom", "edat", "dataMort", "vetlla", "ceremonia", "dataFuneral", "detall", "biografia"];
+function netejaNecro(t) {
+  if (!t || typeof t !== "object") return null;
+  const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);
+  const esborrats = Array.isArray(t.esborrats) ? t.esborrats : [];
+  const editats = t.editats && typeof t.editats === "object" && !Array.isArray(t.editats) ? t.editats : {};
+  if (esborrats.length > 5000 || Object.keys(editats).length > 5000) return null;
+  const nets = [...new Set(esborrats.map(c => txt(c, 400)).filter(Boolean))];
+  const nousEditats = {};
+  for (const [clau, camps] of Object.entries(editats)) {
+    const k = txt(clau, 400);
+    if (!k || !camps || typeof camps !== "object") return null;
+    const net = {};
+    for (const c of CAMPS_NECRO) if (c in camps) net[c] = txt(camps[c], 3000);
+    if (Object.keys(net).length) nousEditats[k] = net;
+  }
+  return { actualitzat: new Date().toISOString(), esborrats: nets, editats: nousEditats };
 }
