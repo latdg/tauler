@@ -2114,6 +2114,10 @@ function telMateix(a, b) {
     "bisbal emporda forallac corca cruilles monells sant sadurni heura ullastret vulpellac peratallada canapost").split(" "));
   const fa = new Set(plaTel(a).split(/\s+/).filter(w => w.length > 2 && !buit.has(w)));
   const fb = plaTel(b).split(/\s+/).filter(w => w.length > 2 && !buit.has(w));
+  // 12.12.2026: dos ajuntaments del mateix municipi són la mateixa fitxa; i si els noms
+  // només tenen paraules comunes, han de ser iguals.
+  if (/^ajuntament/.test(plaTel(a)) && /^ajuntament/.test(plaTel(b))) return true;
+  if (!fa.size && !fb.length) return plaTel(a).replace(/\s+/g, "") === plaTel(b).replace(/\s+/g, "");
   return fb.some(w => fa.has(w));
 }
 async function carregaTelefons() {
@@ -2121,9 +2125,11 @@ async function carregaTelefons() {
   if (!cos) return;
   const [ma, of] = await Promise.all([json("dades/telefons.json").catch(() => null), json("dades/telefons-oficials.json").catch(() => null)]);
   if (!ma && !of) { cos.innerHTML = '<p class="buit">Encara no hi ha telèfons publicats.</p>'; return; }
-  const oficials = ((of && of.entrades) || []).filter(x => x.tels && x.tels.length).map(x => ({ ...x, cat: x.cat === "ajuntament" ? "administracio" : x.cat, oficial: true }));
-  const revisats = ((ma && ma.entrades) || []).filter(x => x.estat === "revisat" && x.tels && x.tels.length &&
-    !oficials.some(o => o.mun === x.mun && o.cat === x.cat && telMateix(o.nom, x.nom)));
+  // 12.12.2026: si una fitxa revisada a mà és la mateixa que una d'oficial, mana la revisada
+  // (serveix per corregir un telèfon equivocat de la font oficial).
+  const revisats = ((ma && ma.entrades) || []).filter(x => x.estat === "revisat" && x.tels && x.tels.length);
+  const oficials = ((of && of.entrades) || []).filter(x => x.tels && x.tels.length).map(x => ({ ...x, cat: x.cat === "ajuntament" ? "administracio" : x.cat, oficial: true }))
+    .filter(o => !revisats.some(x => o.mun === x.mun && o.cat === x.cat && telMateix(o.nom, x.nom)));
   const totes = [...oficials, ...revisats];
   const fitxa = x => `<div class="tel-fitxa"><span class="tel-nom">${esc(x.nom)}</span>` +
     x.tels.map(t => `<a class="tel-num" href="tel:${esc(t)}">${esc(telFmt(t))}</a>`).join("") +
