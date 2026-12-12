@@ -1,7 +1,37 @@
 {
- "actualitzat": "2026-12-12T21:45:10.782Z",
+ "actualitzat": "2026-12-12T21:59:40.793Z",
  "nota": "",
  "entrades": [
+  {
+   "id": "t060",
+   "mun": "17902",
+   "cat": "emergencies",
+   "nom": "Vigilància local",
+   "tels": [
+    "607642300"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
+  {
+   "id": "t059",
+   "mun": "17902",
+   "cat": "territori",
+   "nom": "Oficina de turisme",
+   "tels": [
+    "872987030"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
   {
    "id": "t058",
    "mun": "17022",
@@ -263,14 +293,14 @@
    "cat": "administracio",
    "nom": "Jutjat de Pau",
    "tels": [
-    "972642660"
+    "972645680"
    ],
-   "adreca": "Empordà, 6, Fonteta",
+   "adreca": "",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
+   "estat": "revisat",
    "origen": "totbisbal",
-   "revisat": ""
+   "revisat": "12.12.2026"
   },
   {
    "id": "t017",
@@ -381,16 +411,16 @@
    "id": "t024",
    "mun": "17902",
    "cat": "ensenyament",
-   "nom": "Escola de Ceràmica",
+   "nom": "Escola de ceràmica",
    "tels": [
-    "972640794"
+    "972642514"
    ],
-   "adreca": "Ctra. de Fonteta,s/n, Fonteta",
+   "adreca": "Ctra. de Fonteta, s/n (Fonteta)",
    "web": "http://www.esceramicbisbal.net/",
    "nota": "",
-   "estat": "per revisar",
+   "estat": "revisat",
    "origen": "totbisbal",
-   "revisat": ""
+   "revisat": "12.12.2026"
   },
   {
    "id": "t025",
@@ -415,12 +445,12 @@
    "tels": [
     "972645546"
    ],
-   "adreca": "Vulpellac, Vulpellac",
+   "adreca": "Vulpellac",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
+   "estat": "revisat",
    "origen": "totbisbal",
-   "revisat": ""
+   "revisat": "12.12.2026"
   },
   {
    "id": "t027",
@@ -430,12 +460,12 @@
    "tels": [
     "972642660"
    ],
-   "adreca": "Fonteta, Fonteta",
+   "adreca": "Fonteta",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
+   "estat": "revisat",
    "origen": "totbisbal",
-   "revisat": ""
+   "revisat": "12.12.2026"
   },
   {
    "id": "t028",
@@ -443,14 +473,14 @@
    "cat": "salut",
    "nom": "Consultori mèdic de Peratallada",
    "tels": [
-    "972634050"
+    "972634005"
    ],
-   "adreca": "Peratallada, Peratallada",
+   "adreca": "Peratallada",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
+   "estat": "revisat",
    "origen": "totbisbal",
-   "revisat": ""
+   "revisat": "12.12.2026"
   },
   {
    "id": "t029",
@@ -719,24 +749,9 @@
    "adreca": "Plaça Major, 17",
    "web": "",
    "nota": "",
-   "estat": "per revisar",
+   "estat": "revisat",
    "origen": "totbisbal",
-   "revisat": ""
-  },
-  {
-   "id": "t050",
-   "mun": "17022",
-   "cat": "territori",
-   "nom": "ADF Puig d'Arques",
-   "tels": [
-    "972488586"
-   ],
-   "adreca": "",
-   "web": "",
-   "nota": "",
-   "estat": "per revisar",
-   "origen": "totbisbal",
-   "revisat": ""
+   "revisat": "12.12.2026"
   },
   {
    "id": "t051",
