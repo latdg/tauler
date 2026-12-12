@@ -204,6 +204,21 @@
      "substitueix": ""
     },
     {
+     "id": "tzeult1j9j",
+     "competicio": "Copa Catalunya",
+     "grup": "sots-25 femení",
+     "jornada": "1",
+     "data": "2026-12-11",
+     "hora": "20:30",
+     "localVisitant": "Visitant",
+     "rival": "UNIÓ MARISTES GIRONA",
+     "resultat": "64 - 58",
+     "estat": "",
+     "camp": "PAVELLO MARISTES DE GIRONA",
+     "nota": "",
+     "substitueix": ""
+    },
+    {
      "id": "bjshcm6lke",
      "competicio": "",
      "grup": "",
@@ -212,7 +227,7 @@
      "hora": "16:00",
      "localVisitant": "Visitant",
      "rival": "CB VILOBÍ",
-     "resultat": "",
+     "resultat": "53 - 45",
      "estat": "",
      "camp": "PAVELLO POLIESPORTIU DE VILOBI D'ONYAR",
      "nota": "",
@@ -224,7 +239,7 @@
      "grup": "",
      "jornada": "11",
      "data": "2026-12-19",
-     "hora": "17:45",
+     "hora": "16:30",
      "localVisitant": "Local",
      "rival": "CE CALDES U25F",
      "resultat": "",
@@ -427,45 +442,30 @@
      "camp": "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "nota": "",
      "substitueix": ""
-    },
-    {
-     "id": "tzeult1j9j",
-     "competicio": "Copa Catalunya",
-     "grup": "sots-25 femení",
-     "jornada": "1",
-     "data": "2026-12-11",
-     "hora": "20:30",
-     "localVisitant": "Visitant",
-     "rival": "UNIÓ MARISTES GIRONA",
-     "resultat": "64 - 58",
-     "estat": "",
-     "camp": "PAVELLO MARISTES DE GIRONA",
-     "nota": "",
-     "substitueix": ""
     }
    ],
    "classificacio": [
     {
      "pos": 1,
      "equip": "CB BANYOLES",
-     "pj": 8,
-     "pg": 8,
+     "pj": 9,
+     "pg": 9,
      "pe": 0,
      "pp": 0,
-     "pf": 654,
-     "pc": 348,
-     "punts": 16
+     "pf": 736,
+     "pc": 384,
+     "punts": 18
     },
     {
      "pos": 2,
      "equip": "SOL GIRONÈS BISBAL BÀSQUET",
-     "pj": 9,
-     "pg": 6,
+     "pj": 10,
+     "pg": 7,
      "pe": 0,
      "pp": 3,
-     "pf": 567,
-     "pc": 447,
-     "punts": 15
+     "pf": 620,
+     "pc": 492,
+     "punts": 17
     },
     {
      "pos": 3,
@@ -491,6 +491,17 @@
     },
     {
      "pos": 5,
+     "equip": "CB VILOBÍ",
+     "pj": 8,
+     "pg": 4,
+     "pe": 0,
+     "pp": 4,
+     "pf": 411,
+     "pc": 379,
+     "punts": 12
+    },
+    {
+     "pos": 6,
      "equip": "CBU LLORET RECREATIVOS LLORET",
      "pj": 8,
      "pg": 4,
@@ -501,18 +512,18 @@
      "punts": 12
     },
     {
-     "pos": 6,
-     "equip": "CB VILOBÍ",
-     "pj": 7,
-     "pg": 4,
+     "pos": 7,
+     "equip": "C.B. FONTCOBERTA",
+     "pj": 8,
+     "pg": 3,
      "pe": 0,
-     "pp": 3,
-     "pf": 366,
-     "pc": 326,
+     "pp": 5,
+     "pf": 382,
+     "pc": 472,
      "punts": 11
     },
     {
-     "pos": 7,
+     "pos": 8,
      "equip": "AE FORNELLS",
      "pj": 7,
      "pg": 3,
@@ -523,7 +534,18 @@
      "punts": 10
     },
     {
-     "pos": 8,
+     "pos": 9,
+     "equip": "BC MAÇANET",
+     "pj": 7,
+     "pg": 3,
+     "pe": 0,
+     "pp": 4,
+     "pf": 356,
+     "pc": 476,
+     "punts": 10
+    },
+    {
+     "pos": 10,
      "equip": "CB SARRIÀ DE TER",
      "pj": 7,
      "pg": 2,
@@ -531,28 +553,6 @@
      "pp": 5,
      "pf": 377,
      "pc": 400,
-     "punts": 9
-    },
-    {
-     "pos": 9,
-     "equip": "C.B. FONTCOBERTA",
-     "pj": 7,
-     "pg": 2,
-     "pe": 0,
-     "pp": 5,
-     "pf": 334,
-     "pc": 429,
-     "punts": 9
-    },
-    {
-     "pos": 10,
-     "equip": "BC MAÇANET",
-     "pj": 6,
-     "pg": 3,
-     "pe": 0,
-     "pp": 3,
-     "pf": 313,
-     "pc": 428,
      "punts": 9
     },
     {
@@ -568,6 +568,17 @@
     },
     {
      "pos": 12,
+     "equip": "CB.ROSES",
+     "pj": 7,
+     "pg": 0,
+     "pe": 0,
+     "pp": 7,
+     "pf": 305,
+     "pc": 507,
+     "punts": 7
+    },
+    {
+     "pos": 13,
      "equip": "CB GRIFEU LLANÇÀ U 25",
      "pj": 6,
      "pg": 0,
@@ -576,20 +587,9 @@
      "pf": 240,
      "pc": 370,
      "punts": 6
-    },
-    {
-     "pos": 13,
-     "equip": "CB.ROSES",
-     "pj": 6,
-     "pg": 0,
-     "pe": 0,
-     "pp": 6,
-     "pf": 269,
-     "pc": 425,
-     "punts": 6
     }
    ],
-   "classificacioActualitzada": "2026-11-29T14:07:25.717Z"
+   "classificacioActualitzada": "2026-12-12T18:04:09.356Z"
   },
   "la_pera_femeni": {
    "partits": [
