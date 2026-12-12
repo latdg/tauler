@@ -1,7 +1,22 @@
 {
- "actualitzat": "2026-12-12T22:39:58.540Z",
+ "actualitzat": "2026-12-12T22:46:48.977Z",
  "nota": "",
  "entrades": [
+  {
+   "id": "t079",
+   "mun": "17057",
+   "cat": "serveis",
+   "nom": "Punt de Trobada",
+   "tels": [
+    "972630072"
+   ],
+   "adreca": "",
+   "web": "",
+   "nota": "dilluns a divendres: 10.00 h - 13.30 h dilluns, dimecres i divendres: 15.00 h - 19.00 h",
+   "estat": "revisat",
+   "origen": "La TdG",
+   "revisat": "12.12.2026"
+  },
   {
    "id": "t078",
    "mun": "17057",
@@ -22,9 +37,7 @@
    "mun": "17057",
    "cat": "serveis",
    "nom": "Correus",
-   "tels": [
-    "972642244"
-   ],
+   "tels": [],
    "adreca": "Av. Santa Cristina, 5",
    "web": "",
    "nota": "dilluns a divendres: 09.00 h -10.00 h",
@@ -809,8 +822,8 @@
     "972640837"
    ],
    "adreca": "Pere Canyà, 41",
-   "web": "http://www.correos.es/dinamic/plantillas/home1.asp",
-   "nota": "",
+   "web": "",
+   "nota": "Dilluns a divendres: 08.30 h a 14.30 h",
    "estat": "revisat",
    "origen": "totbisbal",
    "revisat": "12.12.2026"
