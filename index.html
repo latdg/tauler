@@ -2108,7 +2108,10 @@ const telFmt = t => {
 };
 const plaTel = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ");
 function telMateix(a, b) {
-  const buit = new Set("ajuntament escola institut llar infants de la el les d l i del ceip zer".split(" "));
+  // 12.12.2026: els noms dels municipis i pobles no compten per dir que dues fitxes són la mateixa
+  // (amagaven la Llar d'infants de Forallac i el Consell Comarcal del Baix Empordà).
+  const buit = new Set(("ajuntament escola institut llar infants de la el les d l i del ceip zer " +
+    "bisbal emporda forallac corca cruilles monells sant sadurni heura ullastret vulpellac peratallada canapost").split(" "));
   const fa = new Set(plaTel(a).split(/\s+/).filter(w => w.length > 2 && !buit.has(w)));
   const fb = plaTel(b).split(/\s+/).filter(w => w.length > 2 && !buit.has(w));
   return fb.some(w => fa.has(w));
