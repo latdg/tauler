@@ -15,6 +15,7 @@ import html
 import io
 import json
 import re
+import time
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
@@ -94,13 +95,15 @@ def busca(mun, cfg, membres):
             if re.match(cfg["fitxes"], u + "/") and u != url.rstrip("/") and u not in vistes:
                 vistes.append(u)
         for u in vistes[:60]:
+            time.sleep(2)   # algunes webs (Corçà) tallen si es demana massa de pressa (429)
             try:
                 pagines.append((u + "/", C.baixa(u + "/")))
             except Exception as e:
                 print("  fitxa no llegida:", u, e)
-    # Les imatges que surten a més d'una pàgina són del disseny de la web (logos, peus…)
+    # Les imatges que surten a més d'una fitxa són del disseny de la web (logos, peus…). La de la
+    # pàgina del ple que torna a sortir a la fitxa de la persona sí que és un retrat.
     compte = {}
-    for _, h in [(url, principal)] + pagines:
+    for _, h in pagines:
         for k in {clau(u) for u, _ in imatges(h, url)}:
             compte[k] = compte.get(k, 0) + 1
     trobat = {}
@@ -109,12 +112,15 @@ def busca(mun, cfg, membres):
         nom_web = C.titol_de(h)
         p = next((m for m in membres if nom_web and mateix_nom(nom_web, m)), None)
         if not p:
+            print("  fitxa sense membre:", pu, repr(nom_web))
             continue
         og = og_image(h, pu)
         propies = [u for u, _ in imatges(h, pu) if compte.get(clau(u), 0) <= 1]
         foto = og if og and not NO_RETRAT.search(og) and compte.get(clau(og), 0) <= 1 else (propies[0] if propies else "")
         if foto:
             trobat[p] = (foto, pu)
+        else:
+            print("  fitxa sense foto:", pu)
     # 2) Pàgina del ple: una imatge és d'algú si el nom del fitxer o el text alternatiu el diu
     for u, alt in imatges(principal, url):
         if compte.get(clau(u), 0) > 1:
@@ -137,7 +143,11 @@ def busca(mun, cfg, membres):
 def copia_local(mun, nom, origen):
     """Baixa la foto i en desa una còpia petita. Torna el camí o '' si no s'ha pogut."""
     try:
+        time.sleep(1)
         r = requests.get(origen, headers=C.CAP, timeout=30)
+        if r.status_code == 429:
+            time.sleep(15)
+            r = requests.get(origen, headers=C.CAP, timeout=30)
         r.raise_for_status()
         im = Image.open(io.BytesIO(r.content))
         im = im.convert("RGB")
