@@ -1,6 +1,6 @@
 {
  "actualitzat": "13.12.2026",
- "nota": "Composició de cada consistori segons la web de cada ajuntament. Es revisa a mà; el robot dels telèfons la compara cada setmana amb Municat i apunta les diferències a telefons/registre.txt.",
+ "nota": "Composició de cada consistori. Base: la web de cada ajuntament (13.12.2026). S'edita a telefons/ amb la clau; el robot «Consistoris» llegeix cada dia les webs i deixa a dades/consistoris-webs.json el que hi surt, perquè l'editor avisi de les diferències sense tocar res.",
  "municipis": {
   "17022": {
    "font": "https://labisbal.cat/ajuntament/regidors/",
@@ -28,9 +28,9 @@
      "correu": "erovira@labisbal.cat"
     },
     {
-     "nom": "Gaëtan Chapel",
+     "nom": "Soledad Tejero Gómez",
      "carrecs": [
-      "Regidor a l'equip de govern"
+      "Regidora a l'equip de govern"
      ],
      "partit": "PSC - Independents per la Bisbal - CP",
      "correu": ""
@@ -367,7 +367,7 @@
      "correu": "manteniment@cmss.cat"
     },
     {
-     "nom": "Elisabeth Alsina i Hugas",
+     "nom": "Elisabet Alsina i Hugas",
      "carrecs": [
       "Regidora a l'equip de govern"
      ],
@@ -431,5 +431,6 @@
     }
    ]
   }
- }
+ },
+ "ignorats": []
 }

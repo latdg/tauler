@@ -34,6 +34,11 @@
 //    latdg.github.io/tauler/telefons/. Els oficials (ajuntaments i escoles) els
 //    posa sol el workflow «Telèfons d'interès» a dades/telefons-oficials.json.
 //
+// 9) CONSISTORIS (afegit el 13.12.2026): desa la composició de cada consistori
+//    (dades/consistoris.json del repo latdg/tauler) des de la mateixa pàgina
+//    latdg.github.io/tauler/telefons/. El robot «Consistoris» no hi escriu mai:
+//    només deixa a dades/consistoris-webs.json el que diuen les webs.
+//
 // Sempre amb la mateixa clau que els llamps.
 //
 // 08.12.2026: lectura i desament de GitHub alleugerits (llegeix i shaActual)
@@ -66,6 +71,8 @@
 //   { accio: "necro-desa", edicions, sha }        → desa dades/necrologiques-edicions.json
 //   { accio: "telefons-llegeix" }                 → { telefons, sha }   (12.12.2026)
 //   { accio: "telefons-desa", telefons, sha }     → desa dades/telefons.json
+//   { accio: "consistoris-llegeix" }              → { consistoris, sha }   (13.12.2026)
+//   { accio: "consistoris-desa", consistoris, sha } → desa dades/consistoris.json
 // Si algú altre ha desat entremig (el sha no coincideix), respon 409.
 // =============================================================================
 
@@ -76,6 +83,7 @@ const FONOTECA = { repo: "latdg/tauler", cami: "dades/fonoteca.json" };
 const TIRA = { repo: "latdg/tauler", cami: "dades/tira.json" };   // 15.11.2026
 const NECRO = { repo: "latdg/tauler", cami: "dades/necrologiques-edicions.json" };   // 12.12.2026
 const TELEFONS = { repo: "latdg/tauler", cami: "dades/telefons.json" };   // 12.12.2026
+const CONSISTORIS = { repo: "latdg/tauler", cami: "dades/consistoris.json" };   // 13.12.2026
 const FCF = { repo: "latdg/tauler", cami: "dades/esports-fcf.json" };   // 09.11.2026
 const GRUPS_FCF = ["58161863", "58161891", "58161893", "58162320"];
 const EQUIPS_ESPORTS = ["atletic_bisbalenc", "monells_a", "monells_b", "la_pera", "la_pera_femeni", "sol_girones", "sol_girones_sots25", "ctt_la_bisbal"];   // 28.11.2026: + tennis taula
@@ -295,6 +303,20 @@ export default {
         if (!telefons) return resposta({ ok: false, error: "Hi ha telèfons amb dades que no són vàlides." }, 400);
         const sha = await gh.desa(TELEFONS.repo, TELEFONS.cami, telefons, cos.sha, "Telèfons d'interès: " + telefons.entrades.length + " fitxes", "La TdG (telèfons)");
         return resposta({ ok: true, telefons, sha });
+      }
+
+      // ---------------- CONSISTORIS (13.12.2026) ----------------
+      if (cos.accio === "consistoris-llegeix") {
+        const { dades, sha } = await gh.llegeix(CONSISTORIS.repo, CONSISTORIS.cami, { municipis: {}, ignorats: [] });
+        return resposta({ ok: true, consistoris: dades, sha });
+      }
+
+      if (cos.accio === "consistoris-desa") {
+        const consistoris = netejaConsistoris(cos.consistoris);
+        if (!consistoris) return resposta({ ok: false, error: "La composició dels consistoris té dades que no són vàlides." }, 400);
+        const n = Object.values(consistoris.municipis).reduce((t, m) => t + m.membres.length, 0);
+        const sha = await gh.desa(CONSISTORIS.repo, CONSISTORIS.cami, consistoris, cos.sha, "Consistoris: " + n + " persones", "La TdG (consistoris)");
+        return resposta({ ok: true, consistoris, sha });
       }
 
       return resposta({ ok: false, error: "Acció desconeguda" }, 400);
@@ -624,6 +646,35 @@ function netejaTelefons(t) {
                     estat: e.estat === "revisat" ? "revisat" : "per revisar", origen: txt(e.origen, 40), revisat: txt(e.revisat, 30) });
   }
   return { actualitzat: new Date().toISOString(), nota: txt(t.nota, 300), entrades };
+}
+
+// Consistoris (13.12.2026): per municipi, la web de referència i les persones del ple
+// (nom, partit, càrrecs i correu); «ignorats», els avisos de diferències amb les webs
+// que l'Ignasi ha decidit no tenir en compte.
+function netejaConsistoris(t) {
+  if (!t || typeof t !== "object" || !t.municipis || typeof t.municipis !== "object") return null;
+  const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);
+  const municipis = {};
+  for (const [mun, m] of Object.entries(t.municipis)) {
+    if (mun === "general" || !MUNS_TEL.includes(mun) || !m || typeof m !== "object") return null;
+    const membres = Array.isArray(m.membres) ? m.membres : [];
+    if (membres.length > 40) return null;
+    const font = txt(m.font, 400);
+    if (font && !/^https?:\/\/\S+$/i.test(font)) return null;
+    const nets = [];
+    for (const p of membres) {
+      if (!p || typeof p !== "object") return null;
+      const nom = txt(p.nom, 150);
+      if (!nom) return null;
+      const correu = txt(p.correu, 150).toLowerCase();
+      if (correu && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(correu)) return null;
+      const carrecs = (Array.isArray(p.carrecs) ? p.carrecs : []).map(c => txt(c, 250)).filter(Boolean).slice(0, 12);
+      nets.push({ nom, carrecs, partit: txt(p.partit, 150), correu });
+    }
+    municipis[mun] = { font, membres: nets };
+  }
+  const ignorats = [...new Set((Array.isArray(t.ignorats) ? t.ignorats : []).map(x => txt(x, 300)).filter(Boolean))].slice(-1000);
+  return { actualitzat: new Date().toISOString(), nota: txt(t.nota, 600), municipis, ignorats };
 }
 
 function netejaNecro(t) {

@@ -13,6 +13,10 @@
   La base ve de la informació d'interès de totbisbal: dades antigues, totes «per
   revisar». A La TdG ampliada només surten les «revisat» i les oficials
   (dades/telefons-oficials.json: ajuntaments i centres docents, que s'actualitzen soles).
+  13.12.2026: també s'hi edita la composició de cada consistori (dades/consistoris.json,
+  accions consistoris-*). El robot «Consistoris» llegeix cada dia les webs dels ajuntaments
+  (dades/consistoris-webs.json) i aquí surten les diferències per aplicar-les o ignorar-les:
+  el robot no canvia mai res sol.
 -->
 <style>
 :root{--fons:#f6f5f2;--targeta:#fff;--text:#1d1d1b;--suau:#6b6b66;--linia:#e3e1db;--accent:#b4462c;--verd:#2f7d4f}
@@ -56,6 +60,15 @@ h3{margin:16px 0 6px;font-size:1rem;color:var(--accent)}
 .barra #estat{flex:1 1 220px;font-size:.9rem}
 .buit,.avis{color:var(--suau);font-size:.9rem}
 .font{color:var(--suau);font-size:.85rem;margin:8px 0 0}
+.cons-mun{border-top:1px solid var(--linia);padding-top:6px;margin-top:10px}
+.cons-mun:first-of-type{border-top:0}
+.cons-mun>summary{cursor:pointer;font-weight:700;color:var(--accent);padding:4px 0}
+.cons-mun>summary .suau{font-weight:400;color:var(--suau);font-size:.85rem}
+.fitxa.cons{border-left-color:#8a8a84}
+.avisos{background:#fff8e6;border:1px solid #e8c66a;border-radius:10px;padding:8px 12px;margin:6px 0 10px;font-size:.88rem}
+.avisos ul{margin:4px 0 0;padding-left:18px}
+.avisos li{margin:4px 0}
+.avisos .btn{font-size:.78rem;padding:2px 9px;margin-left:4px}
 @media (max-width:600px){.llista{grid-template-columns:minmax(0,1fr)}h1{font-size:1.3rem}}
 </style>
 </head>
@@ -92,6 +105,11 @@ h3{margin:16px 0 6px;font-size:1rem;color:var(--accent)}
     <div id="cos"><p class="buit">Carregant…</p></div>
   </section>
   <section>
+    <h2>👥 Consistoris</h2>
+    <p class="avis">La composició de cada ajuntament que surt a La TdG ampliada (fitxa de l'Ajuntament, «Composició del consistori»). Cada dia es miren les webs dels ajuntaments: si hi ha alguna diferència, surt aquí en groc i tu decideixes si l'aplices o l'ignores. Res no canvia sol.</p>
+    <div id="consCos"><p class="buit">Carregant…</p></div>
+  </section>
+  <section>
     <h2>Telèfons oficials (s'actualitzen sols)</h2>
     <p class="avis">Ajuntaments (Municat) i centres educatius (Directori de centres docents del Departament d'Educació), cada setmana. No s'editen aquí: si n'hi ha algun d'equivocat, afegeix-ne un de revisat amb el mateix nom i passarà al davant.</p>
     <div id="oficials"><p class="buit">Carregant…</p></div>
@@ -123,6 +141,8 @@ const telFmt = t => {
   return t;
 };
 let DESAT = { entrades: [] }, TRIA = { entrades: [] }, SHA = null, PIN = "", EDITANT = false, OBERTA = null;
+// 13.12.2026: consistoris
+let CDESAT = { municipis: {}, ignorats: [] }, CTRIA = copia(CDESAT), CSHA = null, CEDITA = false, CWEBS = {}, COBERTA = null;
 
 $("fMun").innerHTML = '<option value="">Tots</option>' + MUNS.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("");
 $("fCat").innerHTML = '<option value="">Tots</option>' + CATS.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("");
@@ -188,7 +208,107 @@ async function pintaOficials() {
     }).join("") + `<p class="font">Actualitzat el ${esc(new Date(d.generat).toLocaleDateString("ca-ES", { day: "2-digit", month: "2-digit", year: "numeric" }).replace(/\//g, "."))}.</p>`;
   } catch (e) { $("oficials").innerHTML = '<p class="buit">Encara no s\'han baixat les dades oficials.</p>'; }
 }
-const iguals = () => JSON.stringify(DESAT.entrades) === JSON.stringify(TRIA.entrades.map(({ _nova, ...x }) => x));
+// -----------------------------------------------------------------------------
+// 👥 CONSISTORIS (13.12.2026)
+// -----------------------------------------------------------------------------
+const MUNS_CONS = MUNS.slice(1);
+const normalC = t => ({ nota: (t && t.nota) || "", ignorats: [...((t && t.ignorats) || [])], municipis: Object.fromEntries(MUNS_CONS.map(([mk]) => {
+  const m = (t && t.municipis && t.municipis[mk]) || {};
+  return [mk, { font: m.font || "", membres: (m.membres || []).map(p => ({ nom: p.nom || "", carrecs: [...(p.carrecs || [])], partit: p.partit || "", correu: p.correu || "" })) }];
+})) });
+const motsNom = n => pla(n).replace(/\(.*?\)/g, " ").replace(/['’·]/g, " ").split(/[^a-z0-9ç\-]+/).filter(w => w.length > 2);
+const surtA = (nom, paraules) => { const m = motsNom(nom), n = m.filter(w => paraules.has(w)).length; return m.length && n >= Math.min(2, m.length); };
+const mateixNom = (a, b) => { const x = motsNom(a), y = new Set(motsNom(b)); return x.filter(w => y.has(w)).length >= Math.min(2, x.length, y.size); };
+// Diferències entre el que hi ha a La TdG i el que diu la web de l'ajuntament.
+function diferencies(mk, c) {
+  const w = CWEBS[mk], m = c.municipis[mk];
+  if (!w || !w.paraules || !m) return [];
+  const paraules = new Set(w.paraules), out = [], meus = m.membres.map(p => p.correu).filter(Boolean);
+  for (const p of m.membres)
+    if (!surtA(p.nom, paraules)) out.push({ clau: `${mk}|nosurt|${pla(p.nom)}`, text: `<b>${esc(p.nom)}</b> no surt a la web de l'Ajuntament.` });
+  for (const n of w.noms || []) {
+    if (m.membres.some(p => mateixNom(n.nom, p.nom))) continue;
+    out.push({ clau: `${mk}|nou|${pla(n.nom)}`, text: `A la web hi ha <b>${esc(n.nom)}</b>${n.correus && n.correus[0] ? " (" + esc(n.correus[0]) + ")" : ""}, que no tens.`,
+               afegeix: { nom: n.nom, correu: (n.correus && n.correus[0]) || "" } });
+  }
+  for (const co of w.correus || []) {
+    if (meus.includes(co)) continue;
+    const n = (w.noms || []).find(x => (x.correus || []).includes(co));
+    const p = n && m.membres.find(q => mateixNom(n.nom, q.nom));
+    if (n && !p) continue;   // ja surt com a persona nova
+    out.push({ clau: `${mk}|correu|${co}`, text: p ? `A la web, el correu de <b>${esc(p.nom)}</b> és <b>${esc(co)}</b>${p.correu ? " (tu hi tens " + esc(p.correu) + ")" : ""}.`
+                                                 : `A la web hi surt el correu <b>${esc(co)}</b>, que no és de ningú de la llista.`,
+               ...(p ? { correu: { nom: p.nom, correu: co } } : {}) });
+  }
+  if ((w.correus || []).length)
+    for (const p of m.membres)
+      if (p.correu && !w.correus.includes(p.correu)) out.push({ clau: `${mk}|nocorreu|${p.correu}`, text: `El correu de <b>${esc(p.nom)}</b> (${esc(p.correu)}) no surt a la web.` });
+  return out.filter(x => !c.ignorats.includes(x.clau));
+}
+function fitxaCons(mk, p, i) {
+  const k = mk + ":" + i;
+  let h = `<article class="fitxa cons"><span class="nom">${esc(p.nom)}</span>` + (p.partit ? `<span class="suau">${esc(p.partit)}</span>` : "") +
+    p.carrecs.map(x => `<span>${esc(x)}</span>`).join("<br>") + (p.correu ? `<span class="suau">✉️ ${esc(p.correu)}</span>` : `<span class="suau">Sense correu</span>`);
+  if (CEDITA) {
+    if (COBERTA === k) h += `<div class="ed">
+      <label>Nom<input data-k="nom" value="${esc(p.nom)}"></label>
+      <label>Partit<input data-k="partit" value="${esc(p.partit)}"></label>
+      <label>Càrrecs i àrees (un per línia; el primer surt en negreta)<textarea data-k="carrecs" rows="4">${esc(p.carrecs.join("\n"))}</textarea></label>
+      <label>Correu<input data-k="correu" type="email" value="${esc(p.correu)}"></label>
+      <div class="accions"><button type="button" class="btn ple" data-capl="${k}">D'acord</button><button type="button" class="btn" data-ctanca="1">Cancel·la</button></div></div>`;
+    else h += `<div class="accions"><button type="button" class="btn" data-cedita="${k}">✏️ Edita</button>` +
+      `<button type="button" class="btn" data-cpuja="${k}" title="Puja">↑</button><button type="button" class="btn" data-cbaixa="${k}" title="Baixa">↓</button>` +
+      `<button type="button" class="btn" data-cesborra="${k}">🗑️</button></div>`;
+  }
+  return h + "</article>";
+}
+function pintaCons() {
+  const c = CEDITA ? CTRIA : CDESAT;
+  $("consCos").innerHTML = MUNS_CONS.map(([mk, mn]) => {
+    const m = c.municipis[mk], w = CWEBS[mk], difs = diferencies(mk, c);
+    const avisos = difs.length ? `<div class="avisos">⚠️ <b>Diferències amb la web</b>${w && w.llegit ? " (mirada el " + esc(dataCurta(w.llegit)) + ")" : ""}:<ul>` +
+      difs.map(d => `<li>${d.text}` + (CEDITA ? (d.afegeix ? `<button type="button" class="btn" data-cafegeix="${esc(d.clau)}">➕ Afegeix-la</button>` : "") +
+        (d.correu ? `<button type="button" class="btn" data-ccorreu="${esc(d.clau)}">Posa-l'hi</button>` : "") +
+        `<button type="button" class="btn" data-cignora="${esc(d.clau)}">Ignora</button>` : "") + `</li>`).join("") +
+      `</ul>${CEDITA ? "" : '<span class="suau">Entra amb la clau per aplicar-les o ignorar-les.</span>'}</div>` : "";
+    const estatWeb = w && w.ok === false ? `<p class="avis">⚠️ L'última vegada la web no ha respost (${esc(w.error || "")}).</p>` : "";
+    return `<details class="cons-mun"${difs.length || (CEDITA && COBERTA && COBERTA.startsWith(mk + ":")) ? " open" : ""}><summary>${esc(mn)} <span class="suau">· ${m.membres.length} persones` +
+      (difs.length ? ` · ⚠️ ${difs.length}` : "") + `</span></summary>` + estatWeb + avisos +
+      (CEDITA ? `<label class="avis" style="display:block;margin:6px 0">Web de referència<input data-cfont="${mk}" value="${esc(m.font)}"></label>`
+              : (m.font ? `<p class="font">Web: <a href="${esc(m.font)}" target="_blank" rel="noopener">${esc(m.font)}</a></p>` : "")) +
+      `<div class="llista">${m.membres.map((p, i) => fitxaCons(mk, p, i)).join("")}</div>` +
+      (CEDITA ? `<div class="accions"><button type="button" class="btn" data-cnou="${mk}">➕ Afegeix una persona</button></div>` : "") + `</details>`;
+  }).join("");
+  marcaCanvis();
+}
+const dataCurta = iso => { const d = new Date(iso), z = n => String(n).padStart(2, "0"); return isNaN(d) ? "" : z(d.getDate()) + "." + z(d.getMonth() + 1) + "." + d.getFullYear(); };
+$("consCos").addEventListener("input", e => { const f = e.target.dataset.cfont; if (f && CEDITA) { CTRIA.municipis[f].font = e.target.value.trim(); marcaCanvis(); } });
+$("consCos").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || !CEDITA) return;
+  const d = b.dataset, parteix = k => { const [mk, i] = k.split(":"); return [CTRIA.municipis[mk], +i, mk]; };
+  const troba = clau => { const mk = clau.split("|")[0]; return diferencies(mk, CTRIA).find(x => x.clau === clau); };
+  if (d.cedita) COBERTA = d.cedita;
+  else if (d.ctanca) { const [m, i] = parteix(COBERTA); if (m.membres[i] && m.membres[i]._nova) m.membres.splice(i, 1); COBERTA = null; }
+  else if (d.capl) {
+    const [m, i] = parteix(d.capl), ed = b.closest(".ed"), v = k => ed.querySelector(`[data-k="${k}"]`).value.trim();
+    if (!v("nom")) { alert("Cal posar-hi el nom."); return; }
+    if (v("correu") && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v("correu"))) { alert("El correu no és vàlid."); return; }
+    m.membres[i] = { nom: v("nom"), partit: v("partit"), carrecs: v("carrecs").split("\n").map(x => x.trim()).filter(Boolean), correu: v("correu").toLowerCase() };
+    COBERTA = null;
+  }
+  else if (d.cpuja || d.cbaixa) { const [m, i] = parteix(d.cpuja || d.cbaixa), j = d.cpuja ? i - 1 : i + 1; if (j < 0 || j >= m.membres.length) return; [m.membres[i], m.membres[j]] = [m.membres[j], m.membres[i]]; }
+  else if (d.cesborra) { const [m, i] = parteix(d.cesborra); if (confirm(`Vols treure «${m.membres[i].nom}» del consistori?`)) m.membres.splice(i, 1); }
+  else if (d.cnou) { const m = CTRIA.municipis[d.cnou]; m.membres.push({ nom: "", partit: "", carrecs: [], correu: "", _nova: true }); COBERTA = d.cnou + ":" + (m.membres.length - 1); }
+  else if (d.cignora) CTRIA.ignorats.push(d.cignora);
+  else if (d.cafegeix) { const x = troba(d.cafegeix); if (!x) return; const mk = d.cafegeix.split("|")[0]; CTRIA.municipis[mk].membres.push({ nom: x.afegeix.nom, partit: "", carrecs: [], correu: x.afegeix.correu }); }
+  else if (d.ccorreu) { const x = troba(d.ccorreu); if (!x) return; const mk = d.ccorreu.split("|")[0]; const p = CTRIA.municipis[mk].membres.find(q => q.nom === x.correu.nom); if (p) p.correu = x.correu.correu; }
+  else return;
+  pintaCons();
+});
+const netC = c => JSON.stringify({ ...c, municipis: Object.fromEntries(Object.entries(c.municipis).map(([k, m]) => [k, { ...m, membres: m.membres.filter(p => !p._nova).map(({ _nova, ...p }) => p) }])) });
+const igualsC = () => !CEDITA || netC(CDESAT) === netC(CTRIA);
+const igualsT = () => JSON.stringify(DESAT.entrades) === JSON.stringify(TRIA.entrades.map(({ _nova, ...x }) => x));
+const iguals = () => igualsT() && igualsC();
 function marcaCanvis() {
   if (!EDITANT) return;
   const canvis = !iguals();
@@ -214,9 +334,17 @@ async function entra() {
     DESAT = normal(d.telefons); TRIA = copia(DESAT); SHA = d.sha;
     escriuLS(CLAU_DESADA, $("recorda").checked ? PIN : "");
     EDITANT = true; OBERTA = null;
+    try {
+      const c = await crida({ accio: "consistoris-llegeix" });
+      CDESAT = normalC(c.consistoris); CTRIA = copia(CDESAT); CSHA = c.sha; CEDITA = true; COBERTA = null;
+    } catch (e) {
+      CEDITA = false;
+      $("consCos").insertAdjacentHTML("afterbegin", '<p class="avis">❌ ' + (/desconeguda/i.test(e.message)
+        ? "Per editar els consistoris cal enganxar el codi nou al Worker latdg-agenda (worker/latdg-agenda.js)." : esc(e.message)) + "</p>");
+    }
     $("clau").hidden = true; $("obre").hidden = true; $("surt").hidden = false;
     $("estat").textContent = "Amb «✓ És correcte» un telèfon passa a sortir a La TdG ampliada. Res no queda fet fins que prems «Desa els canvis».";
-    pinta();
+    pinta(); if (CEDITA) pintaCons();
   } catch (e) {
     PIN = "";
     $("estat").textContent = "❌ " + (e.estat === 400 && /desconeguda/i.test(e.message)
@@ -228,12 +356,19 @@ async function desa() {
   $("desa").disabled = true;
   $("estat").textContent = "Desant…";
   try {
-    const d = await crida({ accio: "telefons-desa", telefons: { nota: "", entrades: TRIA.entrades.map(({ _nova, ...x }) => x) }, sha: SHA });
-    DESAT = normal(d.telefons); TRIA = copia(DESAT); SHA = d.sha; OBERTA = null;
+    if (!igualsT()) {
+      const d = await crida({ accio: "telefons-desa", telefons: { nota: "", entrades: TRIA.entrades.map(({ _nova, ...x }) => x) }, sha: SHA });
+      DESAT = normal(d.telefons); TRIA = copia(DESAT); SHA = d.sha; OBERTA = null;
+    }
+    if (!igualsC()) {
+      if (COBERTA) { $("estat").textContent = "❌ Tanca abans la fitxa que estàs editant (D'acord o Cancel·la)."; marcaCanvis(); return; }
+      const c = await crida({ accio: "consistoris-desa", consistoris: JSON.parse(netC(CTRIA)), sha: CSHA });
+      CDESAT = normalC(c.consistoris); CTRIA = copia(CDESAT); CSHA = c.sha; COBERTA = null;
+    }
     $("estat").textContent = "✅ Desat. La TdG ampliada ho mostrarà en pocs minuts.";
-    pinta();
+    pinta(); pintaCons();
   } catch (e) {
-    $("estat").textContent = "❌ " + (e.estat === 409 ? "Algú ha canviat els telèfons mentrestant. Surt i torna a entrar." : e instanceof TypeError ? "No s'ha pogut connectar amb el Worker." : e.message);
+    $("estat").textContent = "❌ " + (e.estat === 409 ? "Algú ha canviat aquestes dades mentrestant. Surt i torna a entrar." : e instanceof TypeError ? "No s'ha pogut connectar amb el Worker." : e.message);
     marcaCanvis();
   }
 }
@@ -243,10 +378,11 @@ $("pin").addEventListener("keydown", e => { if (e.key === "Enter") entra(); });
 $("surt").onclick = () => {
   if (!iguals() && !confirm("Hi ha canvis sense desar. Vols sortir igualment?")) return;
   EDITANT = false; OBERTA = null; PIN = ""; TRIA = copia(DESAT);
-  $("barra").hidden = true; $("surt").hidden = true; $("obre").hidden = false; pinta();
+  CEDITA = false; COBERTA = null; CTRIA = copia(CDESAT);
+  $("barra").hidden = true; $("surt").hidden = true; $("obre").hidden = false; pinta(); pintaCons();
 };
 $("desa").onclick = desa;
-$("descarta").onclick = () => { TRIA = copia(DESAT); OBERTA = null; $("estat").textContent = "Canvis desfets."; pinta(); };
+$("descarta").onclick = () => { TRIA = copia(DESAT); OBERTA = null; CTRIA = copia(CDESAT); COBERTA = null; $("estat").textContent = "Canvis desfets."; pinta(); pintaCons(); };
 $("nou").onclick = () => {
   const n = Math.max(0, ...TRIA.entrades.map(x => +String(x.id).slice(1) || 0)) + 1;
   const x = { id: "t" + String(n).padStart(3, "0"), mun: $("fMun").value || "17022", cat: $("fCat").value || "altres", nom: "Telèfon nou", tels: [],
@@ -277,6 +413,10 @@ $("cos").addEventListener("click", e => {
 fetch("../dades/telefons.json?v=" + Date.now()).then(r => r.json()).then(d => { DESAT = normal(d); TRIA = copia(DESAT); pinta(); })
   .catch(() => { $("cos").innerHTML = '<p class="buit">No s\'han pogut carregar els telèfons.</p>'; });
 pintaOficials();
+Promise.all([fetch("../dades/consistoris.json?v=" + Date.now()).then(r => r.json()),
+             fetch("../dades/consistoris-webs.json?v=" + Date.now()).then(r => r.json()).catch(() => ({}))])
+  .then(([c, w]) => { CDESAT = normalC(c); CTRIA = copia(CDESAT); CWEBS = (w && w.municipis) || {}; pintaCons(); })
+  .catch(() => { $("consCos").innerHTML = '<p class="buit">No s\'han pogut carregar els consistoris.</p>'; });
 </script>
 </body>
 </html>
