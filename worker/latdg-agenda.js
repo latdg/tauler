@@ -63,8 +63,10 @@
 //   { accio: "fonoteca-desa", fonoteca, sha }     → desa dades/fonoteca.json
 //   { accio: "tira-llegeix" }                     → { tria, sha }       (15.11.2026)
 //   { accio: "tira-desa", tria, sha }             → desa dades/tira.json
-//   { accio: "institut-llegeix" }                 → { dades, sha, alumnes }   (10.11.2026)
+//   { accio: "institut-llegeix" }                 → { dades, sha, alumnes, parts }   (10.11.2026)
 //   { accio: "institut-desa", dades, sha }        → desa institut/dades.json
+//   { accio: "institut-desa", fitxer, dades, sha } → desa el fitxer d'un trimestre (13.12.2026):
+//        fitxer "t1" → institut/trimestre-1.json, "t2", "t3", "final" → institut/final.json
 //   { accio: "ia", sistema, text, imatge, json }  → { resposta }   (Gemini; imatge en base64 JPEG/PNG)
 //   { accio: "ortografia", text, llengua }        → { errors }     (ca: Softcatalà · es: LanguageTool)
 //   { accio: "necro-llegeix" }                    → { edicions, sha }   (12.12.2026)
@@ -87,7 +89,10 @@ const CONSISTORIS = { repo: "latdg/tauler", cami: "dades/consistoris.json" };   
 const FCF = { repo: "latdg/tauler", cami: "dades/esports-fcf.json" };   // 09.11.2026
 const GRUPS_FCF = ["58161863", "58161891", "58161893", "58162320"];
 const EQUIPS_ESPORTS = ["atletic_bisbalenc", "monells_a", "monells_b", "la_pera", "la_pera_femeni", "sol_girones", "sol_girones_sots25", "ctt_la_bisbal"];   // 28.11.2026: + tennis taula
-const INSTITUT = { repo: "latdg/noticies", dades: "institut/dades.json", alumnes: "institut/alumnes.json" };   // 10.11.2026
+const INSTITUT = { repo: "latdg/noticies", dades: "institut/dades.json", alumnes: "institut/alumnes.json",   // 10.11.2026
+  // 13.12.2026: les notes i els materials de cada trimestre, en fitxers a part (cap no passa d'1 MB)
+  parts: { t1: "institut/trimestre-1.json", t2: "institut/trimestre-2.json", t3: "institut/trimestre-3.json", final: "institut/final.json" } };
+const NOMS_PARTS = { t1: "1r trimestre", t2: "2n trimestre", t3: "3r trimestre", final: "notes finals" };
 const ORIGENS = ["https://latdg.github.io", "https://ignasicorney.github.io"];
 const MODELS_IA = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash"];   // si un s'esgota, prova el següent
 
@@ -208,15 +213,28 @@ export default {
 
       // ---------------- INSTITUT (10.11.2026) ----------------
       if (cos.accio === "institut-llegeix") {
-        const [d, a] = await Promise.all([
+        const noms = Object.keys(INSTITUT.parts);
+        const [d, a, ...ps] = await Promise.all([
           gh.llegeix(INSTITUT.repo, INSTITUT.dades, null),
-          gh.llegeix(INSTITUT.repo, INSTITUT.alumnes, null)
+          gh.llegeix(INSTITUT.repo, INSTITUT.alumnes, null),
+          ...noms.map(n => gh.llegeix(INSTITUT.repo, INSTITUT.parts[n], null))
         ]);
-        return resposta({ ok: true, dades: d.dades, sha: d.sha, alumnes: a.dades });
+        const parts = {};
+        noms.forEach((n, i) => { parts[n] = { dades: ps[i].dades, sha: ps[i].sha }; });
+        return resposta({ ok: true, dades: d.dades, sha: d.sha, alumnes: a.dades, parts });
       }
 
       if (cos.accio === "institut-desa") {
         const d = cos.dades;
+        if (cos.fitxer) {   // 13.12.2026: un fitxer de trimestre
+          const cami = INSTITUT.parts[String(cos.fitxer)];
+          if (!cami) return resposta({ ok: false, error: "Fitxer de l'Institut desconegut." }, 400);
+          if (!d || typeof d !== "object" || !d.items || typeof d.items !== "object")
+            return resposta({ ok: false, error: "Les dades del trimestre no són vàlides." }, 400);
+          if (JSON.stringify(d).length > 900000) return resposta({ ok: false, error: "Les dades del trimestre són massa grans." }, 413);
+          const shaP = await gh.desa(INSTITUT.repo, cami, d, cos.sha, "Institut: " + NOMS_PARTS[cos.fitxer] + " actualitzat", "Tauler personal");
+          return resposta({ ok: true, sha: shaP });
+        }
         if (!d || typeof d !== "object" || !Array.isArray(d.activitats) || !Array.isArray(d.reunions) || typeof d.notes !== "string")
           return resposta({ ok: false, error: "Les dades de l'Institut no són vàlides." }, 400);
         if (JSON.stringify(d).length > 900000) return resposta({ ok: false, error: "Les dades de l'Institut són massa grans." }, 413);
