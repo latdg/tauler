@@ -1,28 +1,28 @@
 {
- "actualitzat": "2026-12-12T19:47:52+00:00",
+ "actualitzat": "2026-12-13T19:13:59+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
   "17022": {
    "nom": "la Bisbal d'Empordà",
-   "observacions": 174,
-   "especies": 128,
+   "observacions": 179,
+   "especies": 131,
    "observadors": 15,
    "grups": [
     [
      "🌿 Plantes",
-     107
+     111
     ],
     [
      "🦋 Insectes",
      45
     ],
     [
-     "🕷️ Aranyes",
-     5
+     "🍄 Fongs",
+     6
     ],
     [
-     "🍄 Fongs",
+     "🕷️ Aranyes",
      5
     ],
     [
@@ -86,6 +86,18 @@
      "n": 3
     },
     {
+     "cientific": "Bryonia cretica",
+     "nom": "carbassina",
+     "grup": "🌿 Plantes",
+     "n": 2
+    },
+    {
+     "cientific": "Ulex parviflorus",
+     "nom": "Gatosa",
+     "grup": "🌿 Plantes",
+     "n": 2
+    },
+    {
      "cientific": "Epinephelus marginatus",
      "nom": "Anfós",
      "grup": "🐟 Peixos",
@@ -113,18 +125,6 @@
      "cientific": "Bombus terrestris",
      "nom": "Borinot",
      "grup": "🦋 Insectes",
-     "n": 2
-    },
-    {
-     "cientific": "Cichorium intybus",
-     "nom": "xicoira",
-     "grup": "🌿 Plantes",
-     "n": 2
-    },
-    {
-     "cientific": "Convolvulus arvensis",
-     "nom": "corretjola",
-     "grup": "🌿 Plantes",
      "n": 2
     }
    ],
@@ -221,6 +221,81 @@
     }
    ],
    "recents": [
+    {
+     "id": 420013254,
+     "data": "2026-12-13",
+     "url": "https://www.inaturalist.org/observations/420013254",
+     "nom": "carbassina",
+     "cientific": "Bryonia cretica",
+     "rang": "species",
+     "grup": "🌿 Plantes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774158147/small.jpg",
+     "autor": "Gemma Pascual Fabrellas",
+     "lloc": "Lloc Zona Afores de Sant Polígono, La Bisbal d'Empordà, Girona, ES",
+     "qualitat": "needs_id",
+     "amenacada": false,
+     "introduida": false
+    },
+    {
+     "id": 420013198,
+     "data": "2026-12-13",
+     "url": "https://www.inaturalist.org/observations/420013198",
+     "nom": "",
+     "cientific": "Anthracobia melaloma",
+     "rang": "species",
+     "grup": "🍄 Fongs",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774158042/small.jpg",
+     "autor": "Gemma Pascual Fabrellas",
+     "lloc": "La Bisbal d'Empordà, Girona, ES",
+     "qualitat": "needs_id",
+     "amenacada": false,
+     "introduida": false
+    },
+    {
+     "id": 420012975,
+     "data": "2026-12-13",
+     "url": "https://www.inaturalist.org/observations/420012975",
+     "nom": "Gatosa",
+     "cientific": "Ulex parviflorus",
+     "rang": "species",
+     "grup": "🌿 Plantes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774157432/small.jpg",
+     "autor": "Gemma Pascual Fabrellas",
+     "lloc": "La Bisbal d'Empordà, Girona, ES",
+     "qualitat": "research",
+     "amenacada": false,
+     "introduida": false
+    },
+    {
+     "id": 420012909,
+     "data": "2026-12-13",
+     "url": "https://www.inaturalist.org/observations/420012909",
+     "nom": "Gatosa",
+     "cientific": "Ulex parviflorus",
+     "rang": "species",
+     "grup": "🌿 Plantes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774157269/small.jpg",
+     "autor": "Gemma Pascual Fabrellas",
+     "lloc": "Carrer del Paral·lel, La Bisbal d'Empordà, Girona, ES",
+     "qualitat": "research",
+     "amenacada": false,
+     "introduida": false
+    },
+    {
+     "id": 420007039,
+     "data": "2026-12-13",
+     "url": "https://www.inaturalist.org/observations/420007039",
+     "nom": "Mimosa",
+     "cientific": "Acacia dealbata",
+     "rang": "species",
+     "grup": "🌿 Plantes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774145456/small.jpg",
+     "autor": "Gemma Pascual Fabrellas",
+     "lloc": "Lloc Zona Afores de Sant Polígono, La Bisbal d'Empordà, Girona, ES",
+     "qualitat": "research",
+     "amenacada": false,
+     "introduida": true
+    },
     {
      "id": 411837632,
      "data": "2026-10-25",
@@ -740,81 +815,6 @@
      "rang": "species",
      "grup": "🌿 Plantes",
      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/698527315/small.jpg",
-     "autor": "Gemma Pascual Fabrellas",
-     "lloc": "Carretera Cassa de la Selva Cruïlles, La Bisbal d'Empordà, Girona, ES",
-     "qualitat": "research",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 381739463,
-     "data": "2026-07-12",
-     "url": "https://www.inaturalist.org/observations/381739463",
-     "nom": "sanguinyol",
-     "cientific": "Cornus sanguinea",
-     "rang": "species",
-     "grup": "🌿 Plantes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/698526054/small.jpg",
-     "autor": "Gemma Pascual Fabrellas",
-     "lloc": "Cruïlles, Monells i Sant Sadurní de l'Heura, Girona, ES",
-     "qualitat": "needs_id",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 381738924,
-     "data": "2026-07-12",
-     "url": "https://www.inaturalist.org/observations/381738924",
-     "nom": "Vespa de Galet",
-     "cientific": "Regiscolia maculata",
-     "rang": "species",
-     "grup": "🦋 Insectes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/698525320/small.jpg",
-     "autor": "Gemma Pascual Fabrellas",
-     "lloc": "Carrer de la Font de l'Arbre, La Bisbal d'Empordà, Girona, ES",
-     "qualitat": "needs_id",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 381489263,
-     "data": "2026-07-12",
-     "url": "https://www.inaturalist.org/observations/381489263",
-     "nom": "Saltamartí bru ibèric",
-     "cientific": "Chorthippus jacobsi",
-     "rang": "species",
-     "grup": "🦋 Insectes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/698038761/small.jpg",
-     "autor": "Gemma Pascual Fabrellas",
-     "lloc": "La Bisbal d'Empordà, Girona, ES",
-     "qualitat": "needs_id",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 381463381,
-     "data": "2026-07-12",
-     "url": "https://www.inaturalist.org/observations/381463381",
-     "nom": "Sagnador escarlata",
-     "cientific": "Crocothemis erythraea",
-     "rang": "species",
-     "grup": "🦋 Insectes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/697988298/small.jpg",
-     "autor": "Gemma Pascual Fabrellas",
-     "lloc": "Cruïlles, Monells i Sant Sadurní de l'Heura, Girona, ES",
-     "qualitat": "research",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 381165979,
-     "data": "2026-07-12",
-     "url": "https://www.inaturalist.org/observations/381165979",
-     "nom": "Enciam bord",
-     "cientific": "Lactuca serriola",
-     "rang": "species",
-     "grup": "🌿 Plantes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/697410592/small.jpg",
      "autor": "Gemma Pascual Fabrellas",
      "lloc": "Carretera Cassa de la Selva Cruïlles, La Bisbal d'Empordà, Girona, ES",
      "qualitat": "research",
