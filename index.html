@@ -464,7 +464,7 @@ const NOMS_CURTS = [
   [/terratr[èe]mols/i, "Terratrèmols"], [/balises v16/i, "Balises V16"], [/talls de llum/i, "Talls de llum"],
   [/talls d'aigua/i, "Talls d'aigua"], [/rius:/i, "Rius"],
   [/agenda/i, "Agenda"], [/necrol[òo]giques/i, "Necrològiques"],
-  [/tr[àa]nsit/i, "Trànsit"], [/aviaci/i, "Aviació"], [/antenes/i, "Antenes"], [/cobertura del 112/i, "Cobertura del 112"], [/desfibril/i, "Desfibril·ladors"],
+  [/tr[àa]nsit/i, "Trànsit"], [/antenes/i, "Antenes"], [/cobertura del 112/i, "Cobertura del 112"], [/desfibril/i, "Desfibril·ladors"],
   [/edat dels edificis/i, "Edat dels edificis"], [/turistes/i, "Turistes"], [/incendi/i, "Incendis i sequera"],
   [/llamps/i, "Llamps"], [/dar[óo]/i, "Riu Daró"], [/piez[òo]metres/i, "Piezòmetres"], [/ultraviolada/i, "Radiació UV"],
   [/clima en context/i, "Clima"], [/qualitat de l'aire/i, "Aire"], [/p[òo]l·lens/i, "Pòl·lens"],
@@ -590,47 +590,6 @@ function taula(capcaleres, files, classeFila) {
   return `<div class="taula"><table><thead><tr>${capcaleres.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>` +
     files.map((f, i) => `<tr${classeFila && classeFila(i) ? ` class="${classeFila(i)}"` : ""}>${f.map(c => `<td>${c && typeof c === "object" && "html" in c ? c.html : esc(c)}</td>`).join("")}</tr>`).join("") +
     "</tbody></table></div>";
-}
-
-// Icona segons la categoria del vigilant d'aeronaus.
-function iconaAeronau(categoria, model) {
-  const c = String(categoria || "").toUpperCase();
-  const m = String(model || "").toUpperCase();
-  if (/SANIT/.test(c)) return "🚑";
-  if (/BOMBER/.test(c)) return "🚒";
-  if (/POLIC/.test(c)) return "🚓";
-  if (/MILITAR/.test(c)) return "🎖️";
-  if (/DRON/.test(c)) return "🛸";
-  if (/HELIC/.test(c)) return "🚁";
-  if (/GLOBUS|PLANADOR|ULTRALLEUGER/.test(c)) return m === "BALL" ? "🎈" : "🪂";
-  if (/TREBALLS AERIS/.test(c)) return "📷";
-  if (/AVIONETA/.test(c)) return "🛩️";
-  if (/JET PRIVAT|AEROTAXI/.test(c)) return "✈️";
-  if (/SENSE IDENTIFICAR/.test(c)) return "❓";
-  return "✈️";
-}
-
-function taulaAeronaus(llista) {
-  const files = llista.map(a => {
-    const tenimCoord = a.lat !== null && a.lon !== null;
-    const coord = tenimCoord ? `${String(a.lat).replace(".", ",")}, ${String(a.lon).replace(".", ",")}` : "";
-    const lloc = tenimCoord
-      ? `<a href="https://www.google.com/maps?q=${a.lat},${a.lon}" target="_blank" rel="noopener">${esc(a.ubicacio || "Veure al mapa")}<span class="coord">${esc(coord)}</span></a>`
-      : esc(a.ubicacio);
-    return `<tr>
-      <td class="ico" title="${esc(frase(a.categoria))}">${iconaAeronau(a.categoria, a.model)}</td>
-      <td>${esc(a.hora)} h</td>
-      <td>${esc(a.model)}</td>
-      <td>${esc(a.descripcio)}</td>
-      <td>${esc(frase(a.categoria))}</td>
-      <td class="num">${num(a.altitud)} m</td>
-      <td class="num">${num(a.velocitat)}</td>
-      <td class="ajust">${lloc}</td>
-    </tr>`;
-  }).join("");
-  return `<div class="taula"><table><thead><tr>
-    <th></th><th>Hora</th><th>Model</th><th>Descripció</th><th>Categoria</th><th>Altitud</th><th>km/h</th><th>Ubicació</th>
-  </tr></thead><tbody>${files}</tbody></table></div>`;
 }
 
 // -----------------------------------------------------------------------------
@@ -1674,7 +1633,7 @@ const BISBAL_LL = [41.9597, 3.0386];
 const APARTATS = [
   ["📌 El que cal saber avui", ["Telèfons", "Agenda", "Farmàcies", "Necrològiques"]],   // 12.12.2026: telèfons a dalt de tot, desplegats
   ["⚠️ Avisos i emergències", ["Avisos meteorològics", "Protecció Civil", "Bombers", "Incendis i sequera", "Focus de calor", "Llamps", "Terratrèmols"]],
-  ["🚗 Trànsit i mobilitat", ["Trànsit", "Busos", "Balises V16", "Carburants", "Recàrrega", "Aviació"]],
+  ["🚗 Trànsit i mobilitat", ["Trànsit", "Busos", "Balises V16", "Carburants", "Recàrrega"]],  // 13.12.2026: l'aviació passa a La TdG dades
   ["💡 Subministraments i serveis", ["Preu de la llum", "Talls de llum", "Talls d'aigua", "Desfibril·ladors", "Antenes", "Cobertura del 112"]],
   ["🌿 Temps, aigua i natura", ["Radar 3D", "Pluja d'ahir", "Rius", "Radiació UV", "Clima", "Aire", "Pòl·lens", "Natura", "Verdor"]],
   ["🏛️ Economia i territori", ["BORME", "Subhastes"]],
@@ -1786,15 +1745,6 @@ function pinta(d) {
   // terratrèmols, balises V16, talls de llum i talls d'aigua. Cada bloc va després
   // al seu apartat (ordenaApartats).
   h += Object.values(blocsIncidencies(b)).join("");
-
-  // 2. ✈️ AVIACIÓ NO COMERCIAL
-  if (b.aeronaus) h += seccio("✈️ Aviació no comercial",
-    (b.aeronaus.length
-      ? taulaAeronaus(b.aeronaus)
-      : '<p class="buit">Aquest dia no consta cap pas d\'aviació no comercial sobre la zona.</p>') +
-    // 21.10.2026: enllaç al registre complet (actualitzat cada 5 minuts).
-    '<p class="font"><a href="aeronaus/">Registre complet de les aeronaus que passen a menys de 40 km</a></p>',
-    "Vigilant d'aeronaus de La TdG (dades ADS-B obertes: adsb.lol, adsb.fi i OpenSky)");
 
   // 2b. 📡 ANTENES DE TELEFONIA MÒBIL (26.10.2026): el contingut arriba després (carregaAntenes).
   h += seccio("📡 Antenes de telefonia mòbil",
