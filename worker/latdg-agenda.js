@@ -73,6 +73,8 @@
 //   { accio: "necro-desa", edicions, sha }        → desa dades/necrologiques-edicions.json
 //   { accio: "telefons-llegeix" }                 → { telefons, sha }   (12.12.2026)
 //   { accio: "telefons-desa", telefons, sha }     → desa dades/telefons.json
+//   { accio: "directori-llegeix", codi }           → { directori, sha }  (13.12.2026, repo PRIVAT latdg/noticies)
+//   { accio: "directori-desa", codi, directori, sha } → desa directori/<codi>.json
 //   { accio: "consistoris-llegeix" }              → { consistoris, sha }   (13.12.2026)
 //   { accio: "consistoris-desa", consistoris, sha } → desa dades/consistoris.json
 // Si algú altre ha desat entremig (el sha no coincideix), respon 409.
@@ -85,6 +87,9 @@ const FONOTECA = { repo: "latdg/tauler", cami: "dades/fonoteca.json" };
 const TIRA = { repo: "latdg/tauler", cami: "dades/tira.json" };   // 15.11.2026
 const NECRO = { repo: "latdg/tauler", cami: "dades/necrologiques-edicions.json" };   // 12.12.2026
 const TELEFONS = { repo: "latdg/tauler", cami: "dades/telefons.json" };   // 12.12.2026
+// 13.12.2026: DIRECTORI AL CARRER (privat). Revisió del directori comercial de totbisbal
+// carrer per carrer des de latdg.github.io/redaccio/directori/; un fitxer per municipi.
+const DIRECTORI = { repo: "latdg/noticies", carpeta: "directori", codis: ["17022", "17902", "17057", "17901", "17205"] };
 const CONSISTORIS = { repo: "latdg/tauler", cami: "dades/consistoris.json" };   // 13.12.2026
 const FCF = { repo: "latdg/tauler", cami: "dades/esports-fcf.json" };   // 09.11.2026
 const GRUPS_FCF = ["58161863", "58161891", "58161893", "58162320"];
@@ -308,6 +313,21 @@ export default {
         if (!edicions) return resposta({ ok: false, error: "Les correccions de les necrològiques tenen dades que no són vàlides." }, 400);
         const sha = await gh.desa(NECRO.repo, NECRO.cami, edicions, cos.sha, "Necrològiques: " + edicions.esborrats.length + " esborrades, " + Object.keys(edicions.editats).length + " editades", "La TdG (necrològiques)");
         return resposta({ ok: true, edicions, sha });
+      }
+
+      // ---------------- DIRECTORI AL CARRER (13.12.2026) ----------------
+      if (cos.accio === "directori-llegeix" || cos.accio === "directori-desa") {
+        const codi = String(cos.codi || "");
+        if (!DIRECTORI.codis.includes(codi)) return resposta({ ok: false, error: "Municipi desconegut." }, 400);
+        const cami = DIRECTORI.carpeta + "/" + codi + ".json";
+        if (cos.accio === "directori-llegeix") {
+          const { dades, sha } = await gh.llegeix(DIRECTORI.repo, cami, { establiments: [] });
+          return resposta({ ok: true, directori: dades, sha });
+        }
+        const dir = netejaDirectori(cos.directori, codi);
+        if (!dir) return resposta({ ok: false, error: "Hi ha establiments amb dades que no són vàlides." }, 400);
+        const sha = await gh.desa(DIRECTORI.repo, cami, dir, cos.sha, "Directori al carrer: " + dir.municipi, "La TdG (directori)", true);
+        return resposta({ ok: true, directori: dir, sha });
       }
 
       // ---------------- TELÈFONS D'INTERÈS (12.12.2026) ----------------
@@ -646,6 +666,34 @@ const CAMPS_NECRO = ["nom", "edat", "dataMort", "vetlla", "ceremonia", "dataFune
 // Telèfons d'interès (12.12.2026)
 const MUNS_TEL = ["general", "17022", "17902", "17057", "17901", "17205"];
 const CATS_TEL = ["emergencies", "administracio", "salut", "ensenyament", "serveis", "equipaments", "cultura", "mitjans", "territori", "altres"];   // 12.12.2026: + mitjans de comunicació
+// Directori al carrer (13.12.2026)
+const ESTATS_DIR = ["", "obert", "tancat", "no hi és"];
+function netejaDirectori(t, codi) {
+  if (!t || !Array.isArray(t.establiments) || t.establiments.length > 4000) return null;
+  const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);
+  const num = v => (typeof v === "number" && isFinite(v)) ? Math.round(v * 1e6) / 1e6 : null;
+  const vistos = new Set();
+  const establiments = [];
+  for (const e of t.establiments) {
+    if (!e || typeof e !== "object") return null;
+    const id = txt(e.id, 40);
+    if (!/^[a-z0-9-]{2,40}$/i.test(id) || vistos.has(id)) return null;
+    vistos.add(id);
+    const nom = txt(e.nom, 200);
+    if (!nom) return null;
+    establiments.push({
+      id, font: txt(e.font, 30), nom, act: txt(e.act, 200), nucli: txt(e.nucli, 80), carrer: txt(e.carrer, 160), kc: txt(e.kc, 160),
+      num: txt(e.num, 20), adreca: txt(e.adreca, 200),
+      tels: (Array.isArray(e.tels) ? e.tels : []).map(x => String(x).replace(/\D/g, "")).filter(x => x.length >= 6 && x.length <= 12).slice(0, 5),
+      web: txt(e.web, 300), fitxa: txt(e.fitxa, 20), sugg: txt(e.sugg, 30),
+      proves: (Array.isArray(e.proves) ? e.proves : []).map(x => txt(x, 300)).slice(0, 6),
+      osm: txt(e.osm, 200), google: txt(e.google, 300), lat: num(e.lat), lon: num(e.lon),
+      estat: ESTATS_DIR.includes(e.estat) ? e.estat : "", nota: txt(e.nota, 600), revisat: txt(e.revisat, 30), editat: !!e.editat
+    });
+  }
+  return { municipi: txt(t.municipi, 80), codi, generat: txt(t.generat, 40), actualitzat: new Date().toISOString(), establiments };
+}
+
 function netejaTelefons(t) {
   if (!t || !Array.isArray(t.entrades) || t.entrades.length > 2000) return null;
   const txt = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max);
