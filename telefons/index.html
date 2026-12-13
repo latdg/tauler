@@ -271,9 +271,10 @@ function pintaCons() {
         (d.correu ? `<button type="button" class="btn" data-ccorreu="${esc(d.clau)}">Posa-l'hi</button>` : "") +
         `<button type="button" class="btn" data-cignora="${esc(d.clau)}">Ignora</button>` : "") + `</li>`).join("") +
       `</ul>${CEDITA ? "" : '<span class="suau">Entra amb la clau per aplicar-les o ignorar-les.</span>'}</div>` : "";
-    const estatWeb = w && w.ok === false ? `<p class="avis">⚠️ L'última vegada la web no ha respost (${esc(w.error || "")}).</p>` : "";
+    const estatWeb = w && w.ok === false ? `<p class="avis">⚠️ ${w.paraules ? "L'última vegada la web no ha respost; els avisos són de la lectura anterior."
+      : "La web d'aquest ajuntament no deixa que el robot la llegeixi (talla la connexió), així que d'aquí no surten avisos: els canvis s'hi han de fer a mà."}</p>` : "";
     return `<details class="cons-mun"${difs.length || (CEDITA && COBERTA && COBERTA.startsWith(mk + ":")) ? " open" : ""}><summary>${esc(mn)} <span class="suau">· ${m.membres.length} persones` +
-      (difs.length ? ` · ⚠️ ${difs.length}` : "") + `</span></summary>` + estatWeb + avisos +
+      (difs.length ? ` · ⚠️ ${difs.length}` : "") + (w && w.ok === false && !w.paraules ? " · sense lectura automàtica" : "") + `</span></summary>` + estatWeb + avisos +
       (CEDITA ? `<label class="avis" style="display:block;margin:6px 0">Web de referència<input data-cfont="${mk}" value="${esc(m.font)}"></label>`
               : (m.font ? `<p class="font">Web: <a href="${esc(m.font)}" target="_blank" rel="noopener">${esc(m.font)}</a></p>` : "")) +
       `<div class="llista">${m.membres.map((p, i) => fitxaCons(mk, p, i)).join("")}</div>` +
