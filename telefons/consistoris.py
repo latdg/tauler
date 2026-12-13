@@ -44,9 +44,19 @@ def pla(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+LECTOR = "https://latdg-lector.ignasicorney.workers.dev/"   # Worker de Cloudflare de La TdG (ja hi té els cinc ajuntaments)
+
+
 def baixa(url):
-    r = requests.get(url, headers=CAP, timeout=40)
-    r.raise_for_status()
+    # Algunes webs (la Bisbal, Forallac) tallen la connexió a GitHub: llavors es llegeixen
+    # a través del Worker latdg-lector, com fan els bots.
+    try:
+        r = requests.get(url, headers=CAP, timeout=40)
+        r.raise_for_status()
+    except Exception as e:
+        print("  directament no:", url, e, "→ Worker latdg-lector")
+        r = requests.get(LECTOR, params={"url": url}, timeout=60)
+        r.raise_for_status()
     r.encoding = r.apparent_encoding if not r.encoding or r.encoding.lower() == "iso-8859-1" else r.encoding
     return r.text
 
