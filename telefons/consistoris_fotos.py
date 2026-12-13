@@ -206,11 +206,6 @@ def main():
             if not (local and not local.startswith("http") and (ARREL / local).exists()):
                 local = copia_local(mun, nom, origen)
             fotos[nom] = {"foto": local or origen, "origen": origen, "pagina": pagina}
-        # Fotos de gent que encara no és al consistori de La TdG (p. ex. un regidor nou que la web
-        # ja té): es guarden, perquè surtin tan bon punt s'afegeixi a mà.
-        for k, v in vell.items():
-            if k not in fotos and not any(mateix_nom(k, n) for n in membres):
-                fotos[k] = v
         if fotos:
             nou[mun] = fotos
     # Fotos locals que ja no fan servir ningú
