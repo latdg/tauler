@@ -2160,7 +2160,7 @@ async function carregaTelefons() {
     x.tels.map(t => `<a class="tel-num" href="tel:${esc(t)}">${esc(telFmt(t))}</a>`).join("") +
     (x.nota ? `<span class="tel-nota">${esc(x.nota)}</span>` : "") +
     (x.adreca ? `<span class="tel-nota">${esc(x.adreca)}</span>` : "") +
-    (ambCons(x) ? `<button type="button" class="tel-cons-boto" data-obre-cons="${x.mun}" aria-expanded="${TEL_CONS_OBERT.has(x.mun)}">👥 Composició del consistori (${CONS[x.mun].membres.length}) <span>${TEL_CONS_OBERT.has(x.mun) ? "▴" : "▾"}</span></button>` : "") + `</div>`;
+    (ambCons(x) ? `<button type="button" class="tel-cons-boto" data-obre-cons="${x.mun}" aria-expanded="${TEL_CONS_OBERT.has(x.mun)}">👥 Composició (${CONS[x.mun].membres.length}) <span>${TEL_CONS_OBERT.has(x.mun) ? "▴" : "▾"}</span></button>` : "") + `</div>`;
   const perCat = llista => CATS_TEL.map(([c, nom]) => {
     const l = llista.filter(x => x.cat === c);
     if (!l.length) return "";
