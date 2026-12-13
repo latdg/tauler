@@ -1,0 +1,435 @@
+{
+ "actualitzat": "13.12.2026",
+ "nota": "Composició de cada consistori segons la web de cada ajuntament. Es revisa a mà; el robot dels telèfons la compara cada setmana amb Municat i apunta les diferències a telefons/registre.txt.",
+ "municipis": {
+  "17022": {
+   "font": "https://labisbal.cat/ajuntament/regidors/",
+   "membres": [
+    {
+     "nom": "Òscar Aparicio Pedrosa",
+     "carrecs": [
+      "Alcalde",
+      "Hisenda i Administració",
+      "Indústria i Ocupació",
+      "Administració i Règim Intern, Participació Ciutadana i Drets Socials (compartides)"
+     ],
+     "partit": "PSC - Independents per la Bisbal - CP",
+     "correu": "oaparicio@labisbal.cat"
+    },
+    {
+     "nom": "Eva Rovira Anglada",
+     "carrecs": [
+      "1a tinent d'alcalde",
+      "Cultura i Atenció Ciutadana",
+      "Registre d'Entrada i Administració Electrònica",
+      "Administració i Règim Intern i Participació Ciutadana (compartides amb l'alcalde)"
+     ],
+     "partit": "Compromís x la Bisbal - Junts",
+     "correu": "erovira@labisbal.cat"
+    },
+    {
+     "nom": "Gaëtan Chapel",
+     "carrecs": [
+      "Regidor a l'equip de govern"
+     ],
+     "partit": "PSC - Independents per la Bisbal - CP",
+     "correu": ""
+    },
+    {
+     "nom": "Maria Dolors Molina Carrillo",
+     "carrecs": [
+      "Regidora a l'equip de govern",
+      "Educació",
+      "Igualtat i Gent Gran",
+      "Drets Socials (compartida amb l'alcalde)"
+     ],
+     "partit": "PSC - Independents per la Bisbal - CP",
+     "correu": "dmolina@labisbal.cat"
+    },
+    {
+     "nom": "Francesc Vidal Rodríguez",
+     "carrecs": [
+      "Regidor a l'equip de govern",
+      "Esports i Joventut"
+     ],
+     "partit": "PSC - Independents per la Bisbal - CP",
+     "correu": "fvidal@labisbal.cat"
+    },
+    {
+     "nom": "Martí Pérez Roca",
+     "carrecs": [
+      "Regidor a l'equip de govern",
+      "Comerç i Activitats Econòmiques"
+     ],
+     "partit": "Compromís x la Bisbal - Junts",
+     "correu": "mperez@labisbal.cat"
+    },
+    {
+     "nom": "Josep Maria Plaja Solà",
+     "carrecs": [
+      "Regidor a l'equip de govern",
+      "Medi Ambient i Transició Energètica"
+     ],
+     "partit": "Compromís x la Bisbal - Junts",
+     "correu": "jmplaja@labisbal.cat"
+    },
+    {
+     "nom": "Enric Marquès Serra",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "ERC - AM",
+     "correu": "emarques@labisbal.cat"
+    },
+    {
+     "nom": "Cristina Matarrodona Jofre",
+     "carrecs": [
+      "Regidora a l'oposició"
+     ],
+     "partit": "ERC - AM",
+     "correu": "cmatarrodona@labisbal.cat"
+    },
+    {
+     "nom": "Jordi Vilà Salvà",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "ERC - AM",
+     "correu": "jvila@labisbal.cat"
+    },
+    {
+     "nom": "Clàudia Drinceanu",
+     "carrecs": [
+      "Regidora a l'oposició"
+     ],
+     "partit": "ERC - AM",
+     "correu": ""
+    },
+    {
+     "nom": "Pau Martí Muriel",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "CUP - Som Poble - Amunt",
+     "correu": "pmarti@labisbal.cat"
+    },
+    {
+     "nom": "Neus Sumalla Saballs",
+     "carrecs": [
+      "Regidora a l'oposició"
+     ],
+     "partit": "CUP - Som Poble - Amunt",
+     "correu": "nsumalla@labisbal.cat"
+    },
+    {
+     "nom": "Enric Llensa Martí",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "CUP - Som Poble - Amunt",
+     "correu": "ellensa@labisbal.cat"
+    },
+    {
+     "nom": "Carles Anglada",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "Tots x la Bisbal",
+     "correu": ""
+    },
+    {
+     "nom": "Francesc Cabrillana Benítez",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "Tots x la Bisbal",
+     "correu": "fcabrillana@labisbal.cat"
+    },
+    {
+     "nom": "Bilal Bensahid Zahuan",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "La Bisbal En Comú Podem",
+     "correu": "bbensahid@labisbal.cat"
+    }
+   ]
+  },
+  "17902": {
+   "font": "https://forallac.cat/organigrama/",
+   "membres": [
+    {
+     "nom": "Josep Sala Leal",
+     "carrecs": [
+      "Alcalde",
+      "Urbanisme, Obres Públiques, Ensenyament i Recursos Humans"
+     ],
+     "partit": "CM",
+     "correu": "alcalde@forallac.cat"
+    },
+    {
+     "nom": "Jaume Mont Poch",
+     "carrecs": [
+      "1a tinència d'alcaldia",
+      "Hisenda, Seguretat i Serveis Municipals - Brigada"
+     ],
+     "partit": "CM",
+     "correu": "jmont@forallac.cat"
+    },
+    {
+     "nom": "Olga Galceran Flores",
+     "carrecs": [
+      "2a tinència d'alcaldia",
+      "Noves Tecnologies, Comunicació i Participació",
+      "Cultura, Igualtat, Ciutadania i Transparència"
+     ],
+     "partit": "CM",
+     "correu": "olga@forallac.cat"
+    },
+    {
+     "nom": "Carles Frigola Doblado",
+     "carrecs": [
+      "3a tinència d'alcaldia",
+      "Promoció Econòmica, Medi Ambient i Sostenibilitat",
+      "Patrimoni, Edificis Públics i Món Rural"
+     ],
+     "partit": "CM",
+     "correu": "carles.frigola@forallac.cat"
+    },
+    {
+     "nom": "Marta Chicot Salgas",
+     "carrecs": [
+      "Turisme",
+      "Festes, Fires i Activitats"
+     ],
+     "partit": "CM",
+     "correu": "mchicot@forallac.cat"
+    },
+    {
+     "nom": "Clara Ruiz Delgado",
+     "carrecs": [
+      "Joventut i Esports",
+      "Sanitat i Serveis Socials",
+      "Mobiliari Urbà i Senyalització"
+     ],
+     "partit": "CM",
+     "correu": "clara@forallac.cat"
+    },
+    {
+     "nom": "Núria Martín Pellicer",
+     "carrecs": [
+      "Regidora a l'oposició"
+     ],
+     "partit": "TsF - AM",
+     "correu": "nmartin@forallac.cat"
+    },
+    {
+     "nom": "Josep Masgrau Ponsatí",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "TsF - AM",
+     "correu": "jmasgrau@forallac.cat"
+    },
+    {
+     "nom": "Agnès Gasull Costa",
+     "carrecs": [
+      "Regidora a l'oposició"
+     ],
+     "partit": "TsF - AM",
+     "correu": "agasull@forallac.cat"
+    }
+   ]
+  },
+  "17057": {
+   "font": "https://corca.cat/ajuntament/consistori-municipal/",
+   "membres": [
+    {
+     "nom": "Raül Yruela Díaz",
+     "carrecs": [
+      "Alcalde",
+      "Urbanisme, Desenvolupament Econòmic i Noves Tecnologies"
+     ],
+     "partit": "Fem Poble",
+     "correu": "alcaldia@corca.cat"
+    },
+    {
+     "nom": "Josep Bofill Prats",
+     "carrecs": [
+      "Cultura, Joventut, Turisme i Promoció Econòmica"
+     ],
+     "partit": "Fem Poble",
+     "correu": "jbofill@corca.cat"
+    },
+    {
+     "nom": "Mireia Ruiz Marull",
+     "carrecs": [
+      "Educació, Gent Gran, Acció Social i ADF"
+     ],
+     "partit": "Fem Poble",
+     "correu": "mruiz@corca.cat"
+    },
+    {
+     "nom": "Laura Geli Ribas",
+     "carrecs": [
+      "Medi Ambient i Agricultura"
+     ],
+     "partit": "Fem Poble",
+     "correu": "lgeli@corca.cat"
+    },
+    {
+     "nom": "Sònia Alins Garreta",
+     "carrecs": [
+      "Hisenda, Recursos Humans, Govern Obert i Transparència"
+     ],
+     "partit": "Fem Poble",
+     "correu": "salins@corca.cat"
+    },
+    {
+     "nom": "Helena Thomas Cortada",
+     "carrecs": [
+      "Patrimoni Històric i Esports"
+     ],
+     "partit": "Fem Poble",
+     "correu": "hthomas@corca.cat"
+    },
+    {
+     "nom": "Sara Lozano Sirvent",
+     "carrecs": [
+      "Regidora a l'oposició"
+     ],
+     "partit": "Sumem",
+     "correu": "slozano@corca.cat"
+    },
+    {
+     "nom": "Jordi Carol Sabrià",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "Sumem",
+     "correu": "jcarol@corca.cat"
+    },
+    {
+     "nom": "Pere Fabrellas Puig",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "Sumem",
+     "correu": "pfabrellas@corca.cat"
+    }
+   ]
+  },
+  "17901": {
+   "font": "https://www.cmss.cat/ca/ajuntament/el-ple/",
+   "membres": [
+    {
+     "nom": "Dani Encinas i Granados",
+     "carrecs": [
+      "Alcalde"
+     ],
+     "partit": "Avenç - AM",
+     "correu": "alcaldia@cmss.cat"
+    },
+    {
+     "nom": "Concepció Torras i Ferrer",
+     "carrecs": [
+      "1a tinenta d'alcalde",
+      "Turisme"
+     ],
+     "partit": "Avenç - AM",
+     "correu": "turisme@cmss.cat"
+    },
+    {
+     "nom": "Oriol Estanyol i Mola",
+     "carrecs": [
+      "2n tinent d'alcalde",
+      "Cultura"
+     ],
+     "partit": "Avenç - AM",
+     "correu": "cultura@cmss.cat"
+    },
+    {
+     "nom": "Salònica Rodríguez i Oliver",
+     "carrecs": [
+      "3a tinenta d'alcalde",
+      "Medi Ambient"
+     ],
+     "partit": "Avenç - AM",
+     "correu": "mediambient@cmss.cat"
+    },
+    {
+     "nom": "Francesc Torroella Torrent",
+     "carrecs": [
+      "Regidor a l'equip de govern",
+      "Manteniment"
+     ],
+     "partit": "Avenç - AM",
+     "correu": "manteniment@cmss.cat"
+    },
+    {
+     "nom": "Elisabeth Alsina i Hugas",
+     "carrecs": [
+      "Regidora a l'equip de govern"
+     ],
+     "partit": "Avenç - AM",
+     "correu": "ealsina@cmss.cat"
+    },
+    {
+     "nom": "Jordi Regencós i Salvador",
+     "carrecs": [
+      "Regidor a l'equip de govern"
+     ],
+     "partit": "Avenç - AM",
+     "correu": ""
+    }
+   ]
+  },
+  "17205": {
+   "font": "https://ullastret.cat/882-2/grups-municipals/",
+   "membres": [
+    {
+     "nom": "Josep Miquel Gatius Callís",
+     "carrecs": [
+      "Alcalde"
+     ],
+     "partit": "Junts per Ullastret",
+     "correu": ""
+    },
+    {
+     "nom": "Gerard Cateura Gálvez",
+     "carrecs": [
+      "Regidor a l'equip de govern",
+      "Hisenda i Serveis Econòmics, Educació i Medi Ambient"
+     ],
+     "partit": "Junts per Ullastret",
+     "correu": ""
+    },
+    {
+     "nom": "Pol Feliu Parals",
+     "carrecs": [
+      "Regidor a l'equip de govern",
+      "Ciutadania i Protecció Civil, Cultura i Festes, Camins i Esports"
+     ],
+     "partit": "Junts per Ullastret",
+     "correu": ""
+    },
+    {
+     "nom": "Joan Beltran Vilagrasa",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "Treball i Compromís per Ullastret - AM",
+     "correu": ""
+    },
+    {
+     "nom": "Martí Agustí Parals",
+     "carrecs": [
+      "Regidor a l'oposició"
+     ],
+     "partit": "Treball i Compromís per Ullastret - AM",
+     "correu": ""
+    }
+   ]
+  }
+ }
+}

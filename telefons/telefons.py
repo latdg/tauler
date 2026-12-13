@@ -206,6 +206,38 @@ def centres():
     return []
 
 
+def consistoris():
+    """13.12.2026: compara la composició de dades/consistoris.json (feta a mà, de la web de cada
+    ajuntament) amb la de Municat (nm3n-3vbj) i n'apunta les diferències al registre. No canvia res."""
+    fitxer = ARREL / "dades" / "consistoris.json"
+    if not fitxer.exists():
+        return
+    meus = json.loads(fitxer.read_text(encoding="utf-8")).get("municipis", {})
+    paraules = lambda n: {w for w in re.sub(r"\(.*?\)", " ", pla(n)).replace("'", " ").split() if len(w) > 2}
+    def mateix(a, b):
+        pa, pb = paraules(a), paraules(b)
+        return len(pa & pb) >= min(2, len(pa), len(pb))
+    log("")
+    log("CONSISTORIS (Municat, comparat amb dades/consistoris.json)")
+    for c, n in MUNICIPIS.items():
+        clau = re.sub(r"^(la|el) ", "", n).split(",")[0].split(" d'")[0]
+        files = [f for f in soda("nm3n-3vbj", {"$q": clau})
+                 if f.get("tipus_ens") == "Municipis" and pla(f.get("nom_ens", "")).endswith(pla(n))]
+        files.sort(key=lambda f: int(f.get("ordre") or 0))
+        if not files:
+            log(" ", n, ": Municat no hi dona ningú")
+            continue
+        noms = [f.get("nom", "") for f in files]
+        tinc = [m["nom"] for m in meus.get(c, {}).get("membres", [])]
+        falten = [x for x in noms if not any(mateix(x, y) for y in tinc)]
+        sobren = [y for y in tinc if not any(mateix(x, y) for x in noms)]
+        log(" ", n, ":", len(noms), "a Municat,", len(tinc), "a La TdG")
+        for x in falten:
+            log("    · a Municat i no a La TdG:", x)
+        for y in sobren:
+            log("    · a La TdG i no a Municat:", y)
+
+
 def main():
     anterior = {}
     if SORTIDA.exists():
@@ -230,6 +262,10 @@ def main():
     if not aj and not ce:
         (ARREL / "telefons" / "registre.txt").write_text("\n".join(REGISTRE) + "\n", encoding="utf-8")
         sys.exit("Cap dada oficial: no es toca res.")
+    try:
+        consistoris()
+    except Exception as e:
+        log("Consistoris: error", e)
     dades = {"generat": datetime.now(timezone.utc).isoformat(timespec="seconds"), "entrades": aj + ce}
     SORTIDA.write_text(json.dumps(dades, ensure_ascii=False, indent=1), encoding="utf-8")
     (ARREL / "telefons" / "registre.txt").write_text("\n".join(REGISTRE) + "\n", encoding="utf-8")
