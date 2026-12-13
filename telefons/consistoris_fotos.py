@@ -140,14 +140,17 @@ def busca(mun, cfg, membres):
     return trobat
 
 
+CAIGUTS = set()   # webs que en aquesta passada no deixen baixar res: no s'hi torna a provar
+
+
 def copia_local(mun, nom, origen):
     """Baixa la foto i en desa una còpia petita. Torna el camí o '' si no s'ha pogut."""
+    host = re.sub(r"^https?://([^/]+).*", r"\1", origen)
+    if host in CAIGUTS:
+        return ""
     try:
         time.sleep(1)
-        r = requests.get(origen, headers=C.CAP, timeout=30)
-        if r.status_code == 429:
-            time.sleep(15)
-            r = requests.get(origen, headers=C.CAP, timeout=30)
+        r = requests.get(origen, headers=C.CAP, timeout=15)
         r.raise_for_status()
         im = Image.open(io.BytesIO(r.content))
         im = im.convert("RGB")
@@ -159,6 +162,8 @@ def copia_local(mun, nom, origen):
         im.save(desti, "JPEG", quality=84)
         return desti.relative_to(ARREL).as_posix()
     except Exception as e:
+        if isinstance(e, requests.RequestException) and not (getattr(e, "response", None) is not None and e.response.status_code == 404):
+            CAIGUTS.add(host)   # la web talla o no respon (un 404 només vol dir que aquesta foto ja no hi és)
         print("  no s'ha pogut baixar", origen, "→", e, "(es farà servir l'adreça original)")
         return ""
 
@@ -175,11 +180,15 @@ def main():
     for mun, cfg in C.WEBS.items():
         membres = [p["nom"] for p in (cons.get(mun) or {}).get("membres", []) if p.get("nom")]
         vell = anterior.get(mun, {})
+        host = re.sub(r"^https?://([^/]+).*", r"\1", cfg["url"])
         try:
+            if host in CAIGUTS:
+                raise RuntimeError("la web no respon")
             trobat = busca(mun, cfg, membres)
             print(mun, "→", len(trobat), "fotos a la web")
         except Exception as e:
             print(mun, "ERROR:", e, "→ es mantenen les fotos que hi havia")
+            CAIGUTS.add(host)
             trobat = {}
         fotos = {}
         for nom in membres:
