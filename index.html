@@ -132,6 +132,8 @@ table.aigua td.gest{white-space:normal;min-width:140px}
 .tel-num{font-size:1.05rem;font-weight:700;text-decoration:none;color:var(--accent);font-variant-numeric:tabular-nums}
 .tel-nota{color:var(--suau);font-size:.82rem;line-height:1.35}
 .tel-cat{font-size:.92rem;margin:12px 0 2px;color:var(--text)}
+.tel-cap{display:inline-block;margin-left:10px;font-size:.78rem;font-weight:400;text-transform:none;letter-spacing:0;color:var(--suau)}
+.tel-cap a{color:var(--accent)}
 details.plegable{border:1px solid var(--linia);border-radius:10px;padding:10px 14px;margin-top:10px;background:var(--targeta)}
 details.plegable>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}
 details.plegable>summary::-webkit-details-marker{display:none}
@@ -2153,8 +2155,15 @@ async function carregaTelefons() {
         `<b>${esc(NOMS_LLARGS_MUN[c].replace(/^./, x => x.toUpperCase()))}</b><span class="resum-mun">${l.length} telèfons</span></summary>` +
         `<div class="cos-plega">${perCat(l)}</div></details>`;
     }).join("") +
-    `<p class="font">Fonts: Municat i Directori de centres docents (dades obertes de la Generalitat), i La TdG. ` +
-    `${of && of.generat ? "Dades oficials actualitzades el " + esc(dataDMA(of.generat)) + "." : ""}</p>`;
+    `<p class="font">Fonts: Municat i Directori de centres docents (dades obertes de la Generalitat), i La TdG.</p>`;
+  // 13.12.2026: la data de les dades oficials i l'enllaç per editar, al costat del títol del bloc.
+  const h2 = cos.closest("section") && cos.closest("section").querySelector("h2");
+  if (h2) {
+    const vell = h2.querySelector(".tel-cap");
+    if (vell) vell.remove();
+    h2.insertAdjacentHTML("beforeend", `<span class="tel-cap">${of && of.generat ? "Dades oficials actualitzades el " + esc(dataDMA(of.generat)) + ". " : ""}` +
+      `<a href="telefons/">Editar els telèfons d'interès.</a></span>`);
+  }
 }
 
 async function carregaNatura() {
@@ -2353,8 +2362,7 @@ function pintaFarmacies() {
   // Es veu la guàrdia d'ara (o la d'aquesta nit); la resta de la setmana s'obre clicant.
   const resta = dates.slice(1);
   cos.innerHTML = '<div class="agenda">' + pintaNit(dates[0]) + "</div>" +
-    (resta.length ? `<details class="fa-setmana"><summary>Veure les guàrdies de tota la setmana</summary><div class="agenda">${resta.map(pintaNit).join("")}</div></details>` : "") +
-    `<p class="font">De dia, cada farmàcia obre en el seu horari.</p>`;
+    (resta.length ? `<details class="fa-setmana"><summary>Veure les guàrdies de tota la setmana</summary><div class="agenda">${resta.map(pintaNit).join("")}</div></details>` : "");
 }
 
 // -----------------------------------------------------------------------------
