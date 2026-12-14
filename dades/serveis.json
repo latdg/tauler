@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-13T22:44:32+00:00",
+ "generat": "2026-12-14T00:02:35+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,21 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-12-13T22:44:53+00:00",
+  "quan": "2026-12-14T00:02:56+00:00",
   "dies": [
-   {
-    "data": "2026-12-10",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 10/12/2026",
-    "farmacies": [
-     {
-      "farmacia": "PIERA DE CIURANA, C.B.",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "Avgda. Les Voltes, 1",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-12-11",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ (Fins avui 11/12/2026 a les 09:00 o 09:30 del matí)",
@@ -64,12 +51,12 @@
    },
    {
     "data": "2026-12-14",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 14/12/2026",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ (Fins avui 14/12/2026 a les 09:00 o 09:30 del matí)",
     "farmacies": [
      {
       "farmacia": "PUIGBERT ESTEVAN, C.B",
       "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 09:00 (dia seg.)",
+      "horari": "Avui fins les 09:00",
       "adreca": "Plaça Jacint Verdaguer, 1",
       "telefon": "674038640"
      }
@@ -137,6 +124,19 @@
    {
     "data": "2026-12-19",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 19/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "ESTER COLL BRUNET",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "C/Josep Irla, 14",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-20",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 20/12/2026",
     "farmacies": [
      {
       "farmacia": "ESTER COLL BRUNET",
@@ -1322,7 +1322,7 @@
   }
  },
  "aigua": {
-  "actualitzat": null,
+  "actualitzat": "2026-11-11T08:31:17+00:00",
   "municipis": {
    "17022": [
     {
