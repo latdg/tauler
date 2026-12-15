@@ -298,15 +298,19 @@
 
   /* Desa (o substitueix) les fitxes donades, conservant-ne la resta de camps
      (destacat, amagat…). Si algú ha desat entremig, ho torna a provar. */
-  async function desaFitxes(pin, fitxes) {
+  // 15.12.2026: amb { conservaEliminat: true } (pàgina de l'àudio), una fitxa
+  // d'un àudio que no va a la fonoteca s'hi desa però hi continua fora.
+  async function desaFitxes(pin, fitxes, opcions) {
+    const conserva = !!(opcions && opcions.conservaEliminat);
     for (let intent = 0; intent < 3; intent++) {
       const d = await llegeix(pin);
       const audios = ((d.fonoteca || {}).audios || []).slice();
       fitxes.forEach(f => {
         const i = audios.findIndex(x => x.fitxer === f.fitxer);
-        const abans = i >= 0 && !audios[i].eliminat ? audios[i] : {};
+        const fora = conserva && i >= 0 && !!audios[i].eliminat;
+        const abans = i >= 0 && (fora || !audios[i].eliminat) ? audios[i] : {};
         const nova = { destacat: false, amagat: false, ...abans, ...f, revisar: false };
-        delete nova.eliminat;
+        if (!fora) delete nova.eliminat;
         if (i >= 0) audios[i] = nova; else audios.push(nova);
       });
       try { return await crida(pin, { accio: "fonoteca-desa", fonoteca: { audios }, sha: d.sha }); }
