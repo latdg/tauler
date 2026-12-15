@@ -372,7 +372,7 @@ function fitxaHtml(g) {
   const total = g.reduce((s, x) => s + x.durada, 0);
   const llocs = [a.lloc, a.municipi].filter(Boolean).join(" · ");
   const parts = g.map((x, i) => x.url
-    ? `<div class="part">${g.length > 1 ? `<span class="etiq">Part ${i + 1} · ${durada(x.durada)}</span>` : ""}<audio controls preload="none" src="${esc(x.url)}" data-id="${esc(x.id)}"></audio></div>`
+    ? `<div class="part">${g.length > 1 ? `<span class="etiq">Part ${i + 1} · ${durada(x.durada)}</span>` : ""}<audio controls controlslist="nodownload" oncontextmenu="return false" preload="none" src="${esc(x.url)}" data-id="${esc(x.id)}"></audio></div>`
     : `<div class="prepara">⏳ L'àudio${g.length > 1 ? ` (part ${i + 1})` : ""} s'està preparant: es podrà escoltar d'aquí a poc.</div>`).join("");
   return `<article class="fitxa${a.amagat ? " amagada" : ""}" id="a-${esc(a.id)}">
     <div class="cap"><span class="data">${dataCa(a.data) || "Sense data"}</span><span>${c.ico} ${c.nom}</span>${total ? `<span>⏱️ ${durada(total)}</span>` : ""}
@@ -383,7 +383,7 @@ function fitxaHtml(g) {
     ${llocs ? `<div class="cap">📍 ${esc(llocs)}</div>` : ""}
     ${a.descripcio ? `<div class="desc">${marcaAHtml(a.descripcio)}</div>` : ""}
     ${parts}
-    <div class="peu">${g.filter(x => x.url).map((x, i) => `<a href="${esc(x.url)}" download>⬇️ Descarrega${g.length > 1 ? " " + (i + 1) : ""}</a>`).join("")}<button type="button" data-enllac="${esc(a.id)}" data-url="${esc((g.find(x => x.enllac) || {}).enllac || paginaIndividual(g))}">🔗 Copia l'enllaç</button></div>
+    <div class="peu"><button type="button" data-enllac="${esc(a.id)}" data-url="${esc((g.find(x => x.enllac) || {}).enllac || paginaIndividual(g))}">🔗 Copia l'enllaç</button></div>
   </article>`;
 }
 

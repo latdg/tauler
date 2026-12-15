@@ -2696,7 +2696,7 @@ async function carregaFonoteca() {
       <div class="fono-cap"><span>${esc(dataCa(a.data) || "Sense data")}</span><span>${FONO_CAT[a.categoria]}</span>${total ? `<span>⏱️ ${dur(total)}</span>` : ""}${g.length > 1 ? `<span>${g.length} parts</span>` : ""}</div>
       <h3><a href="${enllac}">${esc(g.length > 1 ? a.titol.replace(/\s*\(\d+\)$/, "") : a.titol)}</a></h3>
       ${a.qui.length || a.lloc ? `<p class="fono-qui">${a.qui.length ? "🗣️ " + esc(a.qui.join(", ")) : ""}${a.qui.length && a.lloc ? " · " : ""}${a.lloc ? "📍 " + esc(a.lloc) : ""}</p>` : ""}
-      ${g.map(x => `<audio controls preload="none" src="${esc(x.url)}"></audio>`).join("")}
+      ${g.map(x => `<audio controls controlslist="nodownload" oncontextmenu="return false" preload="none" src="${esc(x.url)}"></audio>`).join("")}
     </article>`;
   }).join("") + "</div>";
   // Un sol àudio alhora dins del bloc.
