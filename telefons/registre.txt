@@ -1,5 +1,5 @@
-Municat, camps: ['ambit', 'any_cens', 'cens', 'codcomarca', 'codi_13', 'codi_delegacio', 'codi_municipi', 'codiprov', 'coditipus', 'comarca', 'data_actualitzacio', 'delegacio_govern', 'dissolt', 'inscripcio', 'localitat_cp', 'municat', 'municipi', 'nom_complert', 'nomtipus', 'ordenacio_alfabetica', 'provincia', 'siglacom']
-Ajuntaments trobats: 5 ["Ajuntament de la Bisbal d'Empordà 972640975", "Ajuntament d'Ullastret 972757767", "Ajuntament de Cruïlles, Monells i Sant Sadurní de l'Heura 972630124", 'Ajuntament de Forallac 972645522', 'Ajuntament de Corçà 972630051']
+Municat, camps: ['ambit', 'any_cens', 'article', 'cens', 'codcomarca', 'codi_13', 'codi_delegacio', 'codi_municipi', 'codiprov', 'coditipus', 'comarca', 'data_actualitzacio', 'delegacio_govern', 'dissolt', 'inscripcio', 'localitat_cp', 'municat', 'municipi', 'nom_complert', 'nomtipus', 'ordenacio_alfabetica', 'provincia', 'siglacom']
+Ajuntaments trobats: 5 ['Ajuntament de Forallac 972645522', "Ajuntament de Cruïlles, Monells i Sant Sadurní de l'Heura 972630124", "Ajuntament de la Bisbal d'Empordà 972640975", "Ajuntament d'Ullastret 972757767", 'Ajuntament de Corçà 972630051']
 Directoris de centres docents al catàleg: [('2026-10-09T07:49:31.000Z', 'kvmv-ahh4', 'Directori de centres docents anual. Base 2020'), ('2025-12-12T12:31:27.000Z', 'e2ef-eiqj', 'Directori de centres docents. Fins curs 2019-2020'), ('2023-03-14T10:36:34.000Z', 'gi2i-axqj', 'Directori de centres docents TRAÇACOVID. Curs 2020-2021'), ('2023-03-13T15:58:48.000Z', '3u9c-b74b', 'Directori de centres docents TRAÇACOVID')]
 Centres docents: kvmv-ahh4 Directori de centres docents anual. Base 2020 files: 115 camps: ['_mun', 'adre_a', 'any', 'codi_centre', 'codi_comarca', 'codi_delegaci', 'codi_districte_municipal', 'codi_localitat', 'codi_municipi', 'codi_municipi_6', 'codi_naturalesa', 'codi_postal', 'codi_titularitat', 'coordenades_geo_x', 'coordenades_geo_y', 'coordenades_utm_x', 'coordenades_utm_y', 'curs', 'denominaci_completa', 'e_mail_centre', 'einf1c', 'geo_1', 'nom_comarca', 'nom_delegaci', 'nom_localitat', 'nom_municipi', 'nom_naturalesa', 'nom_titularitat', 'tel_fon', 'url']
 Curs: 2026/2027
@@ -21,3 +21,24 @@ Centres trobats: 17
    Cruïlles, Monells i Sant Sadurní de l'Heura | Llar d'infants de Monells |  | Públic
    Ullastret | Llar d'infants d'Ullastret | 972757767 | Públic
    Ullastret | Escola L'Estany - ZER Empordanet-Gavarres | 972760303 | Públic
+
+CONSISTORIS (Municat, comparat amb dades/consistoris.json)
+  la Bisbal d'Empordà : 17 a Municat, 17 a La TdG
+    · a Municat i no a La TdG: MARTA CAROL GERONÈS (Ind.)
+    · a Municat i no a La TdG: NURIA BATLLEM CABELLO (Ind.)
+    · a Municat i no a La TdG: ALBA SOLÉS COLL
+    · a Municat i no a La TdG: MARIA TERESA (MAITE) BRAVO RODRÍGUEZ (Ind.)
+    · a Municat i no a La TdG: LAURA IRLA DOBLADO
+    · a Municat i no a La TdG: XAVIER DILMÉ VERT
+    · a La TdG i no a Municat: Soledad Tejero Gómez
+    · a La TdG i no a Municat: Francesc Vidal Rodríguez
+    · a La TdG i no a Municat: Martí Pérez Roca
+    · a La TdG i no a Municat: Pau Martí Muriel
+    · a La TdG i no a Municat: Neus Sumalla Saballs
+    · a La TdG i no a Municat: Carles Anglada
+  Forallac : 9 a Municat, 9 a La TdG
+  Corçà : 9 a Municat, 9 a La TdG
+  Cruïlles, Monells i Sant Sadurní de l'Heura : 9 a Municat, 7 a La TdG
+    · a Municat i no a La TdG: NÚRIA AULET PUIG
+    · a Municat i no a La TdG: JORDI ALSINA BRUNSOM
+  Ullastret : 5 a Municat, 5 a La TdG
