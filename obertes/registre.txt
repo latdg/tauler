@@ -1,5 +1,15 @@
+Traceback (most recent call last):
+  File "/home/runner/work/tauler/tauler/obertes/obertes.py", line 221, in main
+    sortida[nom] = funcio()
+                   ^^^^^^^^
+  File "/home/runner/work/tauler/tauler/obertes/obertes.py", line 156, in autoconsum
+    f = baixa("2b4s-skfm", "comarca like '%Baix Empord%'",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tauler/tauler/obertes/obertes.py", line 80, in baixa
+    raise RuntimeError(f"{ident}: el servidor no respon")
+RuntimeError: 2b4s-skfm: el servidor no respon
 Farmàcies: camps del formulari «city» i «date»
-Farmàcies 2026-12-16: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ (Fins avui 16/12/2026 a les 09:00 o 09:30 del matí)
+Farmàcies 2026-12-16: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 16/12/2026
 Farmàcies 2026-12-17: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 17/12/2026
 Farmàcies 2026-12-18: 2 de guàrdia; 2 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 18/12/2026
 Farmàcies 2026-12-19: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 19/12/2026
@@ -7,6 +17,11 @@ Farmàcies 2026-12-20: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA
 Farmàcies 2026-12-21: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 21/12/2026
 Farmàcies 2026-12-22: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 22/12/2026
 farmacies fet
-autoconsum fet
+2b4s-skfm: intent 1 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
+2b4s-skfm: intent 2 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
+2b4s-skfm: intent 3 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
+2b4s-skfm: intent 4 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
+2b4s-skfm: intent 5 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
+autoconsum ha fallat:
 consum fet
 aigua fet
