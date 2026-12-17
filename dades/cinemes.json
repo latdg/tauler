@@ -1,96 +1,10 @@
 {
- "generat": "2026-12-17T00:22:03+00:00",
+ "generat": "2026-12-17T13:31:31+00:00",
  "ambTmdb": true,
  "errors": [
   "Odeón Girona (Salt)"
  ],
  "films": [
-  {
-   "key": "burundanga",
-   "titol": "Burundanga",
-   "titolFont": "Burundanga",
-   "sinopsi": "Berta descobreix que està embarassada i no sap què fer, perquè dubte de l'amor de la seva parella, Manel. Aconsellada per la seva amiga Sílvia, decideix administrar-li burundanga, l'anomenada droga de la veritat. Però quan comença a fer efecte, Manel confessa una cosa molt més inesperada: que forma part d'un comando d'ETA.",
-   "durada": "88",
-   "genere": "Comèdia",
-   "edat": "",
-   "director": "José Corbacho",
-   "actors": "Marcel Borrás, Adriana Torrebejano, Jordi Sanchez, Carol Rovira",
-   "estrena": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "19:15",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "21:00",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-19",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-20",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-21",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-22",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-23",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-24",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11010"
-   },
-   "nota": 0,
-   "vots": 0,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
   {
    "key": "desposados",
    "titol": "Casats",
@@ -210,8 +124,94 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11013"
    },
-   "nota": 6.851,
-   "vots": 84,
+   "nota": 6.9,
+   "vots": 90,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "burundanga",
+   "titol": "Burundanga",
+   "titolFont": "Burundanga",
+   "sinopsi": "Berta descobreix que està embarassada i no sap què fer, perquè dubte de l'amor de la seva parella, Manel. Aconsellada per la seva amiga Sílvia, decideix administrar-li burundanga, l'anomenada droga de la veritat. Però quan comença a fer efecte, Manel confessa una cosa molt més inesperada: que forma part d'un comando d'ETA.",
+   "durada": "88",
+   "genere": "Comèdia",
+   "edat": "",
+   "director": "José Corbacho",
+   "actors": "Marcel Borrás, Adriana Torrebejano, Jordi Sanchez, Carol Rovira",
+   "estrena": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-17",
+     "hora": "19:15",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-17",
+     "hora": "21:00",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-18",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-19",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-20",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-21",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-22",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-23",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-24",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11010"
+   },
+   "nota": 0,
+   "vots": 0,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -353,8 +353,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11143",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11143"
    },
-   "nota": 6.981,
-   "vots": 161,
+   "nota": 7.009,
+   "vots": 164,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -614,8 +614,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10728",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10728"
    },
-   "nota": 7.492,
-   "vots": 327,
+   "nota": 7.496,
+   "vots": 334,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -644,8 +644,8 @@
    "entrades": {
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10509"
    },
-   "nota": 7.917,
-   "vots": 1544,
+   "nota": 7.918,
+   "vots": 1552,
    "plataformes": [],
    "plataformesUrl": "https://www.themoviedb.org/movie/1263337-heart-of-the-beast/watch?locale=ES"
   },
@@ -731,8 +731,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11256",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11256"
    },
-   "nota": 7.946,
-   "vots": 102,
+   "nota": 8.0,
+   "vots": 104,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -997,14 +997,42 @@
      "hora": "16:00",
      "format": "",
      "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-06",
+     "hora": "17:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-06",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
     }
    ],
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11320",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11320"
    },
-   "nota": 7.0,
-   "vots": 115,
+   "nota": 7.03,
+   "vots": 118,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1156,8 +1184,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10762"
    },
-   "nota": 7.804,
-   "vots": 355,
+   "nota": 7.8,
+   "vots": 367,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1302,15 +1330,15 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11302"
    },
-   "nota": 7.099,
-   "vots": 5937,
+   "nota": 7.1,
+   "vots": 5941,
    "plataformes": [
     "Netflix",
     "Prime Video",
     "SkyShowtime",
-    "Tivify",
     "AMC Channels",
-    "Sky Showtime"
+    "Sky Showtime",
+    "Tivify"
    ],
    "plataformesUrl": "https://www.themoviedb.org/movie/1581-the-holiday/watch?locale=ES"
   },
@@ -3357,8 +3385,8 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10902",
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 7.304,
-   "vots": 51,
+   "nota": 6.8,
+   "vots": 246,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3429,8 +3457,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11150"
    },
-   "nota": 7.916,
-   "vots": 424,
+   "nota": 7.92,
+   "vots": 426,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3459,8 +3487,8 @@
    "entrades": {
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11155"
    },
-   "nota": 6.969,
-   "vots": 32,
+   "nota": 6.97,
+   "vots": 33,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4492,8 +4520,8 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10771",
     "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
    },
-   "nota": 6.352,
-   "vots": 71,
+   "nota": 7.121,
+   "vots": 174,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4684,8 +4712,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10874",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10874"
    },
-   "nota": 7.595,
-   "vots": 745,
+   "nota": 7.6,
+   "vots": 758,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4784,8 +4812,8 @@
    "entrades": {
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11236"
    },
-   "nota": 6.982,
-   "vots": 165,
+   "nota": 6.994,
+   "vots": 169,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4819,8 +4847,8 @@
     }
    ],
    "entrades": {},
-   "nota": 8.114,
-   "vots": 70,
+   "nota": 8.106,
+   "vots": 71,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4949,7 +4977,7 @@
    ],
    "entrades": {},
    "nota": 6.988,
-   "vots": 5480,
+   "vots": 5483,
    "plataformes": [
     "Disney+"
    ],
@@ -4993,7 +5021,7 @@
    ],
    "entrades": {},
    "nota": 8.279,
-   "vots": 5238,
+   "vots": 5242,
    "plataformes": [
     "Filmin"
    ],
@@ -5023,7 +5051,7 @@
    ],
    "entrades": {},
    "nota": 7.178,
-   "vots": 6875,
+   "vots": 6877,
    "plataformes": [
     "Disney+"
    ],
@@ -5115,8 +5143,8 @@
     }
    ],
    "entrades": {},
-   "nota": 6.454,
-   "vots": 120,
+   "nota": 6.463,
+   "vots": 121,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -5151,7 +5179,7 @@
    ],
    "entrades": {},
    "nota": 7.026,
-   "vots": 97,
+   "vots": 98,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -5260,8 +5288,64 @@
     }
    ],
    "entrades": {},
-   "nota": 7.66,
-   "vots": 78,
+   "nota": 7.685,
+   "vots": 81,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "talento para matar",
+   "titol": "Talento para matar",
+   "titolFont": "Talento para matar",
+   "sinopsi": "Un jove agent literari (Alden Ehrenreich) és enviat a Suïssa per a convèncer a la famosa escriptora Patricia Highsmith (Helen Mirren) que escrigui un últim lliurament de l'antologia de Ripley. La confrontació inicial entre l'autora i l'editor derivarà ràpidament en una relació cada vegada més estranya i retorçada.",
+   "durada": "",
+   "genere": "",
+   "edat": "",
+   "director": "Anton Corbijn",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6954-cinema-talento-para-matar.html",
+   "sessions": [
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-01",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-02",
+     "hora": "19:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-02",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-03",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-03",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.2,
+   "vots": 66,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -5295,8 +5379,50 @@
     }
    ],
    "entrades": {},
-   "nota": 8.5,
-   "vots": 13,
+   "nota": 8.0,
+   "vots": 14,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "el gat amb barret",
+   "titol": "El gat amb barret",
+   "titolFont": "El gat amb barret",
+   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
+   "durada": "",
+   "genere": "",
+   "edat": "",
+   "director": "Erica Rivinoja i Alessandro Carloni",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
+   "sessions": [
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-02",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-03",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.3,
+   "vots": 51,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -5383,8 +5509,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 5.978,
-   "vots": 23,
+   "nota": 6.0,
+   "vots": 24,
    "plataformes": [],
    "plataformesUrl": ""
   },
