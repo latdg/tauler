@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-17T22:17:29+00:00",
+ "generat": "2026-12-18T13:03:20+00:00",
  "ambTmdb": true,
  "errors": [
   "Odeón Girona (Salt)"
@@ -1011,93 +1011,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "desposados",
-   "titol": "Casats",
-   "titolFont": "Desposados",
-   "sinopsi": "Compte la història de quatre matrimonis en diferents etapes de la seva relació. Quan l'Església descobreix que un impostor ha estat suplantant al sacerdot d'una parròquia durant nou anys, els enllaços celebrats per ell queden anul·lats. Les parelles afectades deuran, llavors, enfrontar-se a una pregunta crucial: Volen tornar a casar-se amb la mateixa persona... o aprofitar l'ocasió per a començar de nou?",
-   "durada": "83",
-   "genere": "Comèdia",
-   "edat": "16 anys",
-   "director": "Vicente Villanueva",
-   "actors": "Pablo Chiapella, Patricia Conde, Salva Reina, Silvia Alonso",
-   "estrena": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "18:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-19",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-20",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-21",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-22",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-23",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-24",
-     "hora": "18:30",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11194",
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11194"
-   },
-   "nota": 5.0,
-   "vots": 2,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "burundanga",
    "titol": "Burundanga",
    "titolFont": "Burundanga",
@@ -1111,20 +1024,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
    "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "19:15",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "21:00",
-     "format": "Versió Català",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-18",
@@ -1184,6 +1083,78 @@
    "plataformesUrl": ""
   },
   {
+   "key": "desposados",
+   "titol": "Casats",
+   "titolFont": "Desposados",
+   "sinopsi": "Compte la història de quatre matrimonis en diferents etapes de la seva relació. Quan l'Església descobreix que un impostor ha estat suplantant al sacerdot d'una parròquia durant nou anys, els enllaços celebrats per ell queden anul·lats. Les parelles afectades deuran, llavors, enfrontar-se a una pregunta crucial: Volen tornar a casar-se amb la mateixa persona... o aprofitar l'ocasió per a començar de nou?",
+   "durada": "83",
+   "genere": "Comèdia",
+   "edat": "16 anys",
+   "director": "Vicente Villanueva",
+   "actors": "Pablo Chiapella, Patricia Conde, Salva Reina, Silvia Alonso",
+   "estrena": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-18",
+     "hora": "20:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-19",
+     "hora": "20:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-20",
+     "hora": "20:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-21",
+     "hora": "20:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-22",
+     "hora": "20:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-23",
+     "hora": "20:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-24",
+     "hora": "18:30",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11194"
+   },
+   "nota": 5.0,
+   "vots": 2,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "ahora los suegros son ellos",
    "titol": "Ara els sogres són ells",
    "titolFont": "Ahora los suegros son ellos",
@@ -1197,27 +1168,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "20:10",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
@@ -1340,27 +1290,6 @@
    "poster": "",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "18:10",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-18",
@@ -1714,13 +1643,6 @@
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
     {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "22:45",
-     "format": "",
-     "preu": ""
-    },
-    {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
      "hora": "15:45",
@@ -1771,8 +1693,7 @@
     }
    ],
    "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10728",
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10728"
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10728"
    },
    "nota": 7.496,
    "vots": 334,
@@ -1793,27 +1714,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "20:20",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "22:00",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
@@ -1858,8 +1758,7 @@
     }
    ],
    "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11256",
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11256"
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11256"
    },
    "nota": 8.0,
    "vots": 104,
@@ -1880,20 +1779,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/qJs4m4HB88kNIpbh4cSq9yr8uf6.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "20:10",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
@@ -2016,13 +1901,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "16:20",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
@@ -2181,27 +2059,6 @@
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
     {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "16:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "16:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "19:30",
-     "format": "",
-     "preu": ""
-    },
-    {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
      "hora": "19:45",
@@ -2245,8 +2102,7 @@
     }
    ],
    "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762",
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10762"
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
    },
    "nota": 7.8,
    "vots": 367,
@@ -2267,20 +2123,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "19:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "22:15",
-     "format": "Premium",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
@@ -2353,230 +2195,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "15:45",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "15:45",
-     "format": "Cinity Atmos Infinity",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "16:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "16:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "17:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "17:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "17:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "17:45",
-     "format": "Atmos Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "18:00",
-     "format": "Premium Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "18:15",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "18:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "19:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "19:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "19:00",
-     "format": "Cinity Atmos Infinity",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "19:15",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "20:00",
-     "format": "Atmos Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "20:15",
-     "format": "Atmos Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "20:15",
-     "format": "VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "20:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "21:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "21:00",
-     "format": "Atmos Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "21:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "21:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "22:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "22:10",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-17",
-     "hora": "22:15",
-     "format": "Cinity Atmos Infinity",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-17",
-     "hora": "22:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "22:45",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-18",
@@ -4634,23 +4252,16 @@
    "key": "wild horse nine",
    "titol": "Wild Horse Nine",
    "titolFont": "Wild Horse Nine",
-   "sinopsi": "Poc abans del cop d'estat xilè de 1973, els agents de la CIA Chris i Lee són enviats des de Santiago a l'Illa de Pasqua pel seu cap d'oficina, MJ. Entre les emblemàtiques estàtues de l'illa, i mentre els veterans companys s'enfronten als seus foscos passats i a les conspiracions del present, el nou vincle de Chris amb dos estudiants rebels amenaça amb donar un gir inesperat al viatge de tots a aquest remot paradís.",
-   "durada": "116",
-   "genere": "Acció",
-   "edat": "16 anys",
-   "director": "McDonagh Martin",
-   "actors": "John Malkovich, Steve Buscemi, Sam Rockwell, Mariana di Girolamo",
+   "sinopsi": "Poc abans del cop d’estat d’en Pinochet, el 1973, en MJ (Steve Buscemi), superior dels agents de la CIA Chris (John Malkovich) i Lee (Sam Rockwell), els trasllada de Santiago a l’illa de Pasqua. Entre les emblemàtiques estàtues de l’illa, mentre els dos companys de llarga trajectòria s’enfronten al seu fosc passat i a les conspiracions del present, el vincle que Chris estableix amb dues estudiants rebels (Mariana di Girolamo i Ailín Salas) amenaça de fer prendre un rumb inesperat a l’estada de tots plegats en aquest paradís remot",
+   "durada": "",
+   "genere": "",
+   "edat": "",
+   "director": "Martin McDonagh",
+   "actors": "",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6949-cinema-wild-horse-nine.html",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-17",
-     "hora": "22:30",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
     {
      "cinema": "TeMePé Palafrugell",
      "data": "2026-12-21",
@@ -4694,9 +4305,7 @@
      "preu": ""
     }
    ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11150"
-   },
+   "entrades": {},
    "nota": 7.92,
    "vots": 426,
    "plataformes": [],
@@ -5304,13 +4913,33 @@
    "plataformesUrl": ""
   },
   {
+   "key": "licantropo",
+   "titol": "Licantrop",
+   "titolFont": "Licántropo",
+   "sinopsi": "Sé testimoni de l'experiència més visceral i inquietant fins a la data de Robert Eggers. Focus Features presenta LICANTROP, una colpidora història de devoció, perdició i del dimoni que portem dins.",
+   "durada": "120",
+   "genere": "Terror",
+   "edat": "18 anys",
+   "director": "Robert Eggers",
+   "actors": "",
+   "estrena": "2027-01-08",
+   "poster": "https://image.tmdb.org/t/p/w342/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+   "web": "",
+   "sessions": [],
+   "entrades": {},
+   "nota": 0,
+   "vots": 0,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "angry birds 3 la pelicula",
    "titol": "Angry Birds 3: La pel·lícula",
    "titolFont": "Angry birds 3: La película",
    "sinopsi": "Un Angry Bird s'enfrontarà al major repte de la seva vida, la paternitat… i, de pas, salvarà el món.",
-   "durada": "",
+   "durada": "97",
    "genere": "Animació",
-   "edat": "",
+   "edat": "Apta",
    "director": "John Rice",
    "actors": "",
    "estrena": "2027-01-01",
