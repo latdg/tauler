@@ -1,9 +1,8 @@
 {
- "generat": "2026-12-18T22:14:15+00:00",
+ "generat": "2026-12-19T12:34:00+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)",
-  "Cinema Montgrí"
+  "Odeón Girona (Salt)"
  ],
  "films": [
   {
@@ -20,167 +19,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/qvbjgZjq4DPNHX2LGaXO6wGrchm.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "17:00",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "17:00",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "17:15",
-     "format": "VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "18:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "19:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "19:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "19:15",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "21:00",
-     "format": "Premium Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "21:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "21:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "22:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "22:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "22:15",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "23:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "23:15",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -1027,13 +865,6 @@
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-19",
      "hora": "15:45",
      "format": "Versió Català",
@@ -1099,13 +930,6 @@
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-19",
      "hora": "20:15",
      "format": "",
@@ -1169,20 +993,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "17:30",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -1291,27 +1101,6 @@
    "poster": "",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "17:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "18:10",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-19",
@@ -1451,34 +1240,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "19:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "22:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "22:30",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -1645,13 +1406,6 @@
    "sessions": [
     {
      "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
      "data": "2026-12-19",
      "hora": "15:45",
      "format": "Premium",
@@ -1717,13 +1471,6 @@
    "sessions": [
     {
      "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "22:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
      "data": "2026-12-19",
      "hora": "22:45",
      "format": "",
@@ -1780,20 +1527,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/qJs4m4HB88kNIpbh4cSq9yr8uf6.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -1902,27 +1635,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-18",
-     "hora": "21:30",
-     "format": "VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "22:00",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -2061,13 +1773,6 @@
    "sessions": [
     {
      "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "19:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
      "data": "2026-12-19",
      "hora": "19:45",
      "format": "",
@@ -2124,13 +1829,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -2196,230 +1894,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "Cinity Atmos Infinity",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "16:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "16:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "16:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "17:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "17:45",
-     "format": "Premium Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "17:45",
-     "format": "Atmos Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "18:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "18:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "19:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "19:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "19:00",
-     "format": "Cinity Atmos Infinity",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "19:15",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "19:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "20:00",
-     "format": "Atmos Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "20:15",
-     "format": "Atmos Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "20:15",
-     "format": "VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "20:20",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "20:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "21:00",
-     "format": "Atmos Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "21:15",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "21:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "22:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-18",
-     "hora": "22:15",
-     "format": "Cinity Atmos Infinity",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "22:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "22:45",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-18",
-     "hora": "23:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "23:00",
-     "format": "Atmos",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-19",
@@ -4029,13 +3503,6 @@
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-18",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-19",
      "hora": "15:45",
      "format": "",
@@ -4114,6 +3581,41 @@
    "plataformesUrl": ""
   },
   {
+   "key": "iron boy",
+   "titol": "Iron Boy",
+   "titolFont": "Iron Boy",
+   "sinopsi": "En una granja francesa dels anys vuitanta, en Christophe somia que un dia treballarà al costat del pare. Quan el metge li prescriu una cotilla metàl·lica, les",
+   "durada": "90",
+   "genere": "Animació",
+   "edat": "",
+   "director": "Louis Clichy",
+   "actors": "Gary Clichy (veu original), Rod Paradot (veu original), Dimitri Colas (veu original), Aurélie Vassort (veu original), Brune Moulin (veu original), Alexandre Astier (veu original), Jean-Pascal Zadi (veu original)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
+   "web": "https://cinemamontgri.cat/iron-boy/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-19",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-20",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 8.1,
+   "vots": 71,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "el mal padre",
    "titol": "El mal padre",
    "titolFont": "El mal padre",
@@ -4125,7 +3627,7 @@
    "actors": "Eduard Fernández, Adam Jezierski, Francesco Carril, Meritxell Calvo, Cristina Plazas",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6926-cinema-el-mal-padre.html",
+   "web": "https://cinemamontgri.cat/el-mal-padre/",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -4187,41 +3689,6 @@
    "entrades": {},
    "nota": 8.0,
    "vots": 2,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "iron boy",
-   "titol": "Iron Boy",
-   "titolFont": "Iron Boy",
-   "sinopsi": "En una granja francesa dels anys vuitanta, en Christophe somia que un dia treballarà al costat del pare. Quan el metge li prescriu una cotilla metàl·lica, les",
-   "durada": "90",
-   "genere": "Animació",
-   "edat": "",
-   "director": "Louis Clichy",
-   "actors": "Gary Clichy (veu original), Rod Paradot (veu original), Dimitri Colas (veu original), Aurélie Vassort (veu original), Brune Moulin (veu original), Alexandre Astier (veu original), Jean-Pascal Zadi (veu original)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-   "web": "https://cinemamontgri.cat/iron-boy/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-19",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-20",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.1,
-   "vots": 71,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4313,9 +3780,39 @@
    "plataformesUrl": ""
   },
   {
+   "key": "dumbo",
+   "titol": "Dumbo",
+   "titolFont": "Dumbo (1941)",
+   "sinopsi": "En Dumbo, un elefant que acaba de néixer en un circ, és objecte de burla per les seves orelles enormes. Quan el separen de la mare, el ratolí Timoteu es fa",
+   "durada": "64",
+   "genere": "Animació, Familiar",
+   "edat": "",
+   "director": "Ben Sharpsteen (direcció supervisada), Bill Roberts, Samuel Armstrong, Wilfred Jackson, Jack Kinney i Norman Ferguson",
+   "actors": "Edward Brophy, Verna Felton, Sterling Holloway i Cliff Edwards (veus originals)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/7CRYPZjqkyzUK2sBNq83pvmEUvn.jpg",
+   "web": "https://cinemamontgri.cat/dumbo-1941/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-22",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 6.988,
+   "vots": 5485,
+   "plataformes": [
+    "Disney+"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/11360-dumbo/watch?locale=ES"
+  },
+  {
    "key": "que bello es vivir",
    "titol": "Que bonic que és viure",
-   "titolFont": "¡Que bello es vivir!",
+   "titolFont": "¡Qué bello es vivir! (1946)",
    "sinopsi": "La nit de Nadal, un problema a l’entitat de crèdit familiar porta George Bailey a pensar que ha fallat a tothom. A Bedford Falls, però, moltes persones li",
    "durada": "130",
    "genere": "Drama, Fantàstic",
@@ -4324,7 +3821,7 @@
    "actors": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/v10JOzUUJBvq9exvDSfDjDTISOt.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6927-cinema-que-bello-es-vivir.html",
+   "web": "https://cinemamontgri.cat/que-bello-es-vivir-1946/",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -4356,36 +3853,6 @@
     "rtve"
    ],
    "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
-  },
-  {
-   "key": "dumbo",
-   "titol": "Dumbo",
-   "titolFont": "Dumbo (1941)",
-   "sinopsi": "En Dumbo, un elefant que acaba de néixer en un circ, és objecte de burla per les seves orelles enormes. Quan el separen de la mare, el ratolí Timoteu es fa",
-   "durada": "64",
-   "genere": "Animació, Familiar",
-   "edat": "",
-   "director": "Ben Sharpsteen (direcció supervisada), Norman Ferguson, Bill Roberts, Jack Kinney, Wilfred Jackson i Samuel Armstrong",
-   "actors": "Edward Brophy, Verna Felton, Sterling Holloway i Cliff Edwards (veus originals)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/7CRYPZjqkyzUK2sBNq83pvmEUvn.jpg",
-   "web": "https://cinemamontgri.cat/dumbo-1941/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-22",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 6.988,
-   "vots": 5485,
-   "plataformes": [
-    "Disney+"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/11360-dumbo/watch?locale=ES"
   },
   {
    "key": "101 dalmates",
@@ -4626,6 +4093,34 @@
    }
   },
   {
+   "key": "rose",
+   "titol": "Rose",
+   "titolFont": "Rose",
+   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
+   "durada": "94",
+   "genere": "Drama, Històric",
+   "edat": "",
+   "director": "Markus Schleinzer",
+   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
+   "web": "https://cinemamontgri.cat/rose/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-01",
+     "hora": "21:30",
+     "format": "VOSC",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.685,
+   "vots": 81,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "talento para matar",
    "titol": "Talento para matar",
    "titolFont": "Talento para matar",
@@ -4682,30 +4177,86 @@
    "plataformesUrl": ""
   },
   {
-   "key": "rose",
-   "titol": "Rose",
-   "titolFont": "Rose",
-   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
-   "durada": "94",
-   "genere": "Drama, Històric",
+   "key": "ray gunn",
+   "titol": "Ray Gunn",
+   "titolFont": "Ray Gunn",
+   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
+   "durada": "119",
+   "genere": "Animació, Ciència-ficció",
    "edat": "",
-   "director": "Markus Schleinzer",
-   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
+   "director": "Brad Bird",
+   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
-   "web": "https://cinemamontgri.cat/rose/",
+   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "web": "https://cinemamontgri.cat/ray-gunn/",
    "sessions": [
     {
      "cinema": "Cinema Montgrí",
-     "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "VOSC",
+     "data": "2027-01-02",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-03",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.685,
-   "vots": 81,
+   "nota": 7.9,
+   "vots": 23,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "puedes verlo todo",
+   "titol": "Pots veure-ho tot",
+   "titolFont": "Puedes verlo todo",
+   "sinopsi": "A Elizabeth Holmes, fundadora de Theranos, li queden trenta-quatre dies abans d’entrar a la presó. Convida dos cineastes a seguir-la amb una càmera. El",
+   "durada": "174",
+   "genere": "Documental",
+   "edat": "",
+   "director": "Nathan Fielder i Lance Oppenheim",
+   "actors": "Elizabeth Holmes (ella mateixa), Nathan Fielder (ell mateix)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/rIrr6Elak31uAw1UlxVC5iiY9jn.jpg",
+   "web": "https://cinemamontgri.cat/puedes-verlo-todo/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-02",
+     "hora": "19:00",
+     "format": "VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-02",
+     "hora": "22:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-03",
+     "hora": "19:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-04",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 8.3,
+   "vots": 585,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4748,41 +4299,6 @@
    "entrades": {},
    "nota": 7.3,
    "vots": 51,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "ray gunn",
-   "titol": "Ray Gunn",
-   "titolFont": "Ray Gunn",
-   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
-   "durada": "119",
-   "genere": "Animació, Ciència-ficció",
-   "edat": "",
-   "director": "Brad Bird",
-   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "web": "https://cinemamontgri.cat/ray-gunn/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-02",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-03",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.9,
-   "vots": 23,
    "plataformes": [],
    "plataformesUrl": ""
   },
