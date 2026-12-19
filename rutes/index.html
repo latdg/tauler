@@ -120,7 +120,23 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 const mapa = L.map("mapa", {scrollWheelZoom: false, tap: true});
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, attribution: "© OpenStreetMap"}).addTo(mapa);
+const fonsMapa = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, attribution: "© OpenStreetMap"}).addTo(mapa);
+// 19.12.2026: prova del relleu LiDAR de l'ICGC (ombrejat del model d'elevacions, 1 m, 2021-2023), amb els camins d'OSM per sobre
+const ICGC = "Relleu: LiDAR © <a href=\"https://www.icgc.cat\" target=\"_blank\" rel=\"noopener\">ICGC</a> (CC BY 4.0)";
+const relleu = L.layerGroup([
+  L.tileLayer.wms("https://geoserveis.icgc.cat/servei/catalunya/elevacions-territorial/wms", {layers: "model-elevacions-terreny-ombrejat-catalunya-lidar-1m-2021-2023", format: "image/jpeg", version: "1.3.0", maxZoom: 19, attribution: ICGC}),
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, opacity: 0.35, attribution: "© OpenStreetMap"})
+]);
+// 19.12.2026: prova de capa amb els jaciments ibers (indikets) més propers, de la Ruta dels Ibers (ubicació aproximada)
+const IBERS = [
+  ["Ciutat ibèrica d'Ullastret (Puig de Sant Andreu)", 41.9995, 3.0672, "Ullastret", "La ciutat ibèrica més gran de Catalunya, capital dels indikets. Museu d'Arqueologia de Catalunya."],
+  ["Poblat ibèric de Castell", 41.8600, 3.1312, "Palamós", "Poblat ibèric a la península de la platja de Castell, sobre el mar."],
+  ["Poblat ibèric de Sant Sebastià de la Guarda", 41.8955, 3.2015, "Palafrugell (Llafranc)", "Poblat al cim de Sant Sebastià, amb sitges i restes de cases, al costat del far."],
+  ["Puig de Sant Julià de Ramis", 42.0247, 2.8487, "Sant Julià de Ramis", "Oppidum ibèric dels indikets, ocupat després pels romans."]
+];
+const capaIbers = L.layerGroup(IBERS.map(([n, la, lo, mun, txt]) => L.circleMarker([la, lo], {radius: 8, color: "#fff", weight: 2, fillColor: "#a0522d", fillOpacity: .95})
+  .bindPopup("<b>🏺 " + esc(n) + "</b><br>" + esc(mun) + "<br>" + esc(txt) + '<span class="aprox">Ubicació aproximada · Ruta dels Ibers</span>')));
+L.control.layers({"🗺️ Mapa": fonsMapa, "⛰️ Relleu LiDAR (ICGC)": relleu}, {"🏺 Jaciments ibers": capaIbers}, {collapsed: innerWidth < 600, position: "topright"}).addTo(mapa);
 mapa.attributionControl.setPrefix("").addAttribution("Ruta: <i>La Palanca</i> · traçat: La TdG");
 mapa.on("click", () => mapa.scrollWheelZoom.enable());
 const capa = L.layerGroup().addTo(mapa);
