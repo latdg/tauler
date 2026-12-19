@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex, nofollow">
 <title>Les rutes de La Palanca</title>
-<!-- Rutes de La Palanca — La TdG · 12.12.2026 (prova amb la ruta 1) -->
+<!-- Rutes de La Palanca — La TdG · 12.12.2026 (prova amb la ruta 1) · 19.12.2026: les sis rutes -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root{--fons:#f6f5f2;--targeta:#fff;--text:#1d1d1b;--suau:#6b6b66;--linia:#e3e1db;--accent:#b4462c}
@@ -58,7 +58,7 @@ dialog::backdrop{background:rgba(0,0,0,.85)}
 dialog img{max-width:96vw;max-height:84vh;display:block;border-radius:6px}
 dialog p{color:#fff;margin:8px 0 0;font-size:.95rem}
 dialog button{position:fixed;top:12px;right:14px;font:700 1.6rem/1 system-ui;background:none;border:0;color:#fff;cursor:pointer;width:44px;height:44px}
-@media (max-width:600px){#mapa{height:55vh}.punts{grid-template-columns:repeat(2,minmax(0,1fr))}.leaflet-popup-content{width:220px!important}}
+@media (max-width:600px){#mapa{height:55vh}.rutes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.rutes::-webkit-scrollbar{display:none}.rutes button{flex:none}.xifres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}.xifra b{font-size:1.1rem}.punts{grid-template-columns:repeat(2,minmax(0,1fr))}.leaflet-popup-content{width:220px!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 <!-- Visites (GoatCounter, sense galetes) -->
@@ -78,6 +78,7 @@ dialog button{position:fixed;top:12px;right:14px;font:700 1.6rem/1 system-ui;bac
   <section>
     <h2 id="titol">Carregant…</h2>
     <p class="sub" id="subtitol"></p>
+    <p class="sub" id="trajecte"></p>
     <div class="xifres" id="xifres"></div>
     <div class="accions" id="accions"></div>
     <div id="mapa" role="region" aria-label="Mapa de la ruta"></div>
@@ -111,10 +112,10 @@ const RUTES = [
   {n:2, nom:"2. Els Metges"},
   {n:3, nom:"3. Sant Cebrià dels Alls"},
   {n:4, nom:"4. Masos de tocant a Calonge"},
-  {n:5, nom:"5. Fonts i el Pont de les dobles"},
+  {n:5, nom:"5. Fonts i el Pont de les Dobles"},
   {n:6, nom:"6. Veïnats de les Gavarres"}
 ];
-const LLESTES = [1];
+const LLESTES = [1, 2, 3, 4, 5, 6];
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -157,6 +158,8 @@ function pintaBotons(actual) {
     const ok = LLESTES.includes(r.n);
     return `<button type="button" data-n="${r.n}" aria-pressed="${r.n === actual}"${ok ? "" : " disabled title=\"Aviat\""}>${esc(r.nom)}${ok ? "" : " · aviat"}</button>`;
   }).join("");
+  const sel = $("rutes").querySelector("[aria-pressed=true]");
+  if (sel) $("rutes").scrollLeft = sel.offsetLeft - 16;
 }
 $("rutes").addEventListener("click", e => {
   const b = e.target.closest("button[data-n]");
@@ -165,10 +168,11 @@ $("rutes").addEventListener("click", e => {
 
 async function carrega(n) {
   pintaBotons(n);
-  const r = await fetch(`dades/ruta-${n}.json?v=1`).then(x => x.json());
+  const r = await fetch(`dades/ruta-${n}.json?v=2`).then(x => x.json());
   ruta = r;
   $("titol").textContent = `Ruta ${r.n}: ${r.titol}`;
   $("subtitol").textContent = r.subtitol;
+  $("trajecte").textContent = r.circular ? `Sortida i arribada: ${r.sortida}.` : `Sortida: ${r.sortida}. Arribada: ${r.arribada}.`;
   $("xifres").innerHTML = [
     [r.km.toLocaleString("ca") + " km", "recorregut aproximat"],
     [r.punts.length, "punts d'interès"],
@@ -178,10 +182,10 @@ async function carrega(n) {
   $("accions").innerHTML =
     `<a class="boto" href="dades/ruta-${n}.gpx" download="ruta-${n}-la-palanca.gpx">⬇️ Traçat GPX</a>` +
     `<a class="boto" href="${esc(r.pdf)}" target="_blank" rel="noopener">📄 Ruta original (PDF)</a>` +
-    `<button type="button" class="boto" id="veu-original" aria-expanded="false">🗺️ Mapa original</button>`;
+    (r.mapa_original ? `<button type="button" class="boto" id="veu-original" aria-expanded="false">🗺️ Mapa original</button>` : "");
   $("original").hidden = true;
-  $("original").innerHTML = `<img src="fotos/${n}/mapa-original.jpg" alt="Mapa original de la ruta ${n} publicat a La Palanca" loading="lazy">`;
-  $("veu-original").onclick = e => {
+  $("original").innerHTML = r.mapa_original ? `<img src="fotos/${n}/mapa-original.jpg" alt="Mapa original de la ruta ${n} publicat a La Palanca" loading="lazy">` : "";
+  if (r.mapa_original) $("veu-original").onclick = e => {
     const o = $("original"); o.hidden = !o.hidden; e.currentTarget.setAttribute("aria-expanded", !o.hidden);
     if (!o.hidden) o.scrollIntoView({behavior: "smooth", block: "nearest"});
   };
@@ -190,6 +194,8 @@ async function carrega(n) {
   const linia = L.polyline(r.traçat, {color: "#b4462c", weight: 5, opacity: .85}).addTo(capa);
   L.marker(r.traçat[0], {icon: icona("▶", "inici"), title: "Sortida: " + r.sortida, zIndexOffset: 500})
     .bindPopup(`<b>Sortida</b><br>${esc(r.sortida)}`).addTo(capa);
+  if (!r.circular) L.marker(r.traçat[r.traçat.length - 1], {icon: icona("■", "inici"), title: "Arribada: " + r.arribada, zIndexOffset: 500})
+    .bindPopup(`<b>Arribada</b><br>${esc(r.arribada)}`).addTo(capa);
   for (const k in marcadors) delete marcadors[k];
   r.punts.forEach(p => {
     marcadors[p.n] = L.marker([p.lat, p.lon], {icon: icona(p.n, p.exacte ? "" : "aprox"), title: p.nom, riseOnHover: true})
