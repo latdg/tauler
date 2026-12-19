@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-14T21:03:10+01:00",
+ "actualitzat": "2026-12-19T19:30:48+01:00",
  "equips": [
   {
    "id": "atletic_bisbalenc",
@@ -13,8 +13,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -222,12 +222,13 @@
      "hora": "17:00",
      "localVisitant": "Visitant",
      "rival": "BLANES, C.D. A",
-     "resultat": "",
-     "estat": "Programat",
+     "resultat": "3 - 0",
+     "estat": "Finalitzat",
      "camp": "CAMP DE FUTBOL MPAL. NOVA CIUTAT ESPORTIVA BLANES",
      "font": "FCF (via latdg-fcf)",
      "idFont": "4109487",
-     "escutPropi": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000651530_atbisbalenc_200x200.png"
+     "escutPropi": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000651530_atbisbalenc_200x200.png",
+     "corregit": true
     },
     {
      "clau": "FCF-4109495",
@@ -627,7 +628,7 @@
       "pf": 16,
       "pc": 12,
       "punts": 17,
-      "ratxa": "E-E-P-G-P",
+      "ratxa": "E-P-G-P-P",
       "propi": false,
       "escut": ""
      },
@@ -711,7 +712,7 @@
       "pf": 17,
       "pc": 24,
       "punts": 9,
-      "ratxa": "G-E-G-E-P",
+      "ratxa": "E-G-E-P-G",
       "propi": true,
       "escut": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000651530_atbisbalenc_200x200.png"
      },
@@ -732,7 +733,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "FCF-4109393",
@@ -749,7 +750,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109393",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109402",
@@ -766,7 +767,7 @@
      "CAMP DE FUTBOL MPAL. NOU DE BANYOLES",
      "FCF (via latdg-fcf)",
      "4109402",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109419",
@@ -783,7 +784,7 @@
      "CAMP DE FUTBOL MPAL.  LA MARGINERA",
      "FCF (via latdg-fcf)",
      "4109419",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109427",
@@ -800,7 +801,7 @@
      "CAMP D´ESPORTS MPAL. DE TORDERA",
      "FCF (via latdg-fcf)",
      "4109427",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4378515",
@@ -817,7 +818,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4378515",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109435",
@@ -834,7 +835,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109435",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109442",
@@ -851,7 +852,7 @@
      "CAMP DE FUTBOL MPAL. JOAN BUSÓ",
      "FCF (via latdg-fcf)",
      "4109442",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109450",
@@ -868,7 +869,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109450",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109457",
@@ -885,7 +886,7 @@
      "CAMP DE FUTBOL MPAL. DE SANT JOAN LES FONTS",
      "FCF (via latdg-fcf)",
      "4109457",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109465",
@@ -902,7 +903,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109465",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109472",
@@ -919,7 +920,7 @@
      "CAMP DE FUTBOL MPAL. DE BEGUR",
      "FCF (via latdg-fcf)",
      "4109472",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109480",
@@ -936,7 +937,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109480",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109487",
@@ -948,12 +949,12 @@
      "17:00",
      "Visitant",
      "BLANES, C.D. A",
-     "",
-     "Programat",
+     "3 - 0",
+     "Finalitzat",
      "CAMP DE FUTBOL MPAL. NOVA CIUTAT ESPORTIVA BLANES",
      "FCF (via latdg-fcf)",
      "4109487",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109495",
@@ -970,7 +971,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109495",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109502",
@@ -987,7 +988,7 @@
      "CAMP D´ESPORTS MPAL. MAS OLIVA",
      "FCF (via latdg-fcf)",
      "4109502",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109513",
@@ -1004,7 +1005,7 @@
      "CAMP DE FUTBOL ZEM CAN PONS",
      "FCF (via latdg-fcf)",
      "4109513",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109522",
@@ -1021,7 +1022,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109522",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109530",
@@ -1038,7 +1039,7 @@
      "CAMP DE FUTBOL ZEM DE VIDRERES",
      "FCF (via latdg-fcf)",
      "4109530",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109539",
@@ -1055,7 +1056,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109539",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109547",
@@ -1072,7 +1073,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109547",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109555",
@@ -1089,7 +1090,7 @@
      "CAMP DE FUTBOL MPAL. IÑAKI FERNÁNDEZ ORJALES, BÚFALO",
      "FCF (via latdg-fcf)",
      "4109555",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109562",
@@ -1106,7 +1107,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109562",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109570",
@@ -1123,7 +1124,7 @@
      "CAMP DE FUTBOL MPAL. DE SANT GREGORI",
      "FCF (via latdg-fcf)",
      "4109570",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109577",
@@ -1140,7 +1141,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109577",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109585",
@@ -1157,7 +1158,7 @@
      "CAMP DE FUTBOL MPAL. DE SANT JAUME DE LLIERCA",
      "FCF (via latdg-fcf)",
      "4109585",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109592",
@@ -1174,7 +1175,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109592",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109600",
@@ -1191,7 +1192,7 @@
      "CAMP DE FUTBOL MPAL. DE BESCANÓ",
      "FCF (via latdg-fcf)",
      "4109600",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109607",
@@ -1208,7 +1209,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109607",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109615",
@@ -1225,7 +1226,7 @@
      "CAMP DE FUTBOL MPAL. DE SANTA COLOMA DE FARNERS",
      "FCF (via latdg-fcf)",
      "4109615",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4109622",
@@ -1242,7 +1243,7 @@
      "CAMP D´ESPORTS MPAL. DE LA BISBAL D´EMPORDÀ",
      "FCF (via latdg-fcf)",
      "4109622",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -1276,7 +1277,7 @@
      23,
      "E-G-G-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1292,7 +1293,7 @@
      23,
      "G-E-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1308,7 +1309,7 @@
      20,
      "G-E-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1324,7 +1325,7 @@
      20,
      "E-E-G-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1340,7 +1341,7 @@
      19,
      "E-E-G-G-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1356,7 +1357,7 @@
      18,
      "P-E-G-G-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1372,7 +1373,7 @@
      18,
      "P-G-P-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1388,7 +1389,7 @@
      17,
      "G-E-P-G-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1402,9 +1403,9 @@
      16,
      12,
      17,
-     "E-E-P-G-P",
+     "E-P-G-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1420,7 +1421,7 @@
      17,
      "P-P-E-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1436,7 +1437,7 @@
      17,
      "E-G-G-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1452,7 +1453,7 @@
      13,
      "E-E-P-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1468,7 +1469,7 @@
      12,
      "G-E-P-E-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1484,7 +1485,7 @@
      11,
      "P-E-P-P-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1498,9 +1499,9 @@
      17,
      24,
      9,
-     "G-E-G-E-P",
+     "E-G-E-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Catalana",
@@ -1516,7 +1517,7 @@
      8,
      "P-P-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -1532,8 +1533,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -2237,7 +2238,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "FCF-4139781",
@@ -2254,7 +2255,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139781",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139910",
@@ -2271,7 +2272,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139910",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139807",
@@ -2288,7 +2289,7 @@
      "CAMP D´ESPORTS MPAL. DE FORTIÀ",
      "FCF (via latdg-fcf)",
      "4139807",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139815",
@@ -2305,7 +2306,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139815",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139824",
@@ -2322,7 +2323,7 @@
      "CAMP DE FUTBOL MPAL. DE L´ESTARTIT",
      "FCF (via latdg-fcf)",
      "4139824",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139832",
@@ -2339,7 +2340,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139832",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4144232",
@@ -2356,7 +2357,7 @@
      "CAMP DE FUTBOL MPAL. DE BORRASSÀ",
      "FCF (via latdg-fcf)",
      "4144232",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139849",
@@ -2373,7 +2374,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139849",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139858",
@@ -2390,7 +2391,7 @@
      "CAMP DE FUTBOL MPAL. DE CAMALLERA",
      "FCF (via latdg-fcf)",
      "4139858",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139866",
@@ -2407,7 +2408,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139866",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139875",
@@ -2424,7 +2425,7 @@
      "CAMP DE FUTBOL MPAL. DE VERGES",
      "FCF (via latdg-fcf)",
      "4139875",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140003",
@@ -2441,7 +2442,7 @@
      "CAMP DE FUTBOL MPAL. D´ARMENTERA",
      "FCF (via latdg-fcf)",
      "4140003",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139892",
@@ -2458,7 +2459,7 @@
      "CAMP DE FUTBOL MPAL. DE VILAFANT",
      "FCF (via latdg-fcf)",
      "4139892",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139900",
@@ -2475,7 +2476,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139900",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139901",
@@ -2492,7 +2493,7 @@
      "CAMP DE FUTBOL MPAL. D'ALBONS",
      "FCF (via latdg-fcf)",
      "4139901",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139790",
@@ -2509,7 +2510,7 @@
      "CAMP DE FUTBOL MPAL. DE SIURANA D´EMPORDA",
      "FCF (via latdg-fcf)",
      "4139790",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139927",
@@ -2526,7 +2527,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139927",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139935",
@@ -2543,7 +2544,7 @@
      "CAMP DE FUTBOL MPAL. DEL PADRÓ",
      "FCF (via latdg-fcf)",
      "4139935",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139944",
@@ -2560,7 +2561,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139944",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139952",
@@ -2577,7 +2578,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139952",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4144255",
@@ -2594,7 +2595,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4144255",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139969",
@@ -2611,7 +2612,7 @@
      "CAMP DE FUTBOL MPAL. DE VILADAMAT",
      "FCF (via latdg-fcf)",
      "4139969",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139978",
@@ -2628,7 +2629,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139978",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139986",
@@ -2645,7 +2646,7 @@
      "CAMP DE FUTBOL MPAL. DE VENTALLÓ",
      "FCF (via latdg-fcf)",
      "4139986",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139995",
@@ -2662,7 +2663,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139995",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139883",
@@ -2679,7 +2680,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139883",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140012",
@@ -2696,7 +2697,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140012",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140020",
@@ -2713,7 +2714,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4140020",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139798",
@@ -2730,7 +2731,7 @@
      "",
      "FCF (via latdg-fcf)",
      "4139798",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139918",
@@ -2747,7 +2748,7 @@
      "",
      "FCF (via latdg-fcf)",
      "4139918",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -2781,7 +2782,7 @@
      27,
      "P-G-P-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2797,7 +2798,7 @@
      26,
      "G-G-G-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2813,7 +2814,7 @@
      22,
      "E-G-P-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2829,7 +2830,7 @@
      22,
      "G-G-P-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2845,7 +2846,7 @@
      22,
      "P-P-E-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2861,7 +2862,7 @@
      21,
      "P-G-G-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2877,7 +2878,7 @@
      19,
      "P-G-E-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2893,7 +2894,7 @@
      16,
      "G-G-E-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2909,7 +2910,7 @@
      16,
      "P-G-P-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2925,7 +2926,7 @@
      12,
      "G-P-G-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2941,7 +2942,7 @@
      10,
      "P-E-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2957,7 +2958,7 @@
      10,
      "P-E-E-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2973,7 +2974,7 @@
      9,
      "P-P-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -2989,7 +2990,7 @@
      6,
      "P-G-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -3005,7 +3006,7 @@
      6,
      "P-P-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -3021,8 +3022,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -3726,7 +3727,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "FCF-4144244",
@@ -3743,7 +3744,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4144244",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139789",
@@ -3760,7 +3761,7 @@
      "CAMP DE FUTBOL MPAL. SPOTIFY ALBONS",
      "FCF (via latdg-fcf)",
      "4139789",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139925",
@@ -3777,7 +3778,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139925",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139820",
@@ -3794,7 +3795,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139820",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139836",
@@ -3811,7 +3812,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139836",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4377451",
@@ -3828,7 +3829,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4377451",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139837",
@@ -3845,7 +3846,7 @@
      "CAMP D´ESPORTS MPAL. DE FORTIÀ",
      "FCF (via latdg-fcf)",
      "4139837",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139852",
@@ -3862,7 +3863,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139852",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139853",
@@ -3879,7 +3880,7 @@
      "CAMP DE FUTBOL MPAL. DEL PADRÓ",
      "FCF (via latdg-fcf)",
      "4139853",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139868",
@@ -3896,7 +3897,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139868",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139869",
@@ -3913,7 +3914,7 @@
      "CAMP DE FUTBOL MPAL. DE L´ESTARTIT",
      "FCF (via latdg-fcf)",
      "4139869",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139884",
@@ -3930,7 +3931,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139884",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139885",
@@ -3947,7 +3948,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139885",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139900",
@@ -3964,7 +3965,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4139900",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4144236",
@@ -3981,7 +3982,7 @@
      "CAMP DE FUTBOL MPAL. DE BORRASSÀ",
      "FCF (via latdg-fcf)",
      "4144236",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139909",
@@ -3998,7 +3999,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139909",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139924",
@@ -4015,7 +4016,7 @@
      "CAMP DE FUTBOL MPAL. DE VILADAMAT",
      "FCF (via latdg-fcf)",
      "4139924",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139805",
@@ -4032,7 +4033,7 @@
      "CAMP DE FUTBOL MPAL. DE SIURANA D´EMPORDA",
      "FCF (via latdg-fcf)",
      "4139805",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139940",
@@ -4049,7 +4050,7 @@
      "CAMP DE FUTBOL MPAL. DE CAMALLERA",
      "FCF (via latdg-fcf)",
      "4139940",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139956",
@@ -4066,7 +4067,7 @@
      "CAMP DE FUTBOL MPAL. DE VENTALLÓ",
      "FCF (via latdg-fcf)",
      "4139956",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139957",
@@ -4083,7 +4084,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139957",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139972",
@@ -4100,7 +4101,7 @@
      "CAMP DE FUTBOL MPAL. DE VERGES",
      "FCF (via latdg-fcf)",
      "4139972",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139973",
@@ -4117,7 +4118,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139973",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139988",
@@ -4134,7 +4135,7 @@
      "CAMP DE FUTBOL MPAL. D´ARMENTERA",
      "FCF (via latdg-fcf)",
      "4139988",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139989",
@@ -4151,7 +4152,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4139989",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140004",
@@ -4168,7 +4169,7 @@
      "CAMP DE FUTBOL MPAL. DE VILAFANT",
      "FCF (via latdg-fcf)",
      "4140004",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140005",
@@ -4185,7 +4186,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4140005",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140020",
@@ -4202,7 +4203,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4140020",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139821",
@@ -4219,7 +4220,7 @@
      "",
      "FCF (via latdg-fcf)",
      "4139821",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4139941",
@@ -4236,7 +4237,7 @@
      "",
      "FCF (via latdg-fcf)",
      "4139941",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -4270,7 +4271,7 @@
      27,
      "P-G-P-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4286,7 +4287,7 @@
      26,
      "G-G-G-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4302,7 +4303,7 @@
      22,
      "E-G-P-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4318,7 +4319,7 @@
      22,
      "G-G-P-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4334,7 +4335,7 @@
      22,
      "P-P-E-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4350,7 +4351,7 @@
      21,
      "P-G-G-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4366,7 +4367,7 @@
      19,
      "P-G-E-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4382,7 +4383,7 @@
      16,
      "G-G-E-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4398,7 +4399,7 @@
      16,
      "P-G-P-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4414,7 +4415,7 @@
      12,
      "G-P-G-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4430,7 +4431,7 @@
      10,
      "P-E-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4446,7 +4447,7 @@
      10,
      "P-E-E-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4462,7 +4463,7 @@
      9,
      "P-P-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4478,7 +4479,7 @@
      6,
      "P-G-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -4494,7 +4495,7 @@
      6,
      "P-P-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -4510,8 +4511,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -5137,7 +5138,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "FCF-4140449",
@@ -5154,7 +5155,7 @@
      "CAMP DE FUTBOL MPAL. DE VILOBÍ D´ONYAR",
      "FCF (via latdg-fcf)",
      "4140449",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140456",
@@ -5171,7 +5172,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140456",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140462",
@@ -5188,7 +5189,7 @@
      "CAMP D´ESPORTS MPAL. DE LLAGOSTERA",
      "FCF (via latdg-fcf)",
      "4140462",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140469",
@@ -5205,7 +5206,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140469",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140475",
@@ -5222,7 +5223,7 @@
      "CAMP DE FUTBOL MPAL. DE RIUDELLOTS DE LA SELVA",
      "FCF (via latdg-fcf)",
      "4140475",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140482",
@@ -5239,7 +5240,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140482",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140488",
@@ -5256,7 +5257,7 @@
      "CAMP DE FUTBOL MPAL. DE CASTELL D´ARO",
      "FCF (via latdg-fcf)",
      "4140488",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140495",
@@ -5273,7 +5274,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140495",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140501",
@@ -5290,7 +5291,7 @@
      "CAMP DE FUTBOL MPAL. DE SANTA CRISTINA D´ARO",
      "FCF (via latdg-fcf)",
      "4140501",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140508",
@@ -5307,7 +5308,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140508",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140514",
@@ -5324,7 +5325,7 @@
      "CAMP DE FUTBOL MPAL. EL GREGAL",
      "FCF (via latdg-fcf)",
      "4140514",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140521",
@@ -5341,7 +5342,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140521",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140527",
@@ -5358,7 +5359,7 @@
      "CAMP DE FUTBOL MPAL. EL GREGAL",
      "FCF (via latdg-fcf)",
      "4140527",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140540",
@@ -5375,7 +5376,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140540",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140547",
@@ -5392,7 +5393,7 @@
      "CAMP DE FUTBOL MPAL. TORRES DE PALAU",
      "FCF (via latdg-fcf)",
      "4140547",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140553",
@@ -5409,7 +5410,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140553",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140560",
@@ -5426,7 +5427,7 @@
      "CAMP DE FUTBOL ZEM JOSEP MASSOT I SAIS ANNEX 1",
      "FCF (via latdg-fcf)",
      "4140560",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140566",
@@ -5443,7 +5444,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140566",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140573",
@@ -5460,7 +5461,7 @@
      "CAMP DE FUTBOL MPAL. VILA-ROJA",
      "FCF (via latdg-fcf)",
      "4140573",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140579",
@@ -5477,7 +5478,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140579",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140586",
@@ -5494,7 +5495,7 @@
      "CAMP DE FUTBOL MPAL. DE CASSÀ DE LA SELVA",
      "FCF (via latdg-fcf)",
      "4140586",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140592",
@@ -5511,7 +5512,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140592",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140599",
@@ -5528,7 +5529,7 @@
      "CAMP DE FUTBOL ZEM JOSEP MASSOT I SAIS ANNEX 1",
      "FCF (via latdg-fcf)",
      "4140599",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140605",
@@ -5545,7 +5546,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140605",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140612",
@@ -5562,7 +5563,7 @@
      "CAMP DE FUTBOL CLUB CENTRE ESPORTIU VEDRUNA",
      "FCF (via latdg-fcf)",
      "4140612",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4140618",
@@ -5579,7 +5580,7 @@
      "CAMP DE FUTBOL MPAL. DE MONELLS",
      "FCF (via latdg-fcf)",
      "4140618",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -5613,7 +5614,7 @@
      26,
      "G-G-G-E-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5629,7 +5630,7 @@
      26,
      "E-G-E-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5645,7 +5646,7 @@
      22,
      "E-G-G-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5661,7 +5662,7 @@
      19,
      "G-P-G-G-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5677,7 +5678,7 @@
      18,
      "G-G-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5693,7 +5694,7 @@
      17,
      "G-G-P-P-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5709,7 +5710,7 @@
      14,
      "E-G-P-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5725,7 +5726,7 @@
      11,
      "P-E-P-E-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5741,7 +5742,7 @@
      10,
      "G-E-G-P-E",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5757,7 +5758,7 @@
      10,
      "P-P-P-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5773,7 +5774,7 @@
      9,
      "E-P-G-E-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5789,7 +5790,7 @@
      9,
      "P-P-P-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5805,7 +5806,7 @@
      7,
      "G-P-E-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "4a Catalana",
@@ -5821,7 +5822,7 @@
      0,
      "P-P-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -5837,8 +5838,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -6543,7 +6544,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "FCF-4245215",
@@ -6560,7 +6561,7 @@
      "CAMP D´ESPORTS MPAL. DE MONTAGUT",
      "FCF (via latdg-fcf)",
      "4245215",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245231",
@@ -6577,7 +6578,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245231",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245232",
@@ -6594,7 +6595,7 @@
      "CAMP DE FUTBOL MPAL. LA VINYASSA",
      "FCF (via latdg-fcf)",
      "4245232",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245247",
@@ -6611,7 +6612,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245247",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245248",
@@ -6628,7 +6629,7 @@
      "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
      "FCF (via latdg-fcf)",
      "4245248",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4378626",
@@ -6645,7 +6646,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4378626",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245263",
@@ -6662,7 +6663,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245263",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245264",
@@ -6679,7 +6680,7 @@
      "CAMP DE FUTBOL MPAL. DE CASSÀ DE LA SELVA",
      "FCF (via latdg-fcf)",
      "4245264",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245279",
@@ -6696,7 +6697,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245279",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245280",
@@ -6713,7 +6714,7 @@
      "CAMP DE FUTBOL MPAL. DE L´ESCALA",
      "FCF (via latdg-fcf)",
      "4245280",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245295",
@@ -6730,7 +6731,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245295",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245416",
@@ -6747,7 +6748,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245416",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245312",
@@ -6764,7 +6765,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245312",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245327",
@@ -6781,7 +6782,7 @@
      "CAMP DE FUTBOL MPAL. DE CABANES",
      "FCF (via latdg-fcf)",
      "4245327",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245335",
@@ -6798,7 +6799,7 @@
      "CAMP DE FUTBOL MPAL. DE BESCANÓ",
      "FCF (via latdg-fcf)",
      "4245335",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245336",
@@ -6815,7 +6816,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245336",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245351",
@@ -6832,7 +6833,7 @@
      "CAMP DE FUTBOL MPAL. DE PONT MAJOR",
      "FCF (via latdg-fcf)",
      "4245351",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245352",
@@ -6849,7 +6850,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245352",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245367",
@@ -6866,7 +6867,7 @@
      "CAMP DE FUTBOL MPAL. DE LES MALLORQUINES",
      "FCF (via latdg-fcf)",
      "4245367",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245368",
@@ -6883,7 +6884,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245368",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245383",
@@ -6900,7 +6901,7 @@
      "CAMP DE FUTBOL MPAL. CA LA GUIDÓ-PEDRO ALIA DORADO",
      "FCF (via latdg-fcf)",
      "4245383",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245384",
@@ -6917,7 +6918,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245384",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245399",
@@ -6934,7 +6935,7 @@
      "CAMP DE FUTBOL MPAL. DE CORNELLÀ DE TERRI",
      "FCF (via latdg-fcf)",
      "4245399",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245400",
@@ -6951,7 +6952,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245400",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245415",
@@ -6968,7 +6969,7 @@
      "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
      "FCF (via latdg-fcf)",
      "4245415",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245296",
@@ -6985,7 +6986,7 @@
      "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
      "FCF (via latdg-fcf)",
      "4245296",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245432",
@@ -7002,7 +7003,7 @@
      "CAMP DE FUTBOL MPAL. D´AMER",
      "FCF (via latdg-fcf)",
      "4245432",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245447",
@@ -7019,7 +7020,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245447",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245311",
@@ -7036,7 +7037,7 @@
      "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
      "FCF (via latdg-fcf)",
      "4245311",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FCF-4245431",
@@ -7053,7 +7054,7 @@
      "CAMP DE FUTBOL MPAL. JOSEP SUNYER I ARXER",
      "FCF (via latdg-fcf)",
      "4245431",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -7087,7 +7088,7 @@
      28,
      "G-G-G-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7103,7 +7104,7 @@
      23,
      "G-G-G-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7119,7 +7120,7 @@
      22,
      "G-G-P-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7135,7 +7136,7 @@
      21,
      "P-G-P-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7151,7 +7152,7 @@
      18,
      "G-P-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7167,7 +7168,7 @@
      17,
      "G-P-G-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7183,7 +7184,7 @@
      15,
      "G-G-P-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7199,7 +7200,7 @@
      13,
      "P-G-G-P-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7215,7 +7216,7 @@
      11,
      "E-G-E-G-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7231,7 +7232,7 @@
      10,
      "P-E-G-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7247,7 +7248,7 @@
      10,
      "G-G-P-E-G",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7263,7 +7264,7 @@
      9,
      "P-G-G-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7279,7 +7280,7 @@
      4,
      "P-P-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7295,7 +7296,7 @@
      3,
      "P-P-P-G-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a Divisió femenina",
@@ -7311,7 +7312,7 @@
      0,
      "P-P-P-P-P",
      "FCF",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -7327,8 +7328,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -8035,7 +8036,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "MAN-ztk865nkbx",
@@ -8052,7 +8053,7 @@
      "Girona-Fontajau",
      "A mà",
      "ztk865nkbx",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-esco0uuuhv",
@@ -8069,7 +8070,7 @@
      "Sant Feliu de Llobregat",
      "A mà",
      "esco0uuuhv",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-truhyeq6xe",
@@ -8086,7 +8087,7 @@
      "Mollet del Vallès",
      "A mà",
      "truhyeq6xe",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-y44ua022n2",
@@ -8103,7 +8104,7 @@
      "El Prat de Llobregat",
      "A mà",
      "y44ua022n2",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536303",
@@ -8120,7 +8121,7 @@
      "Pabellón Siglo XXI (Saragossa)",
      "FEB (feb.es)",
      "2536303",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536304",
@@ -8137,7 +8138,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536304",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536317",
@@ -8154,7 +8155,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536317",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-tv7wa6uqbx",
@@ -8171,7 +8172,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "A mà",
      "tv7wa6uqbx",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536319",
@@ -8188,7 +8189,7 @@
      "Polideportivo Municipal de Azpeitia",
      "FEB (feb.es)",
      "2536319",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536330",
@@ -8205,7 +8206,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536330",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536334",
@@ -8222,7 +8223,7 @@
      "Pavelló Joan Busquets - CEM Estruch (el Prat de Llobregat)",
      "FEB (feb.es)",
      "2536334",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536343",
@@ -8239,7 +8240,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536343",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536349",
@@ -8256,7 +8257,7 @@
      "Pabellón Municipal de Benicarló",
      "FEB (feb.es)",
      "2536349",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536356",
@@ -8273,7 +8274,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536356",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536364",
@@ -8290,7 +8291,7 @@
      "Palacio de los Deportes de La Rioja (Logronyo)",
      "FEB (feb.es)",
      "2536364",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536369",
@@ -8307,7 +8308,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536369",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536379",
@@ -8324,7 +8325,7 @@
      "Palacio de los Deportes de Cartagena",
      "FEB (feb.es)",
      "2536379",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536382",
@@ -8341,7 +8342,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536382",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536394",
@@ -8358,7 +8359,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536394",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536395",
@@ -8375,7 +8376,7 @@
      "Polideportivo Siroko Sa Pedrera (Sant Antoni de Portmany)",
      "FEB (feb.es)",
      "2536395",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536408",
@@ -8392,7 +8393,7 @@
      "Pabellón Municipal Ciutat Castelló (Castelló de la Plana)",
      "FEB (feb.es)",
      "2536408",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536410",
@@ -8409,7 +8410,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536410",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536421",
@@ -8426,7 +8427,7 @@
      "Polideportivo Lobete (Logronyo)",
      "FEB (feb.es)",
      "2536421",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536425",
@@ -8443,7 +8444,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536425",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536434",
@@ -8460,7 +8461,7 @@
      "Palacio Municipal de los Deportes (Osca)",
      "FEB (feb.es)",
      "2536434",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536440",
@@ -8477,7 +8478,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536440",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536447",
@@ -8494,7 +8495,7 @@
      "Pabellón Pla del Arc (Llíria)",
      "FEB (feb.es)",
      "2536447",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536455",
@@ -8511,7 +8512,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536455",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536460",
@@ -8528,7 +8529,7 @@
      "Pabellón Serrerías (Molina de Segura)",
      "FEB (feb.es)",
      "2536460",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536470",
@@ -8545,7 +8546,7 @@
      "Pavelló Municipal d'Esports (la Bisbal d'Empordà)",
      "FEB (feb.es)",
      "2536470",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "FEB-2536473",
@@ -8562,7 +8563,7 @@
      "Pabellón Municipal de Gandía",
      "FEB (feb.es)",
      "2536473",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -8596,7 +8597,7 @@
      "72,7%",
      "DDVVV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8612,7 +8613,7 @@
      "72,7%",
      "DVDVV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8628,7 +8629,7 @@
      "63,6%",
      "DVVDD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8644,7 +8645,7 @@
      "63,6%",
      "DVVDV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8660,7 +8661,7 @@
      "63,6%",
      "VVDVD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8676,7 +8677,7 @@
      "63,6%",
      "VVVDV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8692,7 +8693,7 @@
      "63,6%",
      "DVVVD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8708,7 +8709,7 @@
      "54,5%",
      "VDVVV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8724,7 +8725,7 @@
      "45,5%",
      "DVDVV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8740,7 +8741,7 @@
      "45,5%",
      "VDDVD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8756,7 +8757,7 @@
      "36,4%",
      "VDDVD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8772,7 +8773,7 @@
      "27,3%",
      "VDDDD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8788,7 +8789,7 @@
      "27,3%",
      "VDDDV",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "2a FEB",
@@ -8804,7 +8805,7 @@
      "0,0%",
      "DDDDD",
      "FEB (feb.es)",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -8820,8 +8821,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -9439,7 +9440,7 @@
      "PAVELLO MUNICIPAL DE SARRIÀ DE TER",
      "A mà",
      "zbkug3jpji",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-2900ebm0kq",
@@ -9456,7 +9457,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "2900ebm0kq",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-m7bmnx5bj3",
@@ -9473,7 +9474,7 @@
      "PAVELLO MUNICIPAL FONTCOBERTA",
      "A mà",
      "m7bmnx5bj3",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-p43l9k4ue5",
@@ -9490,7 +9491,7 @@
      "PAVELLO MUNICIPAL EL MOLI DE LLORET DE MAR",
      "A mà",
      "p43l9k4ue5",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-w38drx3zyv",
@@ -9507,7 +9508,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "w38drx3zyv",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-lq2jvn0a26",
@@ -9524,7 +9525,7 @@
      "CENTRE ESPORTIU D'EN BAS",
      "A mà",
      "lq2jvn0a26",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-h0cmyocjk7",
@@ -9541,7 +9542,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "h0cmyocjk7",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-elzg1cp5og",
@@ -9558,7 +9559,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "elzg1cp5og",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-tzeult1j9j",
@@ -9575,7 +9576,7 @@
      "PAVELLO MARISTES DE GIRONA",
      "A mà",
      "tzeult1j9j",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-bjshcm6lke",
@@ -9592,7 +9593,7 @@
      "PAVELLO POLIESPORTIU DE VILOBI D'ONYAR",
      "A mà",
      "bjshcm6lke",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-y05um31ryj",
@@ -9609,7 +9610,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "y05um31ryj",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-785bckg3ck",
@@ -9626,7 +9627,7 @@
      "PAVELLO MUNICIPAL DE LLANÇA",
      "A mà",
      "785bckg3ck",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-bpr6lf1yjr",
@@ -9643,7 +9644,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "bpr6lf1yjr",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-ymvpbv9uan",
@@ -9660,7 +9661,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "ymvpbv9uan",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-gpxpmnixzc",
@@ -9677,7 +9678,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "gpxpmnixzc",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-yaz4yy10io",
@@ -9694,7 +9695,7 @@
      "PAVELLO POLIESPORTIU MUNICIPAL DE FORNELLS DE LA SELVA",
      "A mà",
      "yaz4yy10io",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-fdf96h1hz2",
@@ -9711,7 +9712,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "fdf96h1hz2",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-ivwa2yvklg",
@@ -9728,7 +9729,7 @@
      "PAVELLÓ POLIVALENT DE MAÇANET",
      "A mà",
      "ivwa2yvklg",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-au9gtmafgb",
@@ -9745,7 +9746,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "au9gtmafgb",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-ks22ovve3v",
@@ -9762,7 +9763,7 @@
      "PAVELLO LA FARGA DE BANYOLES",
      "A mà",
      "ks22ovve3v",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-0s54xwqks8",
@@ -9779,7 +9780,7 @@
      "PAVELLO MUNICIPAL ROSES",
      "A mà",
      "0s54xwqks8",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-wq71xqc18b",
@@ -9796,7 +9797,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "wq71xqc18b",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-r55n8zvxqr",
@@ -9813,7 +9814,7 @@
      "POLIESPORTIU MUNICIPAL DE CALDES DE MALAVELLA",
      "A mà",
      "r55n8zvxqr",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "MAN-kefb6m9y7p",
@@ -9830,7 +9831,7 @@
      "PAV.MUN.DE LA BISBAL D'EMPORDA",
      "A mà",
      "kefb6m9y7p",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -9864,7 +9865,7 @@
      "100,00%",
      18,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9880,7 +9881,7 @@
      "70,00%",
      17,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9896,7 +9897,7 @@
      "75,00%",
      14,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9912,7 +9913,7 @@
      "85,71%",
      13,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9928,7 +9929,7 @@
      "50,00%",
      12,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9944,7 +9945,7 @@
      "50,00%",
      12,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9960,7 +9961,7 @@
      "37,50%",
      11,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9976,7 +9977,7 @@
      "42,86%",
      10,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -9992,7 +9993,7 @@
      "42,86%",
      10,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -10008,7 +10009,7 @@
      "28,57%",
      9,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -10024,7 +10025,7 @@
      "33,33%",
      8,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -10040,7 +10041,7 @@
      "0,00%",
      7,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "C.C. Sots-25 Femení",
@@ -10056,7 +10057,7 @@
      "0,00%",
      6,
      "A mà",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ]
   },
@@ -10072,8 +10073,8 @@
    "estatFont": {
     "ok": true,
     "missatge": "",
-    "quan": "2026-12-14T21:03:10+01:00",
-    "darrerOk": "2026-12-14T21:03:10+01:00"
+    "quan": "2026-12-19T19:30:48+01:00",
+    "darrerOk": "2026-12-19T19:30:48+01:00"
    },
    "partits": [
     {
@@ -10604,7 +10605,7 @@
     ]
    },
    "classificacioManual": false,
-   "classificacioActualitzada": "2026-12-14T21:03:10+01:00",
+   "classificacioActualitzada": "2026-12-19T19:30:48+01:00",
    "full": [
     [
      "RFETM-1-2026-09-26-unioesportiv-clubtennista",
@@ -10621,7 +10622,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-1-2026-09-26-unioesportiv-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-3-2026-10-18-impactstorec-clubtennista",
@@ -10638,7 +10639,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-3-2026-10-18-impactstorec-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-2-2026-10-23-cttateneu188-clubtennista",
@@ -10655,7 +10656,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-2-2026-10-23-cttateneu188-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-4-2026-10-24-mausattcassa-clubtennista",
@@ -10672,7 +10673,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-4-2026-10-24-mausattcassa-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-5-2026-10-31-clubtennista-clubtennista",
@@ -10689,7 +10690,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-5-2026-10-31-clubtennista-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-7-2026-11-14-cttmolleruss-clubtennista",
@@ -10706,7 +10707,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-7-2026-11-14-cttmolleruss-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-7-2026-11-15-lesborgesgen-clubtennista",
@@ -10723,7 +10724,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-7-2026-11-15-lesborgesgen-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-8-2026-11-22-clubtennista-cttoloteio",
@@ -10740,7 +10741,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-8-2026-11-22-clubtennista-cttoloteio",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-9-2026-11-29-clubtennista-falconssabad",
@@ -10757,7 +10758,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-9-2026-11-29-clubtennista-falconssabad",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-10-2026-12-12-clubnatacios-clubtennista",
@@ -10774,7 +10775,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-10-2026-12-12-clubnatacios-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-11-2027-01-10-clubtennista-ctttonapadro",
@@ -10791,7 +10792,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-11-2027-01-10-clubtennista-ctttonapadro",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-12-2027-01-17-clubtennista-unioesportiv",
@@ -10808,7 +10809,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-12-2027-01-17-clubtennista-unioesportiv",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-13-2027-01-24-clubtennista-cttateneu188",
@@ -10825,7 +10826,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-13-2027-01-24-clubtennista-cttateneu188",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-14-2027-01-31-clubtennista-impactstorec",
@@ -10842,7 +10843,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-14-2027-01-31-clubtennista-impactstorec",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-15-2027-02-21-clubtennista-mausattcassa",
@@ -10859,7 +10860,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-15-2027-02-21-clubtennista-mausattcassa",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-16-2027-03-07-clubtennista-clubtennista",
@@ -10876,7 +10877,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-16-2027-03-07-clubtennista-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-17-2027-03-14-clubtennista-lesborgesgen",
@@ -10893,7 +10894,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-17-2027-03-14-clubtennista-lesborgesgen",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-18-2027-04-03-cttoloteio-clubtennista",
@@ -10910,7 +10911,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-18-2027-04-03-cttoloteio-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-19-2027-04-11-clubtennista-cttmolleruss",
@@ -10927,7 +10928,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-19-2027-04-11-clubtennista-cttmolleruss",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-20-2027-04-24-falconssabad-clubtennista",
@@ -10944,7 +10945,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-20-2027-04-24-falconssabad-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-21-2027-05-02-clubtennista-clubnatacios",
@@ -10961,7 +10962,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-21-2027-05-02-clubtennista-clubnatacios",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "RFETM-22-2027-05-08-ctttonapadro-clubtennista",
@@ -10978,7 +10979,7 @@
      "",
      "RFETM (rfetm.es)",
      "RFETM-22-2027-05-08-ctttonapadro-clubtennista",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "fullClassificacio": [
@@ -11012,7 +11013,7 @@
      18,
      "G-G-P-G-G",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11028,7 +11029,7 @@
      14,
      "P-G-G-P-G",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11044,7 +11045,7 @@
      14,
      "G-P-G-G-G",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11060,7 +11061,7 @@
      12,
      "G-G-G-P-G",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11076,7 +11077,7 @@
      10,
      "G-G-P-G-P",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11092,7 +11093,7 @@
      10,
      "P-G-P-G-P",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11108,7 +11109,7 @@
      10,
      "G-P-P-P-P",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11124,7 +11125,7 @@
      10,
      "P-P-G-P-G",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11140,7 +11141,7 @@
      8,
      "P-P-P-G-G",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11156,7 +11157,7 @@
      6,
      "P-G-P-P-P",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11172,7 +11173,7 @@
      6,
      "G-P-G-G-P",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11188,7 +11189,7 @@
      2,
      "P-P-P-G-P",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ],
     [
      "1a Divisió masculina",
@@ -11204,7 +11205,7 @@
      6,
      "",
      "RFETM",
-     "14/12/2026 21:03"
+     "19/12/2026 19:30"
     ]
    ],
    "youtube": "https://www.youtube.com/@cttlabisbal"
