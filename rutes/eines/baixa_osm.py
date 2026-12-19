@@ -1,8 +1,8 @@
 # Rutes de La Palanca — La TdG · 12.12.2026
 # Baixa d'OpenStreetMap els camins i els llocs amb nom de la zona de Cruïlles, Monells i
-# Sant Sadurní de l'Heura per traçar les rutes. Desa rutes/eines/osm.json (dada de treball).
+# Sant Sadurní de l'Heura per traçar les rutes. Desa rutes/eines/osm.json (dada de treball). 19.12.2026: zona ampliada fins a Calonge i les Gavarres per a les rutes 2 a 6.
 import json, time, urllib.request, urllib.parse
-BBOX = "41.925,2.945,41.995,3.065"
+BBOX = "41.85,2.92,41.995,3.10"
 Q = f"""[out:json][timeout:180];
 (
   way["highway"]({BBOX});
@@ -10,7 +10,6 @@ Q = f"""[out:json][timeout:180];
   nwr["historic"]({BBOX});
   nwr["man_made"]({BBOX});
   nwr["natural"="spring"]({BBOX});
-  nwr["building"]({BBOX});
 );
 out geom;"""
 for url in ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"):
