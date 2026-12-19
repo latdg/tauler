@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-18T10:38:36+00:00",
+ "actualitzat": "2026-12-19T10:08:33+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -1033,7 +1033,7 @@
      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/768982943/small.jpg",
      "autor": "txampi",
      "lloc": "Forallac, Girona, ES",
-     "qualitat": "needs_id",
+     "qualitat": "research",
      "amenacada": false,
      "introduida": false
     },
@@ -2021,9 +2021,9 @@
   },
   "17901": {
    "nom": "Cruïlles, Monells i Sant Sadurní de l'Heura",
-   "observacions": 241,
-   "especies": 178,
-   "observadors": 31,
+   "observacions": 240,
+   "especies": 177,
+   "observadors": 30,
    "grups": [
     [
      "🦋 Insectes",
@@ -2031,7 +2031,7 @@
     ],
     [
      "🌿 Plantes",
-     78
+     77
     ],
     [
      "🕷️ Aranyes",
