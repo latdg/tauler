@@ -55,18 +55,29 @@ def gpx(cfg):
             f'<metadata><name>{nom}</name><desc>Font: Les rutes de La Palanca, butlletí de l\'Ajuntament de Cruïlles, Monells i Sant Sadurní de l\'Heura. Traçat: La TdG sobre OpenStreetMap.</desc></metadata>\n'
             f'{w}<trk><name>{nom}</name><trkseg>{t}</trkseg></trk>\n</gpx>\n')
 if __name__ == "__main__":
-    # Ús: python rutes/eines/traca.py N  → llegeix rutes/eines/ruta-N.font.json i desa rutes/dades/ruta-N.json i .gpx
+    # Ús: python rutes/eines/traca.py N  → llegeix rutes/eines/ruta-N.font.json i desa rutes/dades/ruta-N.json i els .gpx
+    # 20.12.2026: una ruta pot tenir "variants" (p. ex. a peu / amb vehicle), cadascuna amb els seus punts de pas.
     n = sys.argv[1]
     cfg = json.load(open(f"rutes/eines/ruta-{n}.font.json"))
-    coords, km = traca([tuple(p) for p in cfg["pas"]])
+    variants = cfg.get("variants") or [{"id": "", "pas": cfg.pop("pas")}]
+    tots = []
+    for v in variants:
+        coords, km = traca([tuple(p) for p in v.pop("pas")])
+        v["traçat"] = [[round(a, 6), round(b, 6)] for a, b in coords]; v["km"] = round(km, 1)
+        v["gpx"] = f"ruta-{n}{'-' + v['id'] if v['id'] else ''}.gpx"
+        tots += coords
     for p in cfg["punts"]:
         if not p["exacte"]:  # els punts aproximats es posen damunt del traçat
-            a = min(coords, key=lambda c: dist(c, (p["lat"], p["lon"])))
+            a = min(tots, key=lambda c: dist(c, (p["lat"], p["lon"])))
             p["lat"], p["lon"] = round(a[0], 6), round(a[1], 6)
         p["foto"] = f"fotos/{n}/{p['n']:02d}.jpg"
-    cfg["traçat"] = [[round(a, 6), round(b, 6)] for a, b in coords]; cfg["km"] = round(km, 1)
-    del cfg["pas"]
+    if cfg.get("variants"):
+        cfg["variants"] = variants
+    else:
+        cfg["traçat"], cfg["km"], cfg["gpx"] = variants[0]["traçat"], variants[0]["km"], variants[0]["gpx"]
     json.dump(cfg, open(f"rutes/dades/ruta-{n}.json", "w"), ensure_ascii=False, separators=(",", ":"))
-    open(f"rutes/dades/ruta-{n}.gpx", "w").write(gpx(cfg))
-    lluny = [(p["n"], round(min(dist(c, (p["lat"], p["lon"])) for c in coords))) for p in cfg["punts"]]
-    print(f"ruta {n}: {cfg['km']} km, {len(coords)} punts; distància dels punts al traçat (m):", lluny)
+    for v in variants:
+        c = dict(cfg, traçat=v["traçat"], titol=cfg["titol"] + (f" ({v['nom']})" if v.get("nom") else ""))
+        open(f"rutes/dades/{v['gpx']}", "w").write(gpx(c))
+    lluny = [(p["n"], round(min(dist(c, (p["lat"], p["lon"])) for c in tots))) for p in cfg["punts"]]
+    print(f"ruta {n}:", [v["km"] for v in variants], "km; distància dels punts al traçat (m):", lluny)

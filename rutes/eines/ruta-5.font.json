@@ -8,65 +8,7 @@
  "sortida": "Cruïlles, davant de la Sala",
  "arribada": "El mateix punt (circuit tancat)",
  "circular": true,
- "intro": "Ruta circular apta per fer a peu i amb bicicleta tot terreny. El traçat del mapa segueix l'opció B, que passa per la Font de Can Mercader.",
- "pas": [
-  [
-   41.95568,
-   3.01129
-  ],
-  [
-   41.9455,
-   3.0078
-  ],
-  [
-   41.9446,
-   3.001
-  ],
-  [
-   41.9414,
-   2.99345
-  ],
-  [
-   41.94321,
-   2.98903
-  ],
-  [
-   41.9408,
-   2.9875
-  ],
-  [
-   41.9308,
-   2.98187
-  ],
-  [
-   41.9289,
-   2.9805
-  ],
-  [
-   41.9218,
-   2.9878
-  ],
-  [
-   41.91609,
-   2.99745
-  ],
-  [
-   41.92958,
-   3.00541
-  ],
-  [
-   41.9355,
-   3.0067
-  ],
-  [
-   41.9455,
-   3.0078
-  ],
-  [
-   41.95568,
-   3.01129
-  ]
- ],
+ "intro": "Ruta circular apta per fer a peu i amb bicicleta tot terreny. Des de Can Font de Muntanya hi ha dues opcions per arribar al Pont de les Dobles; al mapa es poden triar totes dues.",
  "trams": [
   {
    "titol": "De Cruïlles al Molí d'en Frigola",
@@ -93,7 +35,7 @@
    ]
   },
   {
-   "titol": "Opció B: per la Font de Can Mercader (traçat del mapa)",
+   "titol": "Opció B: per la Font de Can Mercader",
    "text": [
     "Seguir el camí de Cruïlles als Metges cap a la dreta fins arribar a un altre camí de baixada molt fressat cap a l'esquerra, on hi ha un rètol informatiu que diu «Mas Matas». Continuarem fins a la riera de Pastells, travessarem el curs i seguirem pel camí de més a l'esquerra, on hi ha un indicador que assenyala la Bisbal. Aquí el camí torna a ser de pujada, però el seguirem poca estona, perquè hem d'agafar el primer trencant a l'esquerra: un corriol que, a pocs metres de l'entrada, té les marques del PR pintades en un arbre.",
     "Seguirem uns 500 metres i trobarem a la dreta del camí la Font de Can Mercader [4], amb una inscripció a la pedra que diu «Propietat de Martí Mercader de Pastells». A partir d'aquí seguirem sempre les marques de pintura del PR fins arribar, al cap d'una bona estona, al Pont de les Dobles (aquest tram és planer o de baixada i va alternant els dos costats de la riera). En un punt hi pot haver confusió entre el camí més ample que marxa cap a l'esquerra i puja al mas anomenat Can Coia (no s'ha de seguir) i el corriol que marxa cap a la dreta i porta al Pont de les Dobles. Des d'aquí, seguirem les explicacions del final de l'opció A per tornar al punt de partida."
@@ -135,5 +77,139 @@
   }
  ],
  "pdf": "https://ignasicorney.github.io/assets/revistes/la-palanca/rutes-de-la-palanca-5.pdf",
- "revista": "https://ignasicorney.github.io/assets/revistes/la-palanca/la-palanca-11.pdf"
+ "revista": "https://ignasicorney.github.io/assets/revistes/la-palanca/la-palanca-11.pdf",
+ "variants": [
+  {
+   "id": "a",
+   "nom": "Opció A: per Can Llobet al Pont de les Dobles",
+   "arribada": "Cruïlles, davant de la Sala",
+   "circular": true,
+   "pas": [
+    [
+     41.95568,
+     3.01129
+    ],
+    [
+     41.9455,
+     3.0078
+    ],
+    [
+     41.9446,
+     3.001
+    ],
+    [
+     41.9414,
+     2.99345
+    ],
+    [
+     41.94321,
+     2.98903
+    ],
+    [
+     41.9408,
+     2.9875
+    ],
+    [
+     41.9308,
+     2.98187
+    ],
+    [
+     41.9289,
+     2.9805
+    ],
+    [
+     41.9218,
+     2.9878
+    ],
+    [
+     41.9282,
+     2.9997
+    ],
+    [
+     41.9355,
+     3.0067
+    ],
+    [
+     41.92958,
+     3.00541
+    ],
+    [
+     41.9355,
+     3.0067
+    ],
+    [
+     41.9455,
+     3.0078
+    ],
+    [
+     41.95568,
+     3.01129
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "nom": "Opció B: per la Font de Can Mercader",
+   "arribada": "Cruïlles, davant de la Sala",
+   "circular": true,
+   "pas": [
+    [
+     41.95568,
+     3.01129
+    ],
+    [
+     41.9455,
+     3.0078
+    ],
+    [
+     41.9446,
+     3.001
+    ],
+    [
+     41.9414,
+     2.99345
+    ],
+    [
+     41.94321,
+     2.98903
+    ],
+    [
+     41.9408,
+     2.9875
+    ],
+    [
+     41.9308,
+     2.98187
+    ],
+    [
+     41.9289,
+     2.9805
+    ],
+    [
+     41.9218,
+     2.9878
+    ],
+    [
+     41.91609,
+     2.99745
+    ],
+    [
+     41.92958,
+     3.00541
+    ],
+    [
+     41.9355,
+     3.0067
+    ],
+    [
+     41.9455,
+     3.0078
+    ],
+    [
+     41.95568,
+     3.01129
+    ]
+   ]
+  }
+ ]
 }

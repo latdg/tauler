@@ -8,53 +8,7 @@
  "sortida": "Palanca de Cruïlles",
  "arribada": "Coll de la Ganga (amb vehicle) o tornada a la palanca de Cruïlles (a peu)",
  "circular": false,
- "intro": "Apta per fer a peu, amb bicicleta, amb moto i amb cotxe (preferentment 4x4, perquè hi ha algun tram de pendent molt pronunciat i terra irregular). El traçat del mapa és el de la ruta amb vehicle, fins al Coll de la Ganga; la tornada a peu es descriu al final.",
- "pas": [
-  [
-   41.94307,
-   3.00903
-  ],
-  [
-   41.9407,
-   3.013
-  ],
-  [
-   41.92561,
-   3.01609
-  ],
-  [
-   41.9087,
-   3.0063
-  ],
-  [
-   41.8905,
-   3.0005
-  ],
-  [
-   41.88887,
-   2.99719
-  ],
-  [
-   41.8905,
-   3.0005
-  ],
-  [
-   41.88708,
-   3.01472
-  ],
-  [
-   41.89008,
-   3.02028
-  ],
-  [
-   41.89192,
-   3.03846
-  ],
-  [
-   41.89818,
-   3.05446
-  ]
- ],
+ "intro": "Apta per fer a peu, amb bicicleta, amb moto i amb cotxe (preferentment 4x4, perquè hi ha algun tram de pendent molt pronunciat i terra irregular). Al mapa es pot triar el recorregut amb vehicle, fins al Coll de la Ganga, o el recorregut a peu, que torna a la palanca de Cruïlles.",
  "trams": [
   {
    "titol": "Sortida",
@@ -83,7 +37,7 @@
    ]
   },
   {
-   "titol": "Tornada amb bicicleta, moto o cotxe (traçat del mapa)",
+   "titol": "Tornada amb bicicleta, moto o cotxe",
    "text": [
     "Feta la visita a Sant Cebrià dels Alls seguim pel camí principal (rètol «Coll de la Ganga, la Bisbal, Calonge») i trobem a uns 700 metres les restes del mas Can Vergeli [11]. En un tram del camí la pista més fressada pot portar a confusió, ja que apareixen dos camins: agafem el de la dreta en el punt que fa revolt. Més endavant el camí marca clarament en forma de «T» dues direccions: cap a la dreta ens portaria al mas els Crosus, a la pedrera el Pilar i a la urbanització Río de Oro de Calonge. Seguim a l'esquerra i, al cap de pocs metres, veiem les restes de la finca anomenada Mas Alenyà [12].",
     "L'últim tram de pista forestal fins al Coll de la Ganga és d'uns 2,5 quilòmetres. El ferm és força regular i veiem a la dreta la pedrera el Pilar i, més endavant a l'esquerra, una vista panoràmica espectacular. Arribats a la carretera de la Bisbal a Calonge, cadascú pot seguir el camí més convenient."
@@ -195,5 +149,127 @@
   }
  ],
  "pdf": "https://ignasicorney.github.io/assets/revistes/la-palanca/rutes-de-la-palanca-3.pdf",
- "revista": "https://ignasicorney.github.io/assets/revistes/la-palanca/la-palanca-09.pdf"
+ "revista": "https://ignasicorney.github.io/assets/revistes/la-palanca/la-palanca-09.pdf",
+ "variants": [
+  {
+   "id": "vehicle",
+   "nom": "Amb vehicle: fins al Coll de la Ganga",
+   "arribada": "Coll de la Ganga (carretera de la Bisbal a Calonge)",
+   "circular": false,
+   "pas": [
+    [
+     41.94307,
+     3.00903
+    ],
+    [
+     41.9407,
+     3.013
+    ],
+    [
+     41.92561,
+     3.01609
+    ],
+    [
+     41.9087,
+     3.0063
+    ],
+    [
+     41.8905,
+     3.0005
+    ],
+    [
+     41.88887,
+     2.99719
+    ],
+    [
+     41.8905,
+     3.0005
+    ],
+    [
+     41.88708,
+     3.01472
+    ],
+    [
+     41.89008,
+     3.02028
+    ],
+    [
+     41.89192,
+     3.03846
+    ],
+    [
+     41.89818,
+     3.05446
+    ]
+   ]
+  },
+  {
+   "id": "peu",
+   "nom": "A peu: tornada a la palanca",
+   "arribada": "Palanca de Cruïlles (tornada per la castanyeda d'en Genoer i el Mas Matas)",
+   "circular": true,
+   "pas": [
+    [
+     41.94307,
+     3.00903
+    ],
+    [
+     41.9407,
+     3.013
+    ],
+    [
+     41.92561,
+     3.01609
+    ],
+    [
+     41.9087,
+     3.0063
+    ],
+    [
+     41.8905,
+     3.0005
+    ],
+    [
+     41.88887,
+     2.99719
+    ],
+    [
+     41.8905,
+     3.0005
+    ],
+    [
+     41.88708,
+     3.01472
+    ],
+    [
+     41.8905,
+     3.0005
+    ],
+    [
+     41.8935,
+     2.9922
+    ],
+    [
+     41.899,
+     2.9905
+    ],
+    [
+     41.9135,
+     2.996
+    ],
+    [
+     41.9282,
+     2.9997
+    ],
+    [
+     41.9355,
+     3.0067
+    ],
+    [
+     41.94307,
+     3.00903
+    ]
+   ]
+  }
+ ]
 }

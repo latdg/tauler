@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex, nofollow">
 <title>Les rutes de La Palanca</title>
-<!-- Rutes de La Palanca — La TdG · 12.12.2026 (prova amb la ruta 1) · 19.12.2026: les sis rutes -->
+<!-- Rutes de La Palanca — La TdG · 12.12.2026 (prova amb la ruta 1) · 19.12.2026: les sis rutes · 20.12.2026: variants (rutes 3 i 5) i fons topogràfic de l'ICGC -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root{--fons:#f6f5f2;--targeta:#fff;--text:#1d1d1b;--suau:#6b6b66;--linia:#e3e1db;--accent:#b4462c;--vm-ample:1300px}
@@ -51,14 +51,13 @@ section{background:var(--targeta);border:1px solid var(--linia);border-radius:12
 .tram .ref{display:inline-block;min-width:22px;padding:0 5px;border-radius:999px;background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;text-align:center;text-decoration:none;line-height:1.6}
 .intro{font-style:italic;color:var(--suau);max-width:72ch}
 .font p{margin:0 0 8px;font-size:.9rem;max-width:80ch}
-#original{margin-top:12px}
-#original img{width:100%;height:auto;border:1px solid var(--linia);border-radius:8px}
 dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
 dialog::backdrop{background:rgba(0,0,0,.85)}
 dialog img{max-width:96vw;max-height:84vh;display:block;border-radius:6px}
 dialog p{color:#fff;margin:8px 0 0;font-size:.95rem}
 dialog button{position:fixed;top:12px;right:14px;font:700 1.6rem/1 system-ui;background:none;border:0;color:#fff;cursor:pointer;width:44px;height:44px}
-@media (max-width:600px){#mapa{height:55vh}.rutes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.rutes::-webkit-scrollbar{display:none}.rutes button{flex:none}.xifres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}.xifra b{font-size:1.1rem}.punts{grid-template-columns:repeat(2,minmax(0,1fr))}.leaflet-popup-content{width:220px!important}}
+#variants{margin:0 0 12px}
+@media (max-width:600px){#variants{flex-wrap:wrap}#variants button{flex:1 1 100%;white-space:normal;text-align:left}#mapa{height:55vh}.rutes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.rutes::-webkit-scrollbar{display:none}.rutes button{flex:none}.xifres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}.xifra b{font-size:1.1rem}.punts{grid-template-columns:repeat(2,minmax(0,1fr))}.leaflet-popup-content{width:220px!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 <!-- Visites (GoatCounter, sense galetes) -->
@@ -80,10 +79,10 @@ dialog button{position:fixed;top:12px;right:14px;font:700 1.6rem/1 system-ui;bac
     <p class="sub" id="subtitol"></p>
     <p class="sub" id="trajecte"></p>
     <div class="xifres" id="xifres"></div>
+    <div class="rutes" id="variants" role="group" aria-label="Tria la manera de fer la ruta" hidden></div>
     <div class="accions" id="accions"></div>
     <div id="mapa" role="region" aria-label="Mapa de la ruta"></div>
     <p class="avis">Els punts amb la vora puntejada són d'ubicació aproximada. El traçat segueix els camins d'OpenStreetMap a partir de la descripció original: des del 2006 alguns camins poden haver canviat o haver quedat tancats.</p>
-    <div id="original" hidden></div>
   </section>
   <section>
     <h2>Punts de la ruta</h2>
@@ -98,7 +97,7 @@ dialog button{position:fixed;top:12px;right:14px;font:700 1.6rem/1 system-ui;bac
     <h2>Font</h2>
     <p id="font"></p>
     <p>Text i fotografies: <i>Les rutes de La Palanca</i>, butlletí de l'Ajuntament de Cruïlles, Monells i Sant Sadurní de l'Heura, editat amb la col·laboració de la Diputació de Girona. Tots els números de la revista es poden consultar a <a href="https://ignasicorney.github.io/publicacions/#revistes">ignasicorney.github.io</a>.</p>
-    <p>Traçat i ubicació dels punts: La TdG, sobre la cartografia d'<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
+    <p>Traçat i ubicació dels punts: La TdG, sobre la cartografia d'<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Mapa topogràfic, relleu i ortofoto: <a href="https://www.icgc.cat">Institut Cartogràfic i Geològic de Catalunya</a>.</p>
   </section>
 </main>
 <dialog id="visor"><button type="button" id="tanca" aria-label="Tanca">✕</button><img id="visor-img" alt=""><p id="visor-peu"></p></dialog>
@@ -120,7 +119,16 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 const mapa = L.map("mapa", {scrollWheelZoom: false, tap: true});
-const fonsMapa = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, attribution: "© OpenStreetMap"}).addTo(mapa);
+// 20.12.2026: fons topogràfic de l'ICGC per defecte (corbes de nivell, camins i noms de masos, com un mapa topogràfic tipus TopoHispania)
+const ICGC_BASE = "Mapa: © <a href=\"https://www.icgc.cat\" target=\"_blank\" rel=\"noopener\">ICGC</a> (CC BY 4.0)";
+const icgc = capa => L.tileLayer(`https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wmts/${capa}/MON3857NW/{z}/{x}/{y}.png`, {maxZoom: 20, attribution: ICGC_BASE});
+const topoICGC = icgc("topografic");
+const ortoICGC = icgc("orto-hibrida");
+const openTopo = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {maxZoom: 17, subdomains: "abc", attribution: "© OpenStreetMap · estil © <a href=\"https://opentopomap.org\" target=\"_blank\" rel=\"noopener\">OpenTopoMap</a> (CC BY-SA)"});
+const fonsMapa = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, attribution: "© OpenStreetMap"});
+const FONS = {"🗺️ Topogràfic (ICGC)": topoICGC, "🏔️ OpenTopoMap": openTopo, "⛰️ Relleu LiDAR (ICGC)": null, "📷 Ortofoto (ICGC)": ortoICGC, "🛣️ OpenStreetMap": fonsMapa};
+let fonsTriat = "🗺️ Topogràfic (ICGC)";
+try { const f = localStorage.getItem("rutes-fons"); if (f && f in FONS) fonsTriat = f; } catch (e) {}
 // 19.12.2026: prova del relleu LiDAR de l'ICGC (ombrejat del model d'elevacions, 1 m, 2021-2023), amb els camins d'OSM per sobre
 const ICGC = "Relleu: LiDAR © <a href=\"https://www.icgc.cat\" target=\"_blank\" rel=\"noopener\">ICGC</a> (CC BY 4.0)";
 const relleu = L.layerGroup([
@@ -136,12 +144,15 @@ const IBERS = [
 ];
 const capaIbers = L.layerGroup(IBERS.map(([n, la, lo, mun, txt]) => L.circleMarker([la, lo], {radius: 8, color: "#fff", weight: 2, fillColor: "#a0522d", fillOpacity: .95})
   .bindPopup("<b>🏺 " + esc(n) + "</b><br>" + esc(mun) + "<br>" + esc(txt) + '<span class="aprox">Ubicació aproximada · Ruta dels Ibers</span>')));
-L.control.layers({"🗺️ Mapa": fonsMapa, "⛰️ Relleu LiDAR (ICGC)": relleu}, {"🏺 Jaciments ibers": capaIbers}, {collapsed: innerWidth < 600, position: "topright"}).addTo(mapa);
+FONS["⛰️ Relleu LiDAR (ICGC)"] = relleu;
+FONS[fonsTriat].addTo(mapa);
+L.control.layers(FONS, {"🏺 Jaciments ibers": capaIbers}, {collapsed: innerWidth < 600, position: "topright"}).addTo(mapa);
+mapa.on("baselayerchange", e => { try { localStorage.setItem("rutes-fons", e.name); } catch (x) {} });
 mapa.attributionControl.setPrefix("").addAttribution("Ruta: <i>La Palanca</i> · traçat: La TdG");
 mapa.on("click", () => mapa.scrollWheelZoom.enable());
 const capa = L.layerGroup().addTo(mapa);
 const marcadors = {};
-let ruta = null;
+let ruta = null, variant = 0, linies = [], arribada = null;
 
 function icona(txt, cls) {
   return L.divIcon({className: "", html: `<div class="num ${cls}">${txt}</div>`, iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14]});
@@ -184,40 +195,25 @@ $("rutes").addEventListener("click", e => {
 
 async function carrega(n) {
   pintaBotons(n);
-  const r = await fetch(`dades/ruta-${n}.json?v=2`).then(x => x.json());
+  const r = await fetch(`dades/ruta-${n}.json?v=3`).then(x => x.json());
   ruta = r;
   $("titol").textContent = `Ruta ${r.n}: ${r.titol}`;
   $("subtitol").textContent = r.subtitol;
-  $("trajecte").textContent = r.circular ? `Sortida i arribada: ${r.sortida}.` : `Sortida: ${r.sortida}. Arribada: ${r.arribada}.`;
-  $("xifres").innerHTML = [
-    [r.km.toLocaleString("ca") + " km", "recorregut aproximat"],
-    [r.punts.length, "punts d'interès"],
-    [r.apte, "com es pot fer"],
-    [`Núm. ${r.numero}`, "de La Palanca (" + r.data + ")"]
-  ].map(([a, b]) => `<div class="xifra"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("");
-  $("accions").innerHTML =
-    `<a class="boto" href="dades/ruta-${n}.gpx" download="ruta-${n}-la-palanca.gpx">⬇️ Traçat GPX</a>` +
-    `<a class="boto" href="${esc(r.pdf)}" target="_blank" rel="noopener">📄 Ruta original (PDF)</a>` +
-    (r.mapa_original ? `<button type="button" class="boto" id="veu-original" aria-expanded="false">🗺️ Mapa original</button>` : "");
-  $("original").hidden = true;
-  $("original").innerHTML = r.mapa_original ? `<img src="fotos/${n}/mapa-original.jpg" alt="Mapa original de la ruta ${n} publicat a La Palanca" loading="lazy">` : "";
-  if (r.mapa_original) $("veu-original").onclick = e => {
-    const o = $("original"); o.hidden = !o.hidden; e.currentTarget.setAttribute("aria-expanded", !o.hidden);
-    if (!o.hidden) o.scrollIntoView({behavior: "smooth", block: "nearest"});
-  };
-
+  // 20.12.2026: les rutes 3 i 5 tenen dues maneres de fer-les (variants); la resta, una
+  r.vs = r.variants || [{id: "", nom: "", traçat: r.traçat, km: r.km, gpx: r.gpx || `ruta-${n}.gpx`, arribada: r.arribada, circular: r.circular}];
+  variant = 0;
   capa.clearLayers();
-  const linia = L.polyline(r.traçat, {color: "#b4462c", weight: 5, opacity: .85}).addTo(capa);
-  L.marker(r.traçat[0], {icon: icona("▶", "inici"), title: "Sortida: " + r.sortida, zIndexOffset: 500})
+  linies = r.vs.map(v => L.polyline(v.traçat, {color: "#b4462c", weight: 5, opacity: .85}).addTo(capa));
+  L.marker(r.vs[0].traçat[0], {icon: icona("▶", "inici"), title: "Sortida: " + r.sortida, zIndexOffset: 500})
     .bindPopup(`<b>Sortida</b><br>${esc(r.sortida)}`).addTo(capa);
-  if (!r.circular) L.marker(r.traçat[r.traçat.length - 1], {icon: icona("■", "inici"), title: "Arribada: " + r.arribada, zIndexOffset: 500})
-    .bindPopup(`<b>Arribada</b><br>${esc(r.arribada)}`).addTo(capa);
+  arribada = null;
+  posaVariant(0);
   for (const k in marcadors) delete marcadors[k];
   r.punts.forEach(p => {
     marcadors[p.n] = L.marker([p.lat, p.lon], {icon: icona(p.n, p.exacte ? "" : "aprox"), title: p.nom, riseOnHover: true})
       .bindPopup(popup(p), {maxWidth: 280}).addTo(capa);
   });
-  mapa.fitBounds(linia.getBounds(), {padding: [20, 20]});
+  mapa.fitBounds(L.featureGroup(linies).getBounds(), {padding: [20, 20]});
 
   $("punts").innerHTML = r.punts.map(p =>
     `<button type="button" class="punt" data-n="${p.n}"><img src="${esc(p.foto)}" alt="" loading="lazy"><span><b>${p.n}</b>${esc(p.nom)}${p.exacte ? "" : " <small>(aprox.)</small>"}</span></button>`).join("");
@@ -226,6 +222,30 @@ async function carrega(n) {
     t.text.map(par => "<p>" + esc(par).replace(/\[(\d+)\]/g, (m, d) => `<a href="#" class="ref" data-n="${d}" aria-label="Punt ${d} al mapa">${d}</a>`) + "</p>").join("") + "</div>").join("");
   $("font").innerHTML = `<i>Les rutes de La Palanca (${r.n})</i>, suplement de <a href="${esc(r.revista)}" target="_blank" rel="noopener"><i>La Palanca</i> núm. ${r.numero}</a> (${esc(r.data)}). <a href="${esc(r.pdf)}" target="_blank" rel="noopener">PDF original de la ruta</a>.`;
 }
+function posaVariant(i) {
+  const r = ruta, v = r.vs[i]; variant = i;
+  $("trajecte").textContent = v.circular ? `Sortida i arribada: ${r.sortida}.` : `Sortida: ${r.sortida}. Arribada: ${v.arribada}.`;
+  $("xifres").innerHTML = [
+    [v.km.toLocaleString("ca") + " km", "recorregut aproximat"],
+    [r.punts.length, "punts d'interès"],
+    [r.apte, "com es pot fer"],
+    [`Núm. ${r.numero}`, "de La Palanca (" + r.data + ")"]
+  ].map(([a, b]) => `<div class="xifra"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("");
+  $("variants").hidden = r.vs.length < 2;
+  $("variants").innerHTML = r.vs.length < 2 ? "" : r.vs.map((x, k) =>
+    `<button type="button" data-v="${k}" aria-pressed="${k === i}">${esc(x.nom)} · ${x.km.toLocaleString("ca")} km</button>`).join("");
+  $("accions").innerHTML =
+    `<a class="boto" href="dades/${esc(v.gpx)}" download="${esc(v.gpx.replace(".gpx", "-la-palanca.gpx"))}">⬇️ Traçat GPX${r.vs.length > 1 ? " (" + esc(v.nom.split(":")[0]) + ")" : ""}</a>` +
+    `<a class="boto" href="${esc(r.pdf)}" target="_blank" rel="noopener">📄 Ruta original (PDF)</a>`;
+  linies.forEach((l, k) => {
+    l.setStyle(k === i ? {color: "#b4462c", weight: 5, opacity: .9, dashArray: null} : {color: "#5a5a55", weight: 3, opacity: .55, dashArray: "6 7"});
+    if (k === i) l.bringToFront();
+  });
+  if (arribada) { capa.removeLayer(arribada); arribada = null; }
+  if (!v.circular) arribada = L.marker(v.traçat[v.traçat.length - 1], {icon: icona("■", "inici"), title: "Arribada: " + v.arribada, zIndexOffset: 500})
+    .bindPopup(`<b>Arribada</b><br>${esc(v.arribada)}`).addTo(capa);
+}
+$("variants").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if (b) posaVariant(+b.dataset.v); });
 $("punts").addEventListener("click", e => { const b = e.target.closest(".punt"); if (b) obre(b.dataset.n); });
 $("trams").addEventListener("click", e => { const a = e.target.closest(".ref"); if (a) { e.preventDefault(); obre(a.dataset.n); } });
 
