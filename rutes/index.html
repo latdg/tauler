@@ -195,7 +195,7 @@ $("rutes").addEventListener("click", e => {
 
 async function carrega(n) {
   pintaBotons(n);
-  const r = await fetch(`dades/ruta-${n}.json?v=3`).then(x => x.json());
+  const r = await fetch(`dades/ruta-${n}.json?v=4`).then(x => x.json());
   ruta = r;
   $("titol").textContent = `Ruta ${r.n}: ${r.titol}`;
   $("subtitol").textContent = r.subtitol;
