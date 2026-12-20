@@ -1,8 +1,7 @@
 {
- "generat": "2026-12-20T12:40:15+00:00",
+ "generat": "2026-12-20T21:47:22+00:00",
  "ambTmdb": true,
  "errors": [
-  "OCINE Platja d'Aro",
   "Odeón Girona (Salt)"
  ],
  "films": [
@@ -2971,58 +2970,23 @@
    "plataformesUrl": ""
   },
   {
-   "key": "iron boy",
-   "titol": "Iron Boy",
-   "titolFont": "Iron Boy",
-   "sinopsi": "En una granja francesa dels anys vuitanta, en Christophe somia que un dia treballarà al costat del pare. Quan el metge li prescriu una cotilla metàl·lica, les",
-   "durada": "90",
-   "genere": "Animació",
-   "edat": "",
-   "director": "Louis Clichy",
-   "actors": "Gary Clichy (veu original), Rod Paradot (veu original), Dimitri Colas (veu original), Aurélie Vassort (veu original), Brune Moulin (veu original), Alexandre Astier (veu original), Jean-Pascal Zadi (veu original)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-   "web": "https://cinemamontgri.cat/iron-boy/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-20",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.1,
-   "vots": 72,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "oro sin ley",
    "titol": "Or sense llei",
    "titolFont": "Oro sin ley",
-   "sinopsi": "Oregon, 1933. Enviat a un camp de treball, Samuel Murphy veu com s’allunya la possibilitat de recuperar la seva filla. El comandant li proposa un tracte que",
-   "durada": "115",
-   "genere": "Drama, Aventures",
+   "sinopsi": "Oregon, 1933. Samuel Murphy (Ethan Hawke) és separat de la seva filla i enviat a un camp de treball. Un dia, el alcaide Clancy (Russell Crowe) li ofereix la possibilitat d'alliberar-lo si aconsegueix passar or de contraban a través d'una perillosa senda salvatge. Fins a on serà capaç d'arribar Murphy per retrobar-se amb la seva benvolguda filla?",
+   "durada": "113",
+   "genere": "Drama",
    "edat": "16 anys",
    "director": "Padraic McKinley",
-   "actors": "Ethan Hawke, Russell Crowe, Julia Jones, Austin Amelio, Avi Nash",
+   "actors": "Ethan Hawke, Julia Jones, Russell Crowe",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-   "web": "https://cinemamontgri.cat/oro-sin-ley/",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-20",
      "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-20",
-     "hora": "19:00",
      "format": "",
      "preu": ""
     },
@@ -3084,27 +3048,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
    "web": "https://cinemamontgri.cat/el-mal-padre/",
    "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-20",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-20",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-20",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "TeMePé Palafrugell",
      "data": "2026-12-21",
@@ -3871,8 +3814,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 8.0,
-   "vots": 2,
+   "nota": 7.0,
+   "vots": 3,
    "plataformes": [],
    "plataformesUrl": ""
   },
