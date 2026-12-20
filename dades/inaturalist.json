@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-19T10:08:33+00:00",
+ "actualitzat": "2026-12-20T10:14:23+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -2021,7 +2021,7 @@
   },
   "17901": {
    "nom": "Cruïlles, Monells i Sant Sadurní de l'Heura",
-   "observacions": 240,
+   "observacions": 241,
    "especies": 177,
    "observadors": 30,
    "grups": [
@@ -2031,7 +2031,7 @@
     ],
     [
      "🌿 Plantes",
-     77
+     78
     ],
     [
      "🕷️ Aranyes",
@@ -2286,6 +2286,21 @@
     }
    ],
    "recents": [
+    {
+     "id": 420905443,
+     "data": "2026-12-19",
+     "url": "https://www.inaturalist.org/observations/420905443",
+     "nom": "Amarantàcies",
+     "cientific": "Amaranthaceae",
+     "rang": "family",
+     "grup": "🌿 Plantes",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/775972921/small.jpg",
+     "autor": "Anna Wintle Taylor",
+     "lloc": "Cruïlles, Monells i Sant Sadurní de l'Heura, Girona, ES",
+     "qualitat": "casual",
+     "amenacada": false,
+     "introduida": false
+    },
     {
      "id": 418924382,
      "data": "2026-12-06",
@@ -2870,21 +2885,6 @@
      "qualitat": "research",
      "amenacada": false,
      "introduida": false
-    },
-    {
-     "id": 376507914,
-     "data": "2026-06-29",
-     "url": "https://www.inaturalist.org/observations/376507914",
-     "nom": "Rata negra",
-     "cientific": "Rattus rattus",
-     "rang": "species",
-     "grup": "🦊 Mamífers",
-     "foto": "https://static.inaturalist.org/photos/688409762/small.jpg",
-     "autor": "Laura Justicia",
-     "lloc": "Monells (Dir. la Bisbal), 17121 Monells, Girona, España",
-     "qualitat": "research",
-     "amenacada": false,
-     "introduida": true
     }
    ]
   },
@@ -3243,7 +3243,7 @@
      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/709125271/small.jpg",
      "autor": "margarida",
      "lloc": "Girona, Espanya",
-     "qualitat": "needs_id",
+     "qualitat": "research",
      "amenacada": false,
      "introduida": false
     },
