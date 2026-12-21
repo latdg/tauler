@@ -181,6 +181,14 @@ ul.avisos li{margin:0 0 10px;padding-left:10px;border-left:3px solid var(--linia
 .mapa-busos{height:340px;border-radius:10px;border:1px solid var(--linia);background:#ebe9e4;margin:4px 0 8px}
 @media (max-width:600px){.mapa-busos{height:280px}}
 .bus-ic{display:flex;align-items:center;justify-content:center;min-width:26px;height:16px;padding:0 3px;border-radius:8px;color:#fff;font:700 10px system-ui,sans-serif;border:1.5px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.35);white-space:nowrap}
+.rutes-llista{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin:8px 0}
+.ruta-fitxa{display:flex;flex-direction:column;background:var(--fons);border:1px solid var(--linia);border-left:5px solid var(--c);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none}
+.ruta-fitxa:hover,.ruta-fitxa:focus-visible{border-color:var(--c)}
+.ruta-fitxa img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.ruta-fitxa div{padding:8px 10px 10px;font-size:.88rem;line-height:1.35}
+.ruta-fitxa b{display:block;font-size:.95rem;margin-bottom:2px}
+.ruta-fitxa small{color:var(--suau)}
+@media (max-width:600px){.rutes-llista{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ruta-fitxa div{font-size:.82rem;padding:6px 8px 8px}}
 .mapa-inc{height:380px;border-radius:10px;border:1px solid var(--linia);background:#ebe9e4;margin:4px 0 8px}
 @media (max-width:600px){.mapa-inc{height:320px}}
 h2.grup-apartat{margin:14px 0 -4px;padding:0 2px 4px;font-size:.95rem;letter-spacing:.05em;color:var(--accent);border-bottom:2px solid var(--accent)}
@@ -470,7 +478,7 @@ const NOMS_CURTS = [
   [/clima en context/i, "Clima"], [/qualitat de l'aire/i, "Aire"], [/p[òo]l·lens/i, "Pòl·lens"],
   [/carburants/i, "Carburants"], [/rec[àa]rrega/i, "Recàrrega"], [/plaques solars/i, "Plaques solars i consum elèctric"], [/preu de l'aigua/i, "Preu de l'aigua"],
   [/farm[àa]cies/i, "Farmàcies"], [/tel[èe]fons d'inter/i, "Telèfons"], [/natura a prop/i, "Natura"], [/atur/i, "Atur i afiliació"],
-  [/radar 3d/i, "Radar 3D"], [/pluja d'ahir/i, "Pluja d'ahir"], [/verdor/i, "Verdor"],
+  [/radar 3d/i, "Radar 3D"], [/rutes de la palanca/i, "Rutes"], [/pluja d'ahir/i, "Pluja d'ahir"], [/verdor/i, "Verdor"],
   [/focus de calor/i, "Focus de calor"], [/preu de la llum/i, "Preu de la llum"],
   [/borme/i, "BORME"], [/subhastes/i, "Subhastes"], [/classificacions/i, "Classificacions"], [/pel·l[ií]cules/i, "Cartellera"], [/darrers [àa]udios/i, "Fonoteca"]
 ];
@@ -503,7 +511,7 @@ const kmCa = k => String(k || "").replace(/(\d)\.(\d)/g, "$1,$2");
 
 // 09.11.2026: BLOCS PLEGATS a La TdG ampliada (només es veu el títol; s'obren en clicar-hi).
 // Incendis i sequera i focus de calor, plegats tot l'any excepte a l'estiu (del 21.06 al 22.09).
-const RX_PLEGAT = /rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada/i;   // 12.11.2026: també la radiació ultraviolada
+const RX_PLEGAT = /rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada|rutes de la palanca/i;   // 12.11.2026: també la radiació ultraviolada
 const RX_PLEGAT_FORA_ESTIU = /incendi|focus de calor/i;
 function esEstiu(d = new Date()) {
   const md = (d.getMonth() + 1) * 100 + d.getDate();
@@ -860,6 +868,47 @@ addEventListener("message", e => {
   const h = e.data && e.data.radar3d, f = document.getElementById("radar3d");
   if (f && h > 100 && e.source === f.contentWindow) f.style.height = h + "px";
 });
+// --- 🥾 RUTES DE LA PALANCA (21.12.2026) ---
+// Les sis rutes de rutes/ (dades/ruta-N.json): mapa amb tots els traçats i una fitxa per
+// ruta que obre la pàgina completa. Només es carrega el primer cop que s'obre el bloc.
+const COLORS_RUTES = ["#b4462c", "#2c6fb4", "#2e8b57", "#8e44ad", "#d68910", "#17808a"];
+let RUTES_CARREGADES = false;
+async function carregaRutes() {
+  const cos = document.getElementById("rutesCos");
+  if (!cos || RUTES_CARREGADES) return;
+  RUTES_CARREGADES = true;
+  let rs;
+  try {
+    rs = await Promise.all([1, 2, 3, 4, 5, 6].map(n => fetch(`rutes/dades/ruta-${n}.json?v=5`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+  } catch (e) { RUTES_CARREGADES = false; cos.innerHTML = '<p class="buit">No s\'han pogut carregar les rutes.</p>'; return; }
+  const kmRuta = r => r.variants ? r.variants.map(v => kmCa(String(v.km))).join(" o ") : kmCa(String(r.km));
+  cos.innerHTML =
+    '<p class="font dalt">Sis rutes pel municipi de Cruïlles, Monells i Sant Sadurní de l\'Heura i les Gavarres, publicades a <i>La Palanca</i> entre el 2006 i el 2008. Toca una ruta per veure-la sencera, amb els punts, les fotografies i el recorregut.</p>' +
+    '<div class="mapa-inc" id="mapaRutes"></div>' +
+    '<div class="rutes-llista">' + rs.map((r, i) =>
+      `<a class="ruta-fitxa" style="--c:${COLORS_RUTES[i]}" href="rutes/#ruta-${r.n}"><img src="rutes/${esc(r.punts[0].foto)}" alt="" loading="lazy">` +
+      `<div><b>${r.n}. ${esc(r.titol)}</b>${kmRuta(r)} km · ${esc(r.apte)}<br><small>La Palanca núm. ${r.numero} (${esc(r.data)})</small></div></a>`).join("") + "</div>" +
+    '<p class="font">Text i fotografies: <i>Les rutes de La Palanca</i>, butlletí de l\'Ajuntament de Cruïlles, Monells i Sant Sadurní de l\'Heura. Traçats: La TdG, sobre OpenStreetMap. Mapa: ICGC. <a href="rutes/">Obre les rutes a pantalla completa</a></p>';
+  if (!window.L) return;
+  const mapa = L.map("mapaRutes", { scrollWheelZoom: false });
+  L.tileLayer("https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wmts/topografic/MON3857NW/{z}/{x}/{y}.png",
+    { maxZoom: 20, attribution: 'Mapa: © <a href="https://www.icgc.cat" target="_blank" rel="noopener">ICGC</a> (CC BY 4.0)' }).addTo(mapa);
+  const linies = [];
+  rs.forEach((r, i) => {
+    const tr = r.variants ? r.variants[0].traçat : r.traçat;
+    if (!tr || !tr.length) return;
+    const l = L.polyline(tr, { color: COLORS_RUTES[i], weight: 4, opacity: .9 })
+      .bindPopup(`<b>Ruta ${r.n}: ${esc(r.titol)}</b><br>${kmRuta(r)} km · ${esc(r.apte)}<br><a href="rutes/#ruta-${r.n}">Obre la ruta</a>`)
+      .bindTooltip(`Ruta ${r.n}`, { sticky: true }).addTo(mapa);
+    l.on("mouseover", () => l.setStyle({ weight: 7 })).on("mouseout", () => l.setStyle({ weight: 4 }));
+    linies.push(l);
+  });
+  if (linies.length) mapa.fitBounds(L.featureGroup(linies).getBounds(), { padding: [16, 16] });
+}
+document.addEventListener("toggle", e => {
+  if (e.target.open && e.target.querySelector && e.target.querySelector("#rutesCos")) carregaRutes();
+}, true);
+
 // --- 🛰️ FOCUS DE CALOR (07.11.2026) ---
 // Les deteccions de NASA FIRMS dels darrers 7 dies a menys de 30 km, que desa el
 // vigilant de FIRMS (latdg/satellit, firms.py) a la branca firms-estat.
@@ -1635,7 +1684,7 @@ const APARTATS = [
   ["⚠️ Avisos i emergències", ["Avisos meteorològics", "Protecció Civil", "Bombers", "Incendis i sequera", "Focus de calor", "Llamps", "Terratrèmols"]],
   ["🚗 Trànsit i mobilitat", ["Trànsit", "Busos", "Balises V16", "Carburants", "Recàrrega"]],  // 13.12.2026: l'aviació passa a La TdG dades
   ["💡 Subministraments i serveis", ["Preu de la llum", "Talls de llum", "Talls d'aigua", "Desfibril·ladors", "Antenes", "Cobertura del 112"]],
-  ["🌿 Temps, aigua i natura", ["Radar 3D", "Pluja d'ahir", "Rius", "Radiació UV", "Clima", "Aire", "Pòl·lens", "Natura", "Verdor"]],
+  ["🌿 Temps, aigua i natura", ["Radar 3D", "Pluja d'ahir", "Rius", "Radiació UV", "Clima", "Aire", "Pòl·lens", "Natura", "Verdor", "Rutes"]],
   ["🏛️ Economia i territori", ["BORME", "Subhastes"]],
   ["🏅 Esports", ["Partits i resultats", "Classificacions"]],
   ["🎙️ Fonoteca", ["Fonoteca"]],
@@ -1683,6 +1732,9 @@ function pinta(d) {
     '<p class="font dalt" id="llumPeu"></p><div id="llumCos"><p class="buit">Carregant…</p></div>', "", false);
   h += seccio("🌳 Verdor del territori",
     '<p class="font dalt" id="verdorPeu"></p><div id="verdorCos"><p class="buit">Carregant…</p></div>', "", false);
+  // 21.12.2026: 🥾 RUTES DE LA PALANCA (rutes/), plegat; es carrega en obrir-lo.
+  h += seccio("🥾 Rutes de La Palanca",
+    '<div id="rutesCos"><p class="buit">Carregant…</p></div>', "", false);
 
   // 0. 📅 AGENDA D'ACTES (21.10.2026): el contingut arriba després (carregaAgenda).
   h += seccio("📅 Agenda d'actes",
