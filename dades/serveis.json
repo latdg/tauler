@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-20T14:45:51+00:00",
+ "generat": "2026-12-21T16:46:56+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,47 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-12-18T15:15:59+00:00",
+  "quan": "2026-12-21T16:47:17+00:00",
   "dies": [
-   {
-    "data": "2026-12-15",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ (Fins avui 15/12/2026 a les 09:00 o 09:30 del matí)",
-    "farmacies": [
-     {
-      "farmacia": "PUIGBERT ESTEVAN, C.B",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "Avui fins les 09:00",
-      "adreca": "Plaça Jacint Verdaguer, 1",
-      "telefon": "674038640"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-16",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 16/12/2026",
-    "farmacies": [
-     {
-      "farmacia": "PUIGBERT ESTEVAN, C.B",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "Plaça Jacint Verdaguer, 1",
-      "telefon": "674038640"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-17",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 17/12/2026",
-    "farmacies": [
-     {
-      "farmacia": "PUIGBERT ESTEVAN, C.B",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "Plaça Jacint Verdaguer, 1",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-12-18",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 18/12/2026",
@@ -150,6 +111,45 @@
       "poblacio": "LA BISBAL D'EMPORDA",
       "horari": "21:00 - 09:00 (dia seg.)",
       "adreca": "C/Jaume II, 14",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-25",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 25/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "PIERA DE CIURANA, C.B.",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "Avgda. Les Voltes, 1",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 26/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "PUIGBERT ESTEVAN, C.B",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "Plaça Jacint Verdaguer, 1",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-27",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 27/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "J. GISPERT DOMÈNECH",
+      "poblacio": "VULPELLAC",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "C/Carme Carles, 16",
       "telefon": "674038640"
      }
     ]
