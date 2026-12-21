@@ -1,6 +1,6 @@
 {
- "generat": "2026-12-14T21:33:38+00:00",
- "actualitzatFont": "2026-12-09T03:15:32+00:00",
+ "generat": "2026-12-21T12:18:27+00:00",
+ "actualitzatFont": "2026-12-16T03:15:37+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -74,6 +74,18 @@
    "aprox": false
   },
   {
+   "num": "2637",
+   "nom": "Ajuntament de la Bisbal d'Empordà",
+   "adreca": "Plaça del Castell, s/n",
+   "espai": "VIA PÚBLICA",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": [],
+   "lat": 41.959597,
+   "lon": 3.037604,
+   "aprox": false
+  },
+  {
    "num": "2629",
    "nom": "Ajuntament de la Bisbal d'Empordà",
    "adreca": "Plaça del Castell, s/n",
@@ -98,6 +110,18 @@
    "aprox": false
   },
   {
+   "num": "2632",
+   "nom": "Ajuntament de la Bisbal d'Empordà",
+   "adreca": "Plaça del Castell, s/n",
+   "espai": "VIA PÚBLICA",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": [],
+   "lat": 41.959597,
+   "lon": 3.037604,
+   "aprox": false
+  },
+  {
    "num": "2627",
    "nom": "Ajuntament de la Bisbal d'Empordà",
    "adreca": "Plaça del Castell, s/n",
@@ -111,30 +135,6 @@
   },
   {
    "num": "2638",
-   "nom": "Ajuntament de la Bisbal d'Empordà",
-   "adreca": "Plaça del Castell, s/n",
-   "espai": "VIA PÚBLICA",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": [],
-   "lat": 41.959597,
-   "lon": 3.037604,
-   "aprox": false
-  },
-  {
-   "num": "2632",
-   "nom": "Ajuntament de la Bisbal d'Empordà",
-   "adreca": "Plaça del Castell, s/n",
-   "espai": "VIA PÚBLICA",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": [],
-   "lat": 41.959597,
-   "lon": 3.037604,
-   "aprox": false
-  },
-  {
-   "num": "2637",
    "nom": "Ajuntament de la Bisbal d'Empordà",
    "adreca": "Plaça del Castell, s/n",
    "espai": "VIA PÚBLICA",
@@ -301,69 +301,6 @@
    "aprox": false
   },
   {
-   "num": "15647",
-   "nom": "ANGEL MIR",
-   "adreca": "Carretera C-66 PK 12,8, SN",
-   "espai": "NAU 4 / OFICINES",
-   "mun": "17057",
-   "titular": "PORTES BISBALS.L.-ANGEL MIR",
-   "horari": [
-    {
-     "dia": "Dilluns",
-     "inici": "08:00",
-     "fi": "14:00"
-    },
-    {
-     "dia": "Dilluns",
-     "inici": "15:00",
-     "fi": "17:30"
-    },
-    {
-     "dia": "Dimarts",
-     "inici": "08:00",
-     "fi": "14:00"
-    },
-    {
-     "dia": "Dimarts",
-     "inici": "15:00",
-     "fi": "17:30"
-    },
-    {
-     "dia": "Dimecres",
-     "inici": "08:00",
-     "fi": "14:00"
-    },
-    {
-     "dia": "Dimecres",
-     "inici": "15:00",
-     "fi": "17:30"
-    },
-    {
-     "dia": "Dijous",
-     "inici": "08:00",
-     "fi": "14:00"
-    },
-    {
-     "dia": "Dijous",
-     "inici": "15:00",
-     "fi": "17:30"
-    },
-    {
-     "dia": "Divendres",
-     "inici": "08:00",
-     "fi": "14:00"
-    },
-    {
-     "dia": "Divendres",
-     "inici": "15:00",
-     "fi": "17:30"
-    }
-   ],
-   "lat": 41.982042,
-   "lon": 3.022508,
-   "aprox": false
-  },
-  {
    "num": "15646",
    "nom": "ANGEL MIR",
    "adreca": "Carretera C-66 PK 12,8, SN",
@@ -424,6 +361,69 @@
    ],
    "lat": 41.972917,
    "lon": 3.030017,
+   "aprox": false
+  },
+  {
+   "num": "15647",
+   "nom": "ANGEL MIR",
+   "adreca": "Carretera C-66 PK 12,8, SN",
+   "espai": "NAU 4 / OFICINES",
+   "mun": "17057",
+   "titular": "PORTES BISBALS.L.-ANGEL MIR",
+   "horari": [
+    {
+     "dia": "Dilluns",
+     "inici": "08:00",
+     "fi": "14:00"
+    },
+    {
+     "dia": "Dilluns",
+     "inici": "15:00",
+     "fi": "17:30"
+    },
+    {
+     "dia": "Dimarts",
+     "inici": "08:00",
+     "fi": "14:00"
+    },
+    {
+     "dia": "Dimarts",
+     "inici": "15:00",
+     "fi": "17:30"
+    },
+    {
+     "dia": "Dimecres",
+     "inici": "08:00",
+     "fi": "14:00"
+    },
+    {
+     "dia": "Dimecres",
+     "inici": "15:00",
+     "fi": "17:30"
+    },
+    {
+     "dia": "Dijous",
+     "inici": "08:00",
+     "fi": "14:00"
+    },
+    {
+     "dia": "Dijous",
+     "inici": "15:00",
+     "fi": "17:30"
+    },
+    {
+     "dia": "Divendres",
+     "inici": "08:00",
+     "fi": "14:00"
+    },
+    {
+     "dia": "Divendres",
+     "inici": "15:00",
+     "fi": "17:30"
+    }
+   ],
+   "lat": 41.982042,
+   "lon": 3.022508,
    "aprox": false
   },
   {
@@ -527,7 +527,7 @@
    "latdg": true
   },
   {
-   "num": "2379",
+   "num": "2384",
    "nom": "AJUNTAMENT DE FORALLAC",
    "adreca": "Carrer Unió, 3",
    "espai": "Via pública",
@@ -539,7 +539,7 @@
    "aprox": false
   },
   {
-   "num": "2384",
+   "num": "2379",
    "nom": "AJUNTAMENT DE FORALLAC",
    "adreca": "Carrer Unió, 3",
    "espai": "Via pública",
@@ -575,7 +575,7 @@
    "aprox": false
   },
   {
-   "num": "3263",
+   "num": "3261",
    "nom": "AJUNTAMENT DE CRUÏLLES, MONELLS I SANT SADURNÍ DE L'HEURA",
    "adreca": "Plaça FONT, 1",
    "espai": "VIA PÚBLICA",
@@ -587,7 +587,7 @@
    "aprox": false
   },
   {
-   "num": "3261",
+   "num": "3263",
    "nom": "AJUNTAMENT DE CRUÏLLES, MONELLS I SANT SADURNÍ DE L'HEURA",
    "adreca": "Plaça FONT, 1",
    "espai": "VIA PÚBLICA",
@@ -756,8 +756,53 @@
  ],
  "vehicles": [
   {
+   "num": "12516",
+   "nom": "6601HVL",
+   "adreca": "Plaça Castell, 10",
+   "espai": "",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
+   "num": "90000532",
+   "nom": "Policia Local - LA BISBAL D'EMPORDÀ",
+   "adreca": "Carretera Peixateries, 1",
+   "espai": "Vehicle - Policia Local - LA BISBAL D'EMPORDÀ, CARRER Peixateries, 1",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
+   "num": "12354",
+   "nom": "4424KGK",
+   "adreca": "Plaça Castell, 10",
+   "espai": "",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
    "num": "12514",
    "nom": "8579BYM",
+   "adreca": "Plaça Castell, 10",
+   "espai": "",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
+   "num": "90000531",
+   "nom": "Policia Local - LA BISBAL D'EMPORDÀ",
+   "adreca": "Carretera Peixateries, 1",
+   "espai": "Vehicle - Policia Local - LA BISBAL D'EMPORDÀ, CARRER Peixateries, 1",
+   "mun": "17022",
+   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "horari": []
+  },
+  {
+   "num": "12515",
+   "nom": "7832HTY",
    "adreca": "Plaça Castell, 10",
    "espai": "",
    "mun": "17022",
@@ -783,48 +828,12 @@
    "horari": []
   },
   {
-   "num": "90000531",
-   "nom": "Policia Local - LA BISBAL D'EMPORDÀ",
-   "adreca": "Carretera Peixateries, 1",
-   "espai": "Vehicle - Policia Local - LA BISBAL D'EMPORDÀ, CARRER Peixateries, 1",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": []
-  },
-  {
-   "num": "90000532",
-   "nom": "Policia Local - LA BISBAL D'EMPORDÀ",
-   "adreca": "Carretera Peixateries, 1",
-   "espai": "Vehicle - Policia Local - LA BISBAL D'EMPORDÀ, CARRER Peixateries, 1",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": []
-  },
-  {
-   "num": "12515",
-   "nom": "7832HTY",
-   "adreca": "Plaça Castell, 10",
-   "espai": "",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": []
-  },
-  {
-   "num": "12354",
-   "nom": "4424KGK",
-   "adreca": "Plaça Castell, 10",
-   "espai": "",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
-   "horari": []
-  },
-  {
-   "num": "12516",
-   "nom": "6601HVL",
-   "adreca": "Plaça Castell, 10",
-   "espai": "",
-   "mun": "17022",
-   "titular": "Ajuntament de la Bisbal d'Empordà",
+   "num": "13040",
+   "nom": "1133KSR",
+   "adreca": "Carrer de la Unió, 3",
+   "espai": "VEHICLE VIGILANTS MUNICIPALS",
+   "mun": "17902",
+   "titular": "AJUNTAMENT DE FORALLAC",
    "horari": []
   },
   {
@@ -832,15 +841,6 @@
    "nom": "Vigilància Local - FORALLAC",
    "adreca": "Carretera Unió (Vulpellac), 6",
    "espai": "Vehicle - Vigilància Local - FORALLAC, CARRER Unió (Vulpellac), 6",
-   "mun": "17902",
-   "titular": "AJUNTAMENT DE FORALLAC",
-   "horari": []
-  },
-  {
-   "num": "13040",
-   "nom": "1133KSR",
-   "adreca": "Carrer de la Unió, 3",
-   "espai": "VEHICLE VIGILANTS MUNICIPALS",
    "mun": "17902",
    "titular": "AJUNTAMENT DE FORALLAC",
    "horari": []
