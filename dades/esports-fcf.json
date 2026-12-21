@@ -1,7 +1,7 @@
 {
  "tipus": "latdg-fcf",
  "versio": 1,
- "generat": "2026-12-14T20:02:01.321Z",
+ "generat": "2026-12-21T18:06:23.364Z",
  "grups": {
   "58161863": {
    "partidos": {
@@ -1577,11 +1577,11 @@
        "NOMBRE_FUERA": "BESALU, C.E. A",
        "ESCUDO_FUERA": "00100_0000651394_besalu_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE SANTA COLOMA DE FARNERS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "4",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-19T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109490",
@@ -1593,11 +1593,11 @@
        "NOMBRE_FUERA": "SANT GREGORI, A.E. A",
        "ESCUDO_FUERA": "00100_0000745012_stgregori_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT JAUME DE LLIERCA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-19T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109484",
@@ -1609,11 +1609,11 @@
        "NOMBRE_FUERA": "BANYOLES, C.E. A",
        "ESCUDO_FUERA": "00100_0000651540_cebanyoles_200x200.png",
        "CAMPO": "CAMP DE FUTBOL ZEM CAN PONS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "2",
        "COMIENZO1": "2026-12-19T16:15:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109488",
@@ -1625,11 +1625,11 @@
        "NOMBRE_FUERA": "EMPURIABRAVA CASTELLO, C.F. A",
        "ESCUDO_FUERA": "00100_0001043270_nou_escut_empuriabrava_castello.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE BESCANÓ",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "4",
        "COMIENZO1": "2026-12-19T16:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109485",
@@ -1641,11 +1641,11 @@
        "NOMBRE_FUERA": "SPORTING-VIDRERENCA, C.E.F A",
        "ESCUDO_FUERA": "00100_0000665452_vidrerenca_200x200.png",
        "CAMPO": "CAMP D´ESPORTS MPAL. MAS OLIVA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "3",
        "COMIENZO1": "2026-12-19T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109487",
@@ -1661,7 +1661,7 @@
        "GOLES_FUERA": "3",
        "COMIENZO1": "2026-12-19T17:00:00",
        "CERRADA": "1",
-       "ESTADO": "0"
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109491",
@@ -1673,11 +1673,11 @@
        "NOMBRE_FUERA": "SANTJOANENC, C.P. A",
        "ESCUDO_FUERA": "00100_0000684891_santjoanenc_200x200.png",
        "CAMPO": "CAMP D´ESPORTS MPAL. DE TORDERA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "2",
        "COMIENZO1": "2026-12-19T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4109489",
@@ -1689,11 +1689,11 @@
        "NOMBRE_FUERA": "FORNELLS, UE. A",
        "ESCUDO_FUERA": "00100_0000967680_00100_0000946029_escutuef200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE BEGUR",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "1",
        "COMIENZO1": "2026-12-20T16:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       }
      ],
      "14": [
@@ -1707,22 +1707,6 @@
        "NOMBRE_FUERA": "ROSES, A.E. A",
        "ESCUDO_FUERA": "00100_0000816719_aer_200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL.  LA MARGINERA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-09T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4109498",
-       "JORNADA": "14",
-       "CODEQUIPO_CASA": "36719",
-       "NOMBRE_CASA": "SANT GREGORI, A.E. A",
-       "ESCUDO_CASA": "00100_0000745012_stgregori_200x200.png",
-       "CODEQUIPO_FUERA": "35522",
-       "NOMBRE_FUERA": "BEGUR, C.F. A",
-       "ESCUDO_FUERA": "00100_0000654695_begur_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT GREGORI",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-01-09T16:00:00",
@@ -1778,18 +1762,18 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4109496",
+       "CODACTA": "4109498",
        "JORNADA": "14",
-       "CODEQUIPO_CASA": "21442320",
-       "NOMBRE_CASA": "EMPURIABRAVA CASTELLO, C.F. A",
-       "ESCUDO_CASA": "00100_0001043270_nou_escut_empuriabrava_castello.png",
-       "CODEQUIPO_FUERA": "21223768",
-       "NOMBRE_FUERA": "BLANES, C.D. A",
-       "ESCUDO_FUERA": "00100_0000808744_cdblanes_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. IÑAKI FERNÁNDEZ ORJALES, BÚFALO",
+       "CODEQUIPO_CASA": "36719",
+       "NOMBRE_CASA": "SANT GREGORI, A.E. A",
+       "ESCUDO_CASA": "00100_0000745012_stgregori_200x200.png",
+       "CODEQUIPO_FUERA": "35522",
+       "NOMBRE_FUERA": "BEGUR, C.F. A",
+       "ESCUDO_FUERA": "00100_0000654695_begur_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT GREGORI",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-10T16:00:00",
+       "COMIENZO1": "2027-01-09T17:30:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -1822,6 +1806,22 @@
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-01-10T17:00:00",
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4109496",
+       "JORNADA": "14",
+       "CODEQUIPO_CASA": "21442320",
+       "NOMBRE_CASA": "EMPURIABRAVA CASTELLO, C.F. A",
+       "ESCUDO_CASA": "00100_0001043270_nou_escut_empuriabrava_castello.png",
+       "CODEQUIPO_FUERA": "21223768",
+       "NOMBRE_FUERA": "BLANES, C.D. A",
+       "ESCUDO_FUERA": "00100_0000808744_cdblanes_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. IÑAKI FERNÁNDEZ ORJALES, BÚFALO",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": "2027-01-10T19:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
       }
@@ -3913,12 +3913,12 @@
      {
       "position": "1",
       "points": "23.00",
-      "played": 12,
+      "played": 13,
       "won": 6,
       "drawn": 5,
-      "lost": 1,
-      "goalsFor": "21",
-      "goalsAgainst": "10",
+      "lost": 2,
+      "goalsFor": "23",
+      "goalsAgainst": "13",
       "team": {
        "name": "BANYOLES, C.E. A",
        "logo": "00100_0000651540_cebanyoles_200x200.png",
@@ -3926,10 +3926,6 @@
       },
       "form": [
        {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
         "date": "2026-11-21T00:00:00.000Z",
         "result": "G"
        },
@@ -3944,18 +3940,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "2",
       "points": "23.00",
-      "played": 12,
+      "played": 13,
       "won": 7,
       "drawn": 2,
-      "lost": 3,
-      "goalsFor": "25",
-      "goalsAgainst": "17",
+      "lost": 4,
+      "goalsFor": "27",
+      "goalsAgainst": "21",
       "team": {
        "name": "BESCANO, C.D. A",
        "logo": "00100_0000739644_bescano_200x200.png",
@@ -3963,10 +3963,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
        },
@@ -3981,129 +3977,22 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "3",
-      "points": "20.00",
-      "played": 12,
+      "points": "21.00",
+      "played": 13,
       "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "goalsFor": "18",
-      "goalsAgainst": "12",
-      "team": {
-       "name": "FORNELLS, UE. A",
-       "logo": "00100_0000967680_00100_0000946029_escutuef200.png",
-       "teamId": "37551"
-      },
-      "form": [
-       {
-        "date": "2026-11-11T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-29T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "G"
-       }
-      ]
-     },
-     {
-      "position": "4",
-      "points": "20.00",
-      "played": 12,
-      "won": 5,
-      "drawn": 5,
-      "lost": 2,
-      "goalsFor": "21",
-      "goalsAgainst": "14",
-      "team": {
-       "name": "BESALU, C.E. A",
-       "logo": "00100_0000651394_besalu_200x200.png",
-       "teamId": "33736"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "G"
-       }
-      ]
-     },
-     {
-      "position": "5",
-      "points": "19.00",
-      "played": 12,
-      "won": 5,
-      "drawn": 4,
-      "lost": 3,
-      "goalsFor": "18",
-      "goalsAgainst": "10",
-      "team": {
-       "name": "SANTJOANENC, C.P. A",
-       "logo": "00100_0000684891_santjoanenc_200x200.png",
-       "teamId": "47011051"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-15T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-22T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-29T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "E"
-       }
-      ]
-     },
-     {
-      "position": "6",
-      "points": "18.00",
-      "played": 12,
-      "won": 5,
       "drawn": 3,
       "lost": 4,
-      "goalsFor": "20",
-      "goalsAgainst": "24",
+      "goalsFor": "23",
+      "goalsAgainst": "26",
       "team": {
        "name": "ARBUCIES,CLUB FUTBOL A",
        "logo": "00100_0001381418_Arbucies_CF_HD.png",
@@ -4111,10 +4000,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
        },
@@ -4129,18 +4014,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
-      "position": "7",
-      "points": "18.00",
-      "played": 12,
-      "won": 6,
+      "position": "4",
+      "points": "21.00",
+      "played": 13,
+      "won": 7,
       "drawn": 0,
       "lost": 6,
-      "goalsFor": "24",
-      "goalsAgainst": "32",
+      "goalsFor": "27",
+      "goalsAgainst": "34",
       "team": {
        "name": "SPORTING-VIDRERENCA, C.E.F A",
        "logo": "00100_0000665452_vidrerenca_200x200.png",
@@ -4148,10 +4037,6 @@
       },
       "form": [
        {
-        "date": "2026-11-11T00:00:00.000Z",
-        "result": "P"
-       },
-       {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "G"
        },
@@ -4166,18 +4051,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
-      "position": "8",
-      "points": "17.00",
-      "played": 12,
-      "won": 4,
+      "position": "5",
+      "points": "20.00",
+      "played": 13,
+      "won": 5,
       "drawn": 5,
       "lost": 3,
-      "goalsFor": "25",
-      "goalsAgainst": "19",
+      "goalsFor": "28",
+      "goalsAgainst": "21",
       "team": {
        "name": "TORDERA, C.F. A",
        "logo": "00100_0001128592_Untitled.png",
@@ -4185,10 +4074,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
        },
@@ -4203,65 +4088,102 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "E"
-       }
-      ]
-     },
-     {
-      "position": "9",
-      "points": "17.00",
-      "played": 12,
-      "won": 4,
-      "drawn": 5,
-      "lost": 3,
-      "goalsFor": "16",
-      "goalsAgainst": "12",
-      "team": {
-       "name": "BLANES, C.D. A",
-       "logo": "00100_0000808744_cdblanes_200x200.png",
-       "teamId": "21223768"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
        },
        {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
+        "date": "2026-12-19T00:00:00.000Z",
         "result": "G"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "P"
        }
       ]
      },
      {
-      "position": "10",
-      "points": "17.00",
-      "played": 12,
-      "won": 5,
+      "position": "6",
+      "points": "20.00",
+      "played": 13,
+      "won": 6,
       "drawn": 2,
       "lost": 5,
       "goalsFor": "19",
-      "goalsAgainst": "22",
+      "goalsAgainst": "14",
+      "team": {
+       "name": "FORNELLS, UE. A",
+       "logo": "00100_0000967680_00100_0000946029_escutuef200.png",
+       "teamId": "37551"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-29T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
+       }
+      ]
+     },
+     {
+      "position": "7",
+      "points": "20.00",
+      "played": 13,
+      "won": 5,
+      "drawn": 5,
+      "lost": 3,
+      "goalsFor": "21",
+      "goalsAgainst": "18",
+      "team": {
+       "name": "BESALU, C.E. A",
+       "logo": "00100_0000651394_besalu_200x200.png",
+       "teamId": "33736"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
+       }
+      ]
+     },
+     {
+      "position": "8",
+      "points": "20.00",
+      "played": 13,
+      "won": 6,
+      "drawn": 2,
+      "lost": 5,
+      "goalsFor": "21",
+      "goalsAgainst": "23",
       "team": {
        "name": "BEGUR, C.F. A",
        "logo": "00100_0000654695_begur_200x200.png",
        "teamId": "35522"
       },
       "form": [
-       {
-        "date": "2026-11-15T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-21T00:00:00.000Z",
         "result": "P"
@@ -4277,28 +4199,102 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "9",
+      "points": "19.00",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": "20",
+      "goalsAgainst": "13",
+      "team": {
+       "name": "SANTJOANENC, C.P. A",
+       "logo": "00100_0000684891_santjoanenc_200x200.png",
+       "teamId": "47011051"
+      },
+      "form": [
+       {
+        "date": "2026-11-15T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-22T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-29T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
+       }
+      ]
+     },
+     {
+      "position": "10",
+      "points": "17.00",
+      "played": 13,
+      "won": 4,
+      "drawn": 5,
+      "lost": 4,
+      "goalsFor": "16",
+      "goalsAgainst": "15",
+      "team": {
+       "name": "BLANES, C.D. A",
+       "logo": "00100_0000808744_cdblanes_200x200.png",
+       "teamId": "21223768"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "11",
       "points": "17.00",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 2,
-      "lost": 5,
-      "goalsFor": "16",
-      "goalsAgainst": "23",
+      "lost": 6,
+      "goalsFor": "18",
+      "goalsAgainst": "26",
       "team": {
        "name": "ROSES, A.E. A",
        "logo": "00100_0000816719_aer_200.png",
        "teamId": "35894"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
@@ -4314,28 +4310,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "12",
-      "points": "13.00",
-      "played": 12,
-      "won": 3,
+      "points": "16.00",
+      "played": 13,
+      "won": 4,
       "drawn": 4,
       "lost": 5,
-      "goalsFor": "19",
-      "goalsAgainst": "20",
+      "goalsFor": "23",
+      "goalsAgainst": "22",
       "team": {
        "name": "EMPURIABRAVA CASTELLO, C.F. A",
        "logo": "00100_0001043270_nou_escut_empuriabrava_castello.png",
        "teamId": "21442320"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "E"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
@@ -4351,17 +4347,21 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "13",
-      "points": "12.00",
-      "played": 12,
-      "won": 3,
+      "points": "15.00",
+      "played": 13,
+      "won": 4,
       "drawn": 3,
       "lost": 6,
-      "goalsFor": "16",
+      "goalsFor": "18",
       "goalsAgainst": "20",
       "team": {
        "name": "SANT JAUME OLOT B, C.F A",
@@ -4370,10 +4370,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
        },
@@ -4388,54 +4384,21 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "14",
-      "points": "11.00",
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": "20",
-      "goalsAgainst": "26",
-      "team": {
-       "name": "SANT GREGORI, A.E. A",
-       "logo": "00100_0000745012_stgregori_200x200.png",
-       "teamId": "36719"
-      },
-      "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "E"
-       }
-      ]
-     },
-     {
-      "position": "15",
-      "points": "9.00",
-      "played": 12,
-      "won": 2,
+      "points": "12.00",
+      "played": 13,
+      "won": 3,
       "drawn": 3,
       "lost": 7,
-      "goalsFor": "17",
+      "goalsFor": "20",
       "goalsAgainst": "24",
       "team": {
        "name": "BISBALENC, AT. A",
@@ -4443,10 +4406,6 @@
        "teamId": "33220"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "E"
@@ -4462,17 +4421,58 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "15",
+      "points": "11.00",
+      "played": 13,
+      "won": 2,
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": "20",
+      "goalsAgainst": "28",
+      "team": {
+       "name": "SANT GREGORI, A.E. A",
+       "logo": "00100_0000745012_stgregori_200x200.png",
+       "teamId": "36719"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "16",
-      "points": "8.00",
-      "played": 12,
-      "won": 2,
+      "points": "11.00",
+      "played": 13,
+      "won": 3,
       "drawn": 2,
       "lost": 8,
-      "goalsFor": "10",
+      "goalsFor": "14",
       "goalsAgainst": "20",
       "team": {
        "name": "FARNERS, C.E. A",
@@ -4480,10 +4480,6 @@
        "teamId": "35018"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "P"
@@ -4499,6 +4495,10 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      }
@@ -6095,27 +6095,11 @@
        "NOMBRE_FUERA": "VILADAMAT C.F. A",
        "ESCUDO_FUERA": "00100_0000486021_VILADAMAT_C.F._copia.png",
        "CAMPO": "CAMP D´ESPORTS MPAL. DE FORTIÀ",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "2",
        "COMIENZO1": "2026-12-19T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4139882",
-       "JORNADA": "13",
-       "CODEQUIPO_CASA": "15547977",
-       "NOMBRE_CASA": "ALBONS CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0001421640_alb.png",
-       "CODEQUIPO_FUERA": "36157",
-       "NOMBRE_FUERA": "VERGES, C.F. A",
-       "ESCUDO_FUERA": "00100_0000102854_vergescf.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. D'ALBONS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2026-12-19T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4139881",
@@ -6127,11 +6111,11 @@
        "NOMBRE_FUERA": "ESPORTIU VENTALLÓ, CLUB  A",
        "ESCUDO_FUERA": "00100_0000951465_5402_Esportiu_Ventallo_Club_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE SIURANA D´EMPORDA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "1",
        "COMIENZO1": "2026-12-19T16:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4139877",
@@ -6143,11 +6127,11 @@
        "NOMBRE_FUERA": "FLAÇA, C.D. A",
        "ESCUDO_FUERA": "00100_0000654599_cefla_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE L´ESTARTIT",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-19T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140003",
@@ -6163,7 +6147,7 @@
        "GOLES_FUERA": "3",
        "COMIENZO1": "2026-12-19T17:30:00",
        "CERRADA": "1",
-       "ESTADO": "0"
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4139884",
@@ -6179,7 +6163,23 @@
        "GOLES_FUERA": "2",
        "COMIENZO1": "2026-12-20T16:00:00",
        "CERRADA": "1",
-       "ESTADO": "0"
+       "ESTADO": "1"
+      },
+      {
+       "CODACTA": "4140002",
+       "JORNADA": "13",
+       "CODEQUIPO_CASA": "36157",
+       "NOMBRE_CASA": "VERGES, C.F. A",
+       "ESCUDO_CASA": "00100_0000102854_vergescf.png",
+       "CODEQUIPO_FUERA": "15547977",
+       "NOMBRE_FUERA": "ALBONS CLUB FUTBOL A",
+       "ESCUDO_FUERA": "00100_0001421640_alb.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE VERGES",
+       "GOLES_CASA": "4",
+       "GOLES_FUERA": "2",
+       "COMIENZO1": "2026-12-20T16:00:00",
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4144250",
@@ -6191,11 +6191,11 @@
        "NOMBRE_FUERA": "BORRASSA, F.C. B",
        "ESCUDO_FUERA": "00100_0001239318_borras_.PNG",
        "CAMPO": "CAMP DE FUTBOL MPAL. DEL PADRÓ",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-20T17:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       }
      ],
      "14": [
@@ -6248,18 +6248,18 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4139888",
+       "CODACTA": "4140008",
        "JORNADA": "14",
-       "CODEQUIPO_CASA": "50596882",
-       "NOMBRE_CASA": "CAMALLERA, C.F. A",
-       "ESCUDO_CASA": "00100_0000813042_5026_Camallera_200.png",
-       "CODEQUIPO_FUERA": "34397",
-       "NOMBRE_FUERA": "FORTIA, C.E. A",
-       "ESCUDO_FUERA": "00100_0000897912_fortia_200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE CAMALLERA",
+       "CODEQUIPO_CASA": "34397",
+       "NOMBRE_CASA": "FORTIA, C.E. A",
+       "ESCUDO_CASA": "00100_0000897912_fortia_200.png",
+       "CODEQUIPO_FUERA": "50596882",
+       "NOMBRE_FUERA": "CAMALLERA, C.F. A",
+       "ESCUDO_FUERA": "00100_0000813042_5026_Camallera_200.png",
+       "CAMPO": "CAMP D´ESPORTS MPAL. DE FORTIÀ",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-10T11:30:00",
+       "COMIENZO1": "2027-01-09T16:30:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -8132,15 +8132,15 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4140002",
+       "CODACTA": "4139882",
        "JORNADA": "28",
-       "CODEQUIPO_CASA": "36157",
-       "NOMBRE_CASA": "VERGES, C.F. A",
-       "ESCUDO_CASA": "00100_0000102854_vergescf.png",
-       "CODEQUIPO_FUERA": "15547977",
-       "NOMBRE_FUERA": "ALBONS CLUB FUTBOL A",
-       "ESCUDO_FUERA": "00100_0001421640_alb.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE VERGES",
+       "CODEQUIPO_CASA": "15547977",
+       "NOMBRE_CASA": "ALBONS CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0001421640_alb.png",
+       "CODEQUIPO_FUERA": "36157",
+       "NOMBRE_FUERA": "VERGES, C.F. A",
+       "ESCUDO_FUERA": "00100_0000102854_vergescf.png",
+       "CAMPO": "CAMP D'ESPORTS MPAL. D'ALBONS",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-05-02T17:30:00",
@@ -8175,22 +8175,6 @@
        "NOMBRE_FUERA": "LA PERA, U.E. A",
        "ESCUDO_FUERA": "00100_0000205346_imgres.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-05-08T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4140008",
-       "JORNADA": "29",
-       "CODEQUIPO_CASA": "34397",
-       "NOMBRE_CASA": "FORTIA, C.E. A",
-       "ESCUDO_CASA": "00100_0000897912_fortia_200.png",
-       "CODEQUIPO_FUERA": "50596882",
-       "NOMBRE_FUERA": "CAMALLERA, C.F. A",
-       "ESCUDO_FUERA": "00100_0000813042_5026_Camallera_200.png",
-       "CAMPO": "CAMP D´ESPORTS MPAL. DE FORTIÀ",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-05-08T16:00:00",
@@ -8258,6 +8242,22 @@
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-05-08T16:30:00",
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4139888",
+       "JORNADA": "29",
+       "CODEQUIPO_CASA": "50596882",
+       "NOMBRE_CASA": "CAMALLERA, C.F. A",
+       "ESCUDO_CASA": "00100_0000813042_5026_Camallera_200.png",
+       "CODEQUIPO_FUERA": "34397",
+       "NOMBRE_FUERA": "FORTIA, C.E. A",
+       "ESCUDO_FUERA": "00100_0000897912_fortia_200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE CAMALLERA",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": "2027-05-09T11:30:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -8414,23 +8414,19 @@
     "data": [
      {
       "position": "1",
-      "points": "27.00",
-      "played": 11,
-      "won": 9,
+      "points": "30.00",
+      "played": 12,
+      "won": 10,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": "32",
-      "goalsAgainst": "11",
+      "goalsFor": "34",
+      "goalsAgainst": "12",
       "team": {
        "name": "VILADAMAT C.F. A",
        "logo": "00100_0000486021_VILADAMAT_C.F._copia.png",
        "teamId": "36161"
       },
       "form": [
-       {
-        "date": "2026-11-04T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-08T00:00:00.000Z",
         "result": "G"
@@ -8446,28 +8442,28 @@
        {
         "date": "2026-11-28T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "2",
-      "points": "26.00",
-      "played": 12,
-      "won": 8,
+      "points": "29.00",
+      "played": 13,
+      "won": 9,
       "drawn": 2,
       "lost": 2,
-      "goalsFor": "30",
-      "goalsAgainst": "13",
+      "goalsFor": "34",
+      "goalsAgainst": "15",
       "team": {
        "name": "VERGES, C.F. A",
        "logo": "00100_0000102854_vergescf.png",
        "teamId": "36157"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "G"
@@ -8483,28 +8479,28 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "3",
-      "points": "22.00",
-      "played": 11,
-      "won": 7,
+      "points": "25.00",
+      "played": 12,
+      "won": 8,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": "33",
-      "goalsAgainst": "18",
+      "goalsFor": "36",
+      "goalsAgainst": "19",
       "team": {
        "name": "MONELLS, A.E. A",
        "logo": "00100_0000669226_aemonells_200x200.png",
        "teamId": "36200"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
@@ -8520,65 +8516,28 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "4",
-      "points": "22.00",
-      "played": 11,
-      "won": 7,
+      "points": "25.00",
+      "played": 12,
+      "won": 8,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": "27",
-      "goalsAgainst": "12",
-      "team": {
-       "name": "L'ARMENTERA, C.F. A",
-       "logo": "00100_0001166991_ArmenteraPNG.png",
-       "teamId": "34493"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-22T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-29T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-12-13T00:00:00.000Z",
-        "result": "G"
-       }
-      ]
-     },
-     {
-      "position": "5",
-      "points": "22.00",
-      "played": 11,
-      "won": 7,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": "23",
-      "goalsAgainst": "16",
+      "goalsFor": "29",
+      "goalsAgainst": "18",
       "team": {
        "name": "LA PERA, U.E. A",
        "logo": "00100_0000205346_imgres.png",
        "teamId": "36734"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "P"
@@ -8593,6 +8552,47 @@
        },
        {
         "date": "2026-12-12T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "5",
+      "points": "22.00",
+      "played": 12,
+      "won": 7,
+      "drawn": 1,
+      "lost": 4,
+      "goalsFor": "28",
+      "goalsAgainst": "15",
+      "team": {
+       "name": "L'ARMENTERA, C.F. A",
+       "logo": "00100_0001166991_ArmenteraPNG.png",
+       "teamId": "34493"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-22T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-29T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-13T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
         "result": "P"
        }
       ]
@@ -8636,23 +8636,19 @@
      },
      {
       "position": "7",
-      "points": "19.00",
-      "played": 11,
+      "points": "20.00",
+      "played": 12,
       "won": 6,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 4,
-      "goalsFor": "17",
-      "goalsAgainst": "17",
+      "goalsFor": "18",
+      "goalsAgainst": "18",
       "team": {
        "name": "SIURANA, U.E A",
        "logo": "00100_0001420673_siura.png",
        "teamId": "33136"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "G"
@@ -8668,17 +8664,21 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "E"
        }
       ]
      },
      {
       "position": "8",
-      "points": "16.00",
-      "played": 11,
-      "won": 4,
+      "points": "19.00",
+      "played": 12,
+      "won": 5,
       "drawn": 4,
       "lost": 3,
-      "goalsFor": "34",
+      "goalsFor": "37",
       "goalsAgainst": "22",
       "team": {
        "name": "JAFRE, U.D. A",
@@ -8687,10 +8687,6 @@
       },
       "form": [
        {
-        "date": "2026-10-31T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
        },
@@ -8705,17 +8701,21 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "9",
-      "points": "16.00",
-      "played": 11,
-      "won": 5,
+      "points": "19.00",
+      "played": 12,
+      "won": 6,
       "drawn": 1,
       "lost": 5,
-      "goalsFor": "24",
+      "goalsFor": "27",
       "goalsAgainst": "20",
       "team": {
        "name": "MEDES L'ESTARTIT , F.C. A",
@@ -8724,10 +8724,6 @@
       },
       "form": [
        {
-        "date": "2026-10-31T00:00:00.000Z",
-        "result": "P"
-       },
-       {
         "date": "2026-11-07T00:00:00.000Z",
         "result": "G"
        },
@@ -8742,28 +8738,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "10",
       "points": "12.00",
-      "played": 11,
+      "played": 12,
       "won": 4,
       "drawn": 0,
-      "lost": 7,
-      "goalsFor": "14",
-      "goalsAgainst": "25",
+      "lost": 8,
+      "goalsFor": "15",
+      "goalsAgainst": "27",
       "team": {
        "name": "FORTIA, C.E. A",
        "logo": "00100_0000897912_fortia_200.png",
        "teamId": "34397"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "P"
@@ -8779,28 +8775,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "11",
       "points": "10.00",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 1,
-      "lost": 7,
-      "goalsFor": "17",
-      "goalsAgainst": "24",
+      "lost": 8,
+      "goalsFor": "19",
+      "goalsAgainst": "28",
       "team": {
        "name": "ALBONS CLUB FUTBOL A",
        "logo": "00100_0001421640_alb.png",
        "teamId": "15547977"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "E"
@@ -8816,28 +8812,28 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "12",
       "points": "10.00",
-      "played": 11,
+      "played": 12,
       "won": 2,
       "drawn": 4,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": "12",
-      "goalsAgainst": "19",
+      "goalsAgainst": "22",
       "team": {
        "name": "BORRASSA, F.C. B",
        "logo": "00100_0001239318_borras_.PNG",
        "teamId": "58369234"
       },
       "form": [
-       {
-        "date": "2026-11-01T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-07T00:00:00.000Z",
         "result": "E"
@@ -8853,28 +8849,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "13",
       "points": "9.00",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 0,
-      "lost": 8,
-      "goalsFor": "16",
-      "goalsAgainst": "35",
+      "lost": 9,
+      "goalsFor": "18",
+      "goalsAgainst": "41",
       "team": {
        "name": "VILAFANT FC A",
        "logo": "00100_0000486031_VILAFANT_F.C..jpeg_copia.png",
        "teamId": "36533"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "P"
@@ -8890,43 +8886,47 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "14",
-      "points": "6.00",
-      "played": 11,
+      "points": "7.00",
+      "played": 13,
       "won": 2,
-      "drawn": 0,
-      "lost": 9,
-      "goalsFor": "16",
-      "goalsAgainst": "38",
+      "drawn": 1,
+      "lost": 10,
+      "goalsFor": "15",
+      "goalsAgainst": "42",
       "team": {
-       "name": "FLAÇA, C.D. A",
-       "logo": "00100_0000654599_cefla_200x200.png",
-       "teamId": "54323485"
+       "name": "ESPORTIU VENTALLÓ, CLUB  A",
+       "logo": "00100_0000951465_5402_Esportiu_Ventallo_Club_200x200.png",
+       "teamId": "47414487"
       },
       "form": [
        {
-        "date": "2026-10-31T00:00:00.000Z",
+        "date": "2026-11-14T00:00:00.000Z",
         "result": "P"
        },
        {
-        "date": "2026-11-07T00:00:00.000Z",
+        "date": "2026-11-22T00:00:00.000Z",
         "result": "G"
-       },
-       {
-        "date": "2026-11-15T00:00:00.000Z",
-        "result": "P"
        },
        {
         "date": "2026-11-28T00:00:00.000Z",
         "result": "P"
        },
        {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "P"
+        "date": "2026-12-13T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "E"
        }
       ]
      },
@@ -8937,33 +8937,33 @@
       "won": 2,
       "drawn": 0,
       "lost": 10,
-      "goalsFor": "14",
+      "goalsFor": "16",
       "goalsAgainst": "41",
       "team": {
-       "name": "ESPORTIU VENTALLÓ, CLUB  A",
-       "logo": "00100_0000951465_5402_Esportiu_Ventallo_Club_200x200.png",
-       "teamId": "47414487"
+       "name": "FLAÇA, C.D. A",
+       "logo": "00100_0000654599_cefla_200x200.png",
+       "teamId": "54323485"
       },
       "form": [
        {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-22T00:00:00.000Z",
+        "date": "2026-11-07T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-11-15T00:00:00.000Z",
+        "result": "P"
        },
        {
         "date": "2026-11-28T00:00:00.000Z",
         "result": "P"
        },
        {
-        "date": "2026-12-13T00:00:00.000Z",
-        "result": "G"
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      }
@@ -10124,11 +10124,11 @@
        "NOMBRE_FUERA": "LLAGOSTERA, U.E. B",
        "ESCUDO_FUERA": "00100_0001107669_Escutuellagostera.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE SANTA CRISTINA D´ARO",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "4",
        "COMIENZO1": "2026-12-18T20:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140513",
@@ -10140,11 +10140,11 @@
        "NOMBRE_FUERA": "LA PUNXA , CLUB DE FUTBOL  A",
        "ESCUDO_FUERA": "00100_0000816144_punxa_200.png",
        "CAMPO": "CAMP DE FUTBOL CLUB CENTRE ESPORTIU VEDRUNA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "4",
+       "GOLES_FUERA": "4",
        "COMIENZO1": "2026-12-19T15:15:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140514",
@@ -10160,7 +10160,7 @@
        "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-19T16:30:00",
        "CERRADA": "1",
-       "ESTADO": "0"
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140517",
@@ -10172,11 +10172,11 @@
        "NOMBRE_FUERA": "PALAMOS CLUB DE FUTBOL B",
        "ESCUDO_FUERA": "00100_0000654696_palamos_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE CASSÀ DE LA SELVA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "3",
        "COMIENZO1": "2026-12-19T16:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140518",
@@ -10188,11 +10188,11 @@
        "NOMBRE_FUERA": "RIUDELLOTS CLUB ESPORTIU  A",
        "ESCUDO_FUERA": "00100_0001025623_RIUDELLOTSCE_LOGOS.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE CASTELL D´ARO",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-19T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140519",
@@ -10204,11 +10204,11 @@
        "NOMBRE_FUERA": "SANT NARCIS, CLUB ATLÈTIC  A",
        "ESCUDO_FUERA": "00100_0001098683_sn.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE VILOBÍ D´ONYAR",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "1",
        "COMIENZO1": "2026-12-19T17:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4140515",
@@ -10220,11 +10220,11 @@
        "NOMBRE_FUERA": "GIRONA, F.C. C",
        "ESCUDO_FUERA": "00100_0000956159_5282_GironaFC_200.png",
        "CAMPO": "CAMP DE FUTBOL ZEM JOSEP MASSOT I SAIS ANNEX 1",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "5",
+       "GOLES_FUERA": "2",
        "COMIENZO1": "2026-12-19T19:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       }
      ],
      "12": [
@@ -11943,12 +11943,12 @@
     "data": [
      {
       "position": "1",
-      "points": "26.00",
-      "played": 10,
-      "won": 8,
+      "points": "29.00",
+      "played": 11,
+      "won": 9,
       "drawn": 2,
       "lost": 0,
-      "goalsFor": "43",
+      "goalsFor": "45",
       "goalsAgainst": "9",
       "team": {
        "name": "ARO, C.E. A",
@@ -11957,10 +11957,6 @@
       },
       "form": [
        {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-17T00:00:00.000Z",
         "result": "G"
        },
@@ -11975,18 +11971,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "2",
-      "points": "26.00",
-      "played": 10,
-      "won": 8,
+      "points": "29.00",
+      "played": 11,
+      "won": 9,
       "drawn": 2,
       "lost": 0,
-      "goalsFor": "28",
-      "goalsAgainst": "6",
+      "goalsFor": "30",
+      "goalsAgainst": "7",
       "team": {
        "name": "VILOBI FUTBOL CLUB A",
        "logo": "00100_0001163070_VilobiPNG2.png",
@@ -11994,10 +11994,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
        },
@@ -12012,18 +12008,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "3",
-      "points": "22.00",
-      "played": 10,
-      "won": 7,
+      "points": "25.00",
+      "played": 11,
+      "won": 8,
       "drawn": 1,
       "lost": 2,
-      "goalsFor": "32",
-      "goalsAgainst": "20",
+      "goalsFor": "37",
+      "goalsAgainst": "22",
       "team": {
        "name": "GLOBAL-PALAMOS C.F. A",
        "logo": "00100_0000956155_5327_ClobalPalamosCF_200.png",
@@ -12031,10 +12031,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
        },
@@ -12049,28 +12045,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "4",
-      "points": "19.00",
-      "played": 10,
-      "won": 6,
+      "points": "22.00",
+      "played": 11,
+      "won": 7,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": "37",
-      "goalsAgainst": "19",
+      "goalsFor": "40",
+      "goalsAgainst": "21",
       "team": {
        "name": "PALAMOS CLUB DE FUTBOL B",
        "logo": "00100_0000654696_palamos_200x200.png",
        "teamId": "47004385"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "P"
@@ -12086,28 +12082,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "5",
-      "points": "18.00",
-      "played": 10,
+      "points": "19.00",
+      "played": 11,
       "won": 6,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 4,
-      "goalsFor": "26",
-      "goalsAgainst": "24",
+      "goalsFor": "30",
+      "goalsAgainst": "28",
       "team": {
        "name": "LA PUNXA , CLUB DE FUTBOL  A",
        "logo": "00100_0000816144_punxa_200.png",
        "teamId": "40711302"
       },
       "form": [
-       {
-        "date": "2026-11-11T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
@@ -12123,18 +12119,22 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "E"
        }
       ]
      },
      {
       "position": "6",
       "points": "17.00",
-      "played": 10,
+      "played": 11,
       "won": 5,
       "drawn": 2,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": "26",
-      "goalsAgainst": "15",
+      "goalsAgainst": "17",
       "team": {
        "name": "RIUDELLOTS CLUB ESPORTIU  A",
        "logo": "00100_0001025623_RIUDELLOTSCE_LOGOS.png",
@@ -12142,10 +12142,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
        },
@@ -12160,18 +12156,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "7",
-      "points": "14.00",
-      "played": 10,
+      "points": "15.00",
+      "played": 11,
       "won": 4,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 4,
-      "goalsFor": "23",
-      "goalsAgainst": "27",
+      "goalsFor": "27",
+      "goalsAgainst": "31",
       "team": {
        "name": "UNIÓ GIRONA A.C.E. A",
        "logo": "00100_0000665462_uniogirona_200x200.png",
@@ -12179,10 +12179,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
-       {
         "date": "2026-11-13T00:00:00.000Z",
         "result": "G"
        },
@@ -12197,92 +12193,22 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "E"
        }
       ]
      },
      {
       "position": "8",
-      "points": "11.00",
-      "played": 10,
-      "won": 3,
-      "drawn": 2,
-      "lost": 5,
-      "goalsFor": "12",
-      "goalsAgainst": "16",
-      "team": {
-       "name": "GIRONA, F.C. C",
-       "logo": "00100_0000956159_5282_GironaFC_200.png",
-       "teamId": "58137461"
-      },
-      "form": [
-       {
-        "date": "2026-11-11T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "P"
-       }
-      ]
-     },
-     {
-      "position": "9",
-      "points": "10.00",
-      "played": 10,
-      "won": 2,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": "14",
-      "goalsAgainst": "20",
-      "team": {
-       "name": "SANT NARCIS, CLUB ATLÈTIC  A",
-       "logo": "00100_0001098683_sn.png",
-       "teamId": "54312621"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "E"
-       }
-      ]
-     },
-     {
-      "position": "10",
-      "points": "10.00",
-      "played": 10,
-      "won": 3,
+      "points": "13.00",
+      "played": 11,
+      "won": 4,
       "drawn": 1,
       "lost": 6,
-      "goalsFor": "24",
-      "goalsAgainst": "29",
+      "goalsFor": "28",
+      "goalsAgainst": "31",
       "team": {
        "name": "LLAGOSTERA, U.E. B",
        "logo": "00100_0001107669_Escutuellagostera.png",
@@ -12290,10 +12216,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "P"
        },
@@ -12308,91 +12230,95 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-18T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "9",
+      "points": "11.00",
+      "played": 11,
+      "won": 3,
+      "drawn": 2,
+      "lost": 6,
+      "goalsFor": "14",
+      "goalsAgainst": "21",
+      "team": {
+       "name": "GIRONA, F.C. C",
+       "logo": "00100_0000956159_5282_GironaFC_200.png",
+       "teamId": "58137461"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
+       }
+      ]
+     },
+     {
+      "position": "10",
+      "points": "10.00",
+      "played": 11,
+      "won": 2,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": "15",
+      "goalsAgainst": "22",
+      "team": {
+       "name": "SANT NARCIS, CLUB ATLÈTIC  A",
+       "logo": "00100_0001098683_sn.png",
+       "teamId": "54312621"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "11",
-      "points": "9.00",
-      "played": 10,
+      "points": "10.00",
+      "played": 11,
       "won": 2,
-      "drawn": 3,
-      "lost": 5,
-      "goalsFor": "26",
-      "goalsAgainst": "36",
-      "team": {
-       "name": "CASSA, U.D. B",
-       "logo": "00100_0000748761_udcassa_200x200.png",
-       "teamId": "40556456"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "P"
-       }
-      ]
-     },
-     {
-      "position": "12",
-      "points": "9.00",
-      "played": 10,
-      "won": 3,
-      "drawn": 0,
-      "lost": 7,
-      "goalsFor": "23",
-      "goalsAgainst": "39",
-      "team": {
-       "name": "CRISTINENC C.E B",
-       "logo": "00100_0001232555_cri.jpg",
-       "teamId": "58137416"
-      },
-      "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-13T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-22T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-28T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "G"
-       }
-      ]
-     },
-     {
-      "position": "13",
-      "points": "7.00",
-      "played": 10,
-      "won": 1,
       "drawn": 4,
       "lost": 5,
-      "goalsFor": "22",
+      "goalsFor": "28",
       "goalsAgainst": "37",
       "team": {
        "name": "MAS MASCORT DE PALAFRUGELL,F.C. A",
@@ -12401,10 +12327,6 @@
       },
       "form": [
        {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
-       {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "P"
        },
@@ -12419,28 +12341,102 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "12",
+      "points": "9.00",
+      "played": 11,
+      "won": 2,
+      "drawn": 3,
+      "lost": 6,
+      "goalsFor": "28",
+      "goalsAgainst": "39",
+      "team": {
+       "name": "CASSA, U.D. B",
+       "logo": "00100_0000748761_udcassa_200x200.png",
+       "teamId": "40556456"
+      },
+      "form": [
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
+       }
+      ]
+     },
+     {
+      "position": "13",
+      "points": "9.00",
+      "played": 11,
+      "won": 3,
+      "drawn": 0,
+      "lost": 8,
+      "goalsFor": "25",
+      "goalsAgainst": "43",
+      "team": {
+       "name": "CRISTINENC C.E B",
+       "logo": "00100_0001232555_cri.jpg",
+       "teamId": "58137416"
+      },
+      "form": [
+       {
+        "date": "2026-11-13T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-22T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-28T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-12T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-18T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
       "position": "14",
       "points": "0.00",
-      "played": 10,
+      "played": 11,
       "won": 0,
       "drawn": 0,
-      "lost": 10,
+      "lost": 11,
       "goalsFor": "12",
-      "goalsAgainst": "51",
+      "goalsAgainst": "57",
       "team": {
        "name": "MONELLS, A.E. B",
        "logo": "00100_0000669226_aemonells_200x200.png",
        "teamId": "54312692"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-17T00:00:00.000Z",
         "result": "P"
@@ -12455,6 +12451,10 @@
        },
        {
         "date": "2026-12-12T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
         "result": "P"
        }
       ]
@@ -12494,7 +12494,7 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": "8",
        "GOLES_FUERA": "0",
-       "COMIENZO1": "2026-10-03T16:00:00",
+       "COMIENZO1": null,
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -12613,6 +12613,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245218",
+       "JORNADA": "2",
+       "CODEQUIPO_CASA": "47012932",
+       "NOMBRE_CASA": "CASSA, U.D. B",
+       "ESCUDO_CASA": "00100_0000748761_udcassa_200x200.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE CASSÀ DE LA SELVA",
+       "GOLES_CASA": "0",
+       "GOLES_FUERA": "11",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
        "CODACTA": "4245220",
        "JORNADA": "2",
        "CODEQUIPO_CASA": "25841070",
@@ -12645,18 +12661,18 @@
        "ESTADO": "1"
       },
       {
-       "CODACTA": "4245218",
+       "CODACTA": "4245216",
        "JORNADA": "2",
-       "CODEQUIPO_CASA": "47012932",
-       "NOMBRE_CASA": "CASSA, U.D. B",
-       "ESCUDO_CASA": "00100_0000748761_udcassa_200x200.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE CASSÀ DE LA SELVA",
+       "CODEQUIPO_CASA": "54313561",
+       "NOMBRE_CASA": "ROSES CITY FUTBOL CLUB  A",
+       "ESCUDO_CASA": "00100_0000511684_rosescity.png",
+       "CODEQUIPO_FUERA": "58354562",
+       "NOMBRE_FUERA": "CABANES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000012280_escanear0001.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
        "GOLES_CASA": "0",
-       "GOLES_FUERA": "11",
-       "COMIENZO1": "2026-10-10T19:15:00",
+       "GOLES_FUERA": "4",
+       "COMIENZO1": "2026-10-11T12:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -12670,22 +12686,6 @@
        "NOMBRE_FUERA": "SILS, C.F. A",
        "ESCUDO_FUERA": "00100_0000963508_00100_0000954468_escut_sils.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. D´AMER",
-       "GOLES_CASA": "0",
-       "GOLES_FUERA": "4",
-       "COMIENZO1": "2026-10-11T12:00:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245216",
-       "JORNADA": "2",
-       "CODEQUIPO_CASA": "54313561",
-       "NOMBRE_CASA": "ROSES CITY FUTBOL CLUB  A",
-       "ESCUDO_CASA": "00100_0000511684_rosescity.png",
-       "CODEQUIPO_FUERA": "58354562",
-       "NOMBRE_FUERA": "CABANES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000012280_escanear0001.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
        "GOLES_CASA": "0",
        "GOLES_FUERA": "4",
        "COMIENZO1": "2026-10-11T12:00:00",
@@ -12743,6 +12743,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245227",
+       "JORNADA": "3",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "54391318",
+       "NOMBRE_FUERA": "L'ESCALA, F.C. A",
+       "ESCUDO_FUERA": "00100_0001021751_00100_0000820832_fcle_200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "1",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
        "CODACTA": "4245223",
        "JORNADA": "3",
        "CODEQUIPO_CASA": "58522918",
@@ -12755,22 +12771,6 @@
        "GOLES_CASA": "2",
        "GOLES_FUERA": "6",
        "COMIENZO1": "2026-10-17T16:30:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245227",
-       "JORNADA": "3",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "54391318",
-       "NOMBRE_FUERA": "L'ESCALA, F.C. A",
-       "ESCUDO_FUERA": "00100_0001021751_00100_0000820832_fcle_200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": "2",
-       "GOLES_FUERA": "1",
-       "COMIENZO1": "2026-10-17T18:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -12823,22 +12823,6 @@
        "ESTADO": "1"
       },
       {
-       "CODACTA": "4245230",
-       "JORNADA": "3",
-       "CODEQUIPO_CASA": "51267388",
-       "NOMBRE_CASA": "SILS, C.F. A",
-       "ESCUDO_CASA": "00100_0000963508_00100_0000954468_escut_sils.png",
-       "CODEQUIPO_FUERA": "58155438",
-       "NOMBRE_FUERA": "BESCANO, C.E. A",
-       "ESCUDO_FUERA": "00100_0000739644_bescano_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE LES MALLORQUINES",
-       "GOLES_CASA": "1",
-       "GOLES_FUERA": "4",
-       "COMIENZO1": "2026-10-18T17:30:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
        "CODACTA": "4245225",
        "JORNADA": "3",
        "CODEQUIPO_CASA": "58354562",
@@ -12850,6 +12834,22 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE CABANES",
        "GOLES_CASA": "4",
        "GOLES_FUERA": "0",
+       "COMIENZO1": "2026-10-18T17:30:00",
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
+       "CODACTA": "4245230",
+       "JORNADA": "3",
+       "CODEQUIPO_CASA": "51267388",
+       "NOMBRE_CASA": "SILS, C.F. A",
+       "ESCUDO_CASA": "00100_0000963508_00100_0000954468_escut_sils.png",
+       "CODEQUIPO_FUERA": "58155438",
+       "NOMBRE_FUERA": "BESCANO, C.E. A",
+       "ESCUDO_FUERA": "00100_0000739644_bescano_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE LES MALLORQUINES",
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "4",
        "COMIENZO1": "2026-10-18T17:30:00",
        "CERRADA": "1",
        "ESTADO": "1"
@@ -12873,6 +12873,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245236",
+       "JORNADA": "4",
+       "CODEQUIPO_CASA": "25841070",
+       "NOMBRE_CASA": "RIPOLL ATLETIC CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "6",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
        "CODACTA": "4245353",
        "JORNADA": "4",
        "CODEQUIPO_CASA": "58522918",
@@ -12885,22 +12901,6 @@
        "GOLES_CASA": "2",
        "GOLES_FUERA": "1",
        "COMIENZO1": "2026-10-23T21:00:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245236",
-       "JORNADA": "4",
-       "CODEQUIPO_CASA": "25841070",
-       "NOMBRE_CASA": "RIPOLL ATLETIC CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
-       "GOLES_CASA": "1",
-       "GOLES_FUERA": "6",
-       "COMIENZO1": "2026-10-25T16:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -13003,6 +13003,22 @@
        "ESTADO": "1"
       },
       {
+       "CODACTA": "4245244",
+       "JORNADA": "5",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "59408331",
+       "NOMBRE_FUERA": "REMENCES , ASSOCIACIÓ  ESPORTIVA UNIÓ  A",
+       "ESCUDO_FUERA": "00100_0001022042_pixlr_bg_result.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": "13",
+       "GOLES_FUERA": "0",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
        "CODACTA": "4245246",
        "JORNADA": "5",
        "CODEQUIPO_CASA": "7000791",
@@ -13097,22 +13113,6 @@
        "COMIENZO1": "2026-11-01T16:30:00",
        "CERRADA": "1",
        "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245244",
-       "JORNADA": "5",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "59408331",
-       "NOMBRE_FUERA": "REMENCES , ASSOCIACIÓ  ESPORTIVA UNIÓ  A",
-       "ESCUDO_FUERA": "00100_0001022042_pixlr_bg_result.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": "13",
-       "GOLES_FUERA": "0",
-       "COMIENZO1": "2026-11-01T18:45:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
       }
      ],
      "6": [
@@ -13131,6 +13131,22 @@
        "COMIENZO1": null,
        "CERRADA": "0",
        "ESTADO": "2"
+      },
+      {
+       "CODACTA": "4245253",
+       "JORNADA": "6",
+       "CODEQUIPO_CASA": "58155438",
+       "NOMBRE_CASA": "BESCANO, C.E. A",
+       "ESCUDO_CASA": "00100_0000739644_bescano_200x200.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE BESCANÓ",
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "0",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4245251",
@@ -13177,22 +13193,6 @@
        "GOLES_CASA": "4",
        "GOLES_FUERA": "2",
        "COMIENZO1": "2026-11-08T15:00:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245253",
-       "JORNADA": "6",
-       "CODEQUIPO_CASA": "58155438",
-       "NOMBRE_CASA": "BESCANO, C.E. A",
-       "ESCUDO_CASA": "00100_0000739644_bescano_200x200.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE BESCANÓ",
-       "GOLES_CASA": "1",
-       "GOLES_FUERA": "0",
-       "COMIENZO1": "2026-11-08T16:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -13263,6 +13263,22 @@
        "ESTADO": "1"
       },
       {
+       "CODACTA": "4245261",
+       "JORNADA": "7",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "28940766",
+       "NOMBRE_FUERA": "PONTENC CLUB ESP. B",
+       "ESCUDO_FUERA": "00100_0001186244_5006_PONTENC.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": "5",
+       "GOLES_FUERA": "3",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
        "CODACTA": "4245258",
        "JORNADA": "7",
        "CODEQUIPO_CASA": "58522918",
@@ -13279,22 +13295,6 @@
        "ESTADO": "1"
       },
       {
-       "CODACTA": "4245261",
-       "JORNADA": "7",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "28940766",
-       "NOMBRE_FUERA": "PONTENC CLUB ESP. B",
-       "ESCUDO_FUERA": "00100_0001186244_5006_PONTENC.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": "5",
-       "GOLES_FUERA": "3",
-       "COMIENZO1": "2026-11-14T17:30:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
        "CODACTA": "4245256",
        "JORNADA": "7",
        "CODEQUIPO_CASA": "21691274",
@@ -13307,6 +13307,22 @@
        "GOLES_CASA": "6",
        "GOLES_FUERA": "1",
        "COMIENZO1": "2026-11-14T18:00:00",
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
+       "CODACTA": "4245257",
+       "JORNADA": "7",
+       "CODEQUIPO_CASA": "54313561",
+       "NOMBRE_CASA": "ROSES CITY FUTBOL CLUB  A",
+       "ESCUDO_CASA": "00100_0000511684_rosescity.png",
+       "CODEQUIPO_FUERA": "54391318",
+       "NOMBRE_FUERA": "L'ESCALA, F.C. A",
+       "ESCUDO_FUERA": "00100_0001021751_00100_0000820832_fcle_200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
+       "GOLES_CASA": "2",
+       "GOLES_FUERA": "0",
+       "COMIENZO1": "2026-11-15T12:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -13337,22 +13353,6 @@
        "ESCUDO_FUERA": "00100_0000000258_img83152074.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
        "GOLES_CASA": "3",
-       "GOLES_FUERA": "0",
-       "COMIENZO1": "2026-11-15T12:00:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245257",
-       "JORNADA": "7",
-       "CODEQUIPO_CASA": "54313561",
-       "NOMBRE_CASA": "ROSES CITY FUTBOL CLUB  A",
-       "ESCUDO_CASA": "00100_0000511684_rosescity.png",
-       "CODEQUIPO_FUERA": "54391318",
-       "NOMBRE_FUERA": "L'ESCALA, F.C. A",
-       "ESCUDO_FUERA": "00100_0001021751_00100_0000820832_fcle_200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
-       "GOLES_CASA": "2",
        "GOLES_FUERA": "0",
        "COMIENZO1": "2026-11-15T12:00:00",
        "CERRADA": "1",
@@ -13393,6 +13393,22 @@
        "ESTADO": "2"
       },
       {
+       "CODACTA": "4245270",
+       "JORNADA": "8",
+       "CODEQUIPO_CASA": "51267388",
+       "NOMBRE_CASA": "SILS, C.F. A",
+       "ESCUDO_CASA": "00100_0000963508_00100_0000954468_escut_sils.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE LES MALLORQUINES",
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "0",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
        "CODACTA": "4245267",
        "JORNADA": "8",
        "CODEQUIPO_CASA": "59408331",
@@ -13421,22 +13437,6 @@
        "GOLES_CASA": "1",
        "GOLES_FUERA": "3",
        "COMIENZO1": "2026-11-21T18:30:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245270",
-       "JORNADA": "8",
-       "CODEQUIPO_CASA": "51267388",
-       "NOMBRE_CASA": "SILS, C.F. A",
-       "ESCUDO_CASA": "00100_0000963508_00100_0000954468_escut_sils.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE LES MALLORQUINES",
-       "GOLES_CASA": "3",
-       "GOLES_FUERA": "0",
-       "COMIENZO1": "2026-11-21T19:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
       },
@@ -13521,6 +13521,22 @@
        "COMIENZO1": null,
        "CERRADA": "0",
        "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4245278",
+       "JORNADA": "9",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "7000791",
+       "NOMBRE_FUERA": "CAL AGUIDO, A.D. A",
+       "ESCUDO_FUERA": "00100_0000000258_img83152074.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "0",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4245275",
@@ -13617,22 +13633,6 @@
        "COMIENZO1": "2026-11-29T18:05:00",
        "CERRADA": "1",
        "ESTADO": "1"
-      },
-      {
-       "CODACTA": "4245278",
-       "JORNADA": "9",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "7000791",
-       "NOMBRE_FUERA": "CAL AGUIDO, A.D. A",
-       "ESCUDO_FUERA": "00100_0000000258_img83152074.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": "3",
-       "GOLES_FUERA": "0",
-       "COMIENZO1": "2026-11-29T18:30:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
       }
      ],
      "10": [
@@ -13653,22 +13653,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245281",
-       "JORNADA": "10",
-       "CODEQUIPO_CASA": "25841070",
-       "NOMBRE_CASA": "RIPOLL ATLETIC CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
-       "CODEQUIPO_FUERA": "47012932",
-       "NOMBRE_FUERA": "CASSA, U.D. B",
-       "ESCUDO_FUERA": "00100_0000748761_udcassa_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
-       "GOLES_CASA": "3",
-       "GOLES_FUERA": "1",
-       "COMIENZO1": "2026-12-12T18:00:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
        "CODACTA": "4245287",
        "JORNADA": "10",
        "CODEQUIPO_CASA": "35037123",
@@ -13680,6 +13664,22 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE CORNELLÀ DE TERRI",
        "GOLES_CASA": "3",
        "GOLES_FUERA": "0",
+       "COMIENZO1": null,
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
+       "CODACTA": "4245281",
+       "JORNADA": "10",
+       "CODEQUIPO_CASA": "25841070",
+       "NOMBRE_CASA": "RIPOLL ATLETIC CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
+       "CODEQUIPO_FUERA": "47012932",
+       "NOMBRE_FUERA": "CASSA, U.D. B",
+       "ESCUDO_FUERA": "00100_0000748761_udcassa_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "1",
        "COMIENZO1": "2026-12-12T18:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
@@ -13701,22 +13701,6 @@
        "ESTADO": "1"
       },
       {
-       "CODACTA": "4245282",
-       "JORNADA": "10",
-       "CODEQUIPO_CASA": "59408331",
-       "NOMBRE_CASA": "REMENCES , ASSOCIACIÓ  ESPORTIVA UNIÓ  A",
-       "ESCUDO_CASA": "00100_0001022042_pixlr_bg_result.png",
-       "CODEQUIPO_FUERA": "21691274",
-       "NOMBRE_FUERA": "VALL D'EN BAS CLUB FUTBOL A",
-       "ESCUDO_FUERA": "00100_0000573792_valldenbas_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. D´AMER",
-       "GOLES_CASA": "1",
-       "GOLES_FUERA": "8",
-       "COMIENZO1": "2026-12-13T12:00:00",
-       "CERRADA": "1",
-       "ESTADO": "1"
-      },
-      {
        "CODACTA": "4245280",
        "JORNADA": "10",
        "CODEQUIPO_CASA": "54391318",
@@ -13728,6 +13712,22 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE L´ESCALA",
        "GOLES_CASA": "1",
        "GOLES_FUERA": "0",
+       "COMIENZO1": "2026-12-13T12:00:00",
+       "CERRADA": "1",
+       "ESTADO": "1"
+      },
+      {
+       "CODACTA": "4245282",
+       "JORNADA": "10",
+       "CODEQUIPO_CASA": "59408331",
+       "NOMBRE_CASA": "REMENCES , ASSOCIACIÓ  ESPORTIVA UNIÓ  A",
+       "ESCUDO_CASA": "00100_0001022042_pixlr_bg_result.png",
+       "CODEQUIPO_FUERA": "21691274",
+       "NOMBRE_FUERA": "VALL D'EN BAS CLUB FUTBOL A",
+       "ESCUDO_FUERA": "00100_0000573792_valldenbas_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. D´AMER",
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "8",
        "COMIENZO1": "2026-12-13T12:00:00",
        "CERRADA": "1",
        "ESTADO": "1"
@@ -13783,22 +13783,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245290",
-       "JORNADA": "11",
-       "CODEQUIPO_CASA": "21691274",
-       "NOMBRE_CASA": "VALL D'EN BAS CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0000573792_valldenbas_200x200.png",
-       "CODEQUIPO_FUERA": "58155438",
-       "NOMBRE_FUERA": "BESCANO, C.E. A",
-       "ESCUDO_FUERA": "00100_0000739644_bescano_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2026-12-19T15:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245295",
        "JORNADA": "11",
        "CODEQUIPO_CASA": "15549744",
@@ -13810,9 +13794,25 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE FLAÇÀ",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": "2026-12-20T12:00:00",
+       "COMIENZO1": null,
        "CERRADA": "0",
        "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4245290",
+       "JORNADA": "11",
+       "CODEQUIPO_CASA": "21691274",
+       "NOMBRE_CASA": "VALL D'EN BAS CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0000573792_valldenbas_200x200.png",
+       "CODEQUIPO_FUERA": "58155438",
+       "NOMBRE_FUERA": "BESCANO, C.E. A",
+       "ESCUDO_FUERA": "00100_0000739644_bescano_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "4",
+       "COMIENZO1": "2026-12-19T15:00:00",
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4245289",
@@ -13828,7 +13828,7 @@
        "GOLES_FUERA": null,
        "COMIENZO1": "2026-12-20T15:00:00",
        "CERRADA": "0",
-       "ESTADO": "0"
+       "ESTADO": "2"
       },
       {
        "CODACTA": "4245291",
@@ -13840,11 +13840,11 @@
        "NOMBRE_FUERA": "PONTENC CLUB ESP. B",
        "ESCUDO_FUERA": "00100_0001186244_5006_PONTENC.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2026-12-20T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "GOLES_CASA": "1",
+       "GOLES_FUERA": "2",
+       "COMIENZO1": "2026-12-20T15:30:00",
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4245293",
@@ -13856,11 +13856,11 @@
        "NOMBRE_FUERA": "CAL AGUIDO, A.D. A",
        "ESCUDO_FUERA": "00100_0000000258_img83152074.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE CABANES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "6",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-20T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4245412",
@@ -13872,11 +13872,11 @@
        "NOMBRE_FUERA": "PENYA ESPORTIVA MONTAGUT A",
        "ESCUDO_FUERA": "00100_0000656112_pemontagut_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE LES MALLORQUINES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "1",
        "COMIENZO1": "2026-12-20T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       },
       {
        "CODACTA": "4245288",
@@ -13887,31 +13887,15 @@
        "CODEQUIPO_FUERA": "25841070",
        "NOMBRE_FUERA": "RIPOLL ATLETIC CLUB FUTBOL A",
        "ESCUDO_FUERA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE L´ESCALA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
+       "CAMPO": "CAMP DE FUTBOL MPAL. NOU MIRAMAR",
+       "GOLES_CASA": "3",
+       "GOLES_FUERA": "0",
        "COMIENZO1": "2026-12-20T18:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
+       "CERRADA": "1",
+       "ESTADO": "1"
       }
      ],
      "12": [
-      {
-       "CODACTA": "4245303",
-       "JORNADA": "12",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "59177783",
-       "NOMBRE_FUERA": "SANT FELIU DE GUIXOLS C.F. A",
-       "ESCUDO_FUERA": "00100_0000817313_guixols_200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": null,
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
       {
        "CODACTA": "4245297",
        "JORNADA": "12",
@@ -14027,6 +14011,22 @@
      ],
      "13": [
       {
+       "CODACTA": "4245310",
+       "JORNADA": "13",
+       "CODEQUIPO_CASA": "58354562",
+       "NOMBRE_CASA": "CABANES, U.E. A",
+       "ESCUDO_CASA": "00100_0000012280_escanear0001.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE CABANES",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245311",
        "JORNADA": "13",
        "CODEQUIPO_CASA": "15549744",
@@ -14043,22 +14043,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245307",
-       "JORNADA": "13",
-       "CODEQUIPO_CASA": "21691274",
-       "NOMBRE_CASA": "VALL D'EN BAS CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0000573792_valldenbas_200x200.png",
-       "CODEQUIPO_FUERA": "51267388",
-       "NOMBRE_FUERA": "SILS, C.F. A",
-       "ESCUDO_FUERA": "00100_0000963508_00100_0000954468_escut_sils.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-16T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245304",
        "JORNADA": "13",
        "CODEQUIPO_CASA": "25841070",
@@ -14068,6 +14052,22 @@
        "NOMBRE_FUERA": "REMENCES , ASSOCIACIÓ  ESPORTIVA UNIÓ  A",
        "ESCUDO_FUERA": "00100_0001022042_pixlr_bg_result.png",
        "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": "2027-01-16T16:00:00",
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4245307",
+       "JORNADA": "13",
+       "CODEQUIPO_CASA": "21691274",
+       "NOMBRE_CASA": "VALL D'EN BAS CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0000573792_valldenbas_200x200.png",
+       "CODEQUIPO_FUERA": "51267388",
+       "NOMBRE_FUERA": "SILS, C.F. A",
+       "ESCUDO_FUERA": "00100_0000963508_00100_0000954468_escut_sils.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-01-16T16:00:00",
@@ -14123,22 +14123,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245310",
-       "JORNADA": "13",
-       "CODEQUIPO_CASA": "58354562",
-       "NOMBRE_CASA": "CABANES, U.E. A",
-       "ESCUDO_CASA": "00100_0000012280_escanear0001.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE CABANES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-17T12:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245305",
        "JORNADA": "13",
        "CODEQUIPO_CASA": "54391318",
@@ -14156,6 +14140,22 @@
       }
      ],
      "14": [
+      {
+       "CODACTA": "4245318",
+       "JORNADA": "14",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "58522918",
+       "NOMBRE_FUERA": "PENYA ESPORTIVA MONTAGUT A",
+       "ESCUDO_FUERA": "00100_0000656112_pemontagut_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
       {
        "CODACTA": "4245319",
        "JORNADA": "14",
@@ -14182,22 +14182,6 @@
        "NOMBRE_FUERA": "RIPOLL ATLETIC CLUB FUTBOL A",
        "ESCUDO_FUERA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE BESCANÓ",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-23T18:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245318",
-       "JORNADA": "14",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "58522918",
-       "NOMBRE_FUERA": "PENYA ESPORTIVA MONTAGUT A",
-       "ESCUDO_FUERA": "00100_0000656112_pemontagut_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-01-23T18:00:00",
@@ -14287,6 +14271,22 @@
      ],
      "15": [
       {
+       "CODACTA": "4245325",
+       "JORNADA": "15",
+       "CODEQUIPO_CASA": "54313561",
+       "NOMBRE_CASA": "ROSES CITY FUTBOL CLUB  A",
+       "ESCUDO_CASA": "00100_0000511684_rosescity.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245326",
        "JORNADA": "15",
        "CODEQUIPO_CASA": "58522918",
@@ -14367,22 +14367,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245325",
-       "JORNADA": "15",
-       "CODEQUIPO_CASA": "54313561",
-       "NOMBRE_CASA": "ROSES CITY FUTBOL CLUB  A",
-       "ESCUDO_CASA": "00100_0000511684_rosescity.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. LA VINYASSA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-01-31T12:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245327",
        "JORNADA": "15",
        "CODEQUIPO_CASA": "58354562",
@@ -14444,7 +14428,7 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": "2027-02-13T16:00:00",
+       "COMIENZO1": null,
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -14574,7 +14558,7 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": "2027-02-20T18:00:00",
+       "COMIENZO1": null,
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -14693,6 +14677,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245347",
+       "JORNADA": "18",
+       "CODEQUIPO_CASA": "54391318",
+       "NOMBRE_CASA": "L'ESCALA, F.C. A",
+       "ESCUDO_CASA": "00100_0001021751_00100_0000820832_fcle_200.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE L´ESCALA",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245345",
        "JORNADA": "18",
        "CODEQUIPO_CASA": "21691274",
@@ -14787,22 +14787,6 @@
        "COMIENZO1": "2027-02-28T18:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245347",
-       "JORNADA": "18",
-       "CODEQUIPO_CASA": "54391318",
-       "NOMBRE_CASA": "L'ESCALA, F.C. A",
-       "ESCUDO_CASA": "00100_0001021751_00100_0000820832_fcle_200.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE L´ESCALA",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-02-28T18:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
       }
      ],
      "19": [
@@ -14834,7 +14818,7 @@
        "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": "2027-03-06T18:00:00",
+       "COMIENZO1": null,
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -14953,22 +14937,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245360",
-       "JORNADA": "20",
-       "CODEQUIPO_CASA": "21691274",
-       "NOMBRE_CASA": "VALL D'EN BAS CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0000573792_valldenbas_200x200.png",
-       "CODEQUIPO_FUERA": "54313561",
-       "NOMBRE_FUERA": "ROSES CITY FUTBOL CLUB  A",
-       "ESCUDO_FUERA": "00100_0000511684_rosescity.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-03-13T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245364",
        "JORNADA": "20",
        "CODEQUIPO_CASA": "59408331",
@@ -14978,6 +14946,22 @@
        "NOMBRE_FUERA": "PORQUERES, U.E. A",
        "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. D´AMER",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4245360",
+       "JORNADA": "20",
+       "CODEQUIPO_CASA": "21691274",
+       "NOMBRE_CASA": "VALL D'EN BAS CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0000573792_valldenbas_200x200.png",
+       "CODEQUIPO_FUERA": "54313561",
+       "NOMBRE_FUERA": "ROSES CITY FUTBOL CLUB  A",
+       "ESCUDO_FUERA": "00100_0000511684_rosescity.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-03-13T16:00:00",
@@ -15083,6 +15067,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245373",
+       "JORNADA": "21",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "58155438",
+       "NOMBRE_FUERA": "BESCANO, C.E. A",
+       "ESCUDO_FUERA": "00100_0000739644_bescano_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245370",
        "JORNADA": "21",
        "CODEQUIPO_CASA": "58522918",
@@ -15095,22 +15095,6 @@
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-03-20T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245373",
-       "JORNADA": "21",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "58155438",
-       "NOMBRE_FUERA": "BESCANO, C.E. A",
-       "ESCUDO_FUERA": "00100_0000739644_bescano_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-03-20T18:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -15213,6 +15197,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245381",
+       "JORNADA": "22",
+       "CODEQUIPO_CASA": "28940766",
+       "NOMBRE_CASA": "PONTENC CLUB ESP. B",
+       "ESCUDO_CASA": "00100_0001186244_5006_PONTENC.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE PONT MAJOR",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245378",
        "JORNADA": "22",
        "CODEQUIPO_CASA": "25841070",
@@ -15307,22 +15307,6 @@
        "COMIENZO1": "2027-04-04T18:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245381",
-       "JORNADA": "22",
-       "CODEQUIPO_CASA": "28940766",
-       "NOMBRE_CASA": "PONTENC CLUB ESP. B",
-       "ESCUDO_CASA": "00100_0001186244_5006_PONTENC.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE PONT MAJOR",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-04-04T18:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
       }
      ],
      "23": [
@@ -15336,6 +15320,22 @@
        "NOMBRE_FUERA": "PONTENC CLUB ESP. B",
        "ESCUDO_FUERA": "00100_0001186244_5006_PONTENC.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. JOSEP SUNYER I ARXER",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4245390",
+       "JORNADA": "23",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "51267388",
+       "NOMBRE_FUERA": "SILS, C.F. A",
+       "ESCUDO_FUERA": "00100_0000963508_00100_0000954468_escut_sils.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": null,
@@ -15371,22 +15371,6 @@
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-04-10T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245390",
-       "JORNADA": "23",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "51267388",
-       "NOMBRE_FUERA": "SILS, C.F. A",
-       "ESCUDO_FUERA": "00100_0000963508_00100_0000954468_escut_sils.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-04-10T18:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -15473,6 +15457,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245398",
+       "JORNADA": "24",
+       "CODEQUIPO_CASA": "7000791",
+       "NOMBRE_CASA": "CAL AGUIDO, A.D. A",
+       "ESCUDO_CASA": "00100_0000000258_img83152074.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. CA LA GUIDÓ-PEDRO ALIA DORADO",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245393",
        "JORNADA": "24",
        "CODEQUIPO_CASA": "25841070",
@@ -15537,22 +15537,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245398",
-       "JORNADA": "24",
-       "CODEQUIPO_CASA": "7000791",
-       "NOMBRE_CASA": "CAL AGUIDO, A.D. A",
-       "ESCUDO_CASA": "00100_0000000258_img83152074.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. CA LA GUIDÓ-PEDRO ALIA DORADO",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-04-18T12:15:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245392",
        "JORNADA": "24",
        "CODEQUIPO_CASA": "54391318",
@@ -15596,6 +15580,22 @@
        "NOMBRE_FUERA": "CAL AGUIDO, A.D. A",
        "ESCUDO_FUERA": "00100_0000000258_img83152074.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. JOSEP SUNYER I ARXER",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
+       "CODACTA": "4245407",
+       "JORNADA": "25",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "35037123",
+       "NOMBRE_FUERA": "CORNELLA TERRI, A.E. A",
+       "ESCUDO_FUERA": "00100_0000649646_cornellaterri_200x200.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": null,
@@ -15647,22 +15647,6 @@
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-04-24T17:30:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245407",
-       "JORNADA": "25",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "35037123",
-       "NOMBRE_FUERA": "CORNELLA TERRI, A.E. A",
-       "ESCUDO_FUERA": "00100_0000649646_cornellaterri_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-04-24T18:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -15733,6 +15717,22 @@
        "ESTADO": "0"
       },
       {
+       "CODACTA": "4245415",
+       "JORNADA": "26",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "15549744",
+       "NOMBRE_FUERA": "LA PERA, U.E. A",
+       "ESCUDO_FUERA": "00100_0000205346_imgres.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245408",
        "JORNADA": "26",
        "CODEQUIPO_CASA": "25841070",
@@ -15777,22 +15777,6 @@
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-05-01T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245415",
-       "JORNADA": "26",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "15549744",
-       "NOMBRE_FUERA": "LA PERA, U.E. A",
-       "ESCUDO_FUERA": "00100_0000205346_imgres.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-05-01T18:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -15847,18 +15831,18 @@
      ],
      "27": [
       {
-       "CODACTA": "4245423",
+       "CODACTA": "4245296",
        "JORNADA": "27",
-       "CODEQUIPO_CASA": "59177783",
-       "NOMBRE_CASA": "SANT FELIU DE GUIXOLS C.F. A",
-       "ESCUDO_CASA": "00100_0000817313_guixols_200.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. JOSEP SUNYER I ARXER",
+       "CODEQUIPO_CASA": "25841070",
+       "NOMBRE_CASA": "RIPOLL ATLETIC CLUB FUTBOL A",
+       "ESCUDO_CASA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
+       "CODEQUIPO_FUERA": "15549744",
+       "NOMBRE_FUERA": "LA PERA, U.E. A",
+       "ESCUDO_FUERA": "00100_0000205346_imgres.png",
+       "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
-       "COMIENZO1": null,
+       "COMIENZO1": "2027-05-08T16:00:00",
        "CERRADA": "0",
        "ESTADO": "0"
       },
@@ -15872,22 +15856,6 @@
        "NOMBRE_FUERA": "PONTENC CLUB ESP. B",
        "ESCUDO_FUERA": "00100_0001186244_5006_PONTENC.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT ESTEVE D´EN BAS",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-05-08T16:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245296",
-       "JORNADA": "27",
-       "CODEQUIPO_CASA": "25841070",
-       "NOMBRE_CASA": "RIPOLL ATLETIC CLUB FUTBOL A",
-       "ESCUDO_CASA": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
-       "CODEQUIPO_FUERA": "15549744",
-       "NOMBRE_FUERA": "LA PERA, U.E. A",
-       "ESCUDO_FUERA": "00100_0000205346_imgres.png",
-       "CAMPO": "CAMP DE FUTBOL ZEM DE RIPOLL (1)",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-05-08T16:00:00",
@@ -15977,6 +15945,22 @@
      ],
      "28": [
       {
+       "CODACTA": "4245430",
+       "JORNADA": "28",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "58354562",
+       "NOMBRE_FUERA": "CABANES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000012280_escanear0001.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245431",
        "JORNADA": "28",
        "CODEQUIPO_CASA": "59177783",
@@ -16041,22 +16025,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245430",
-       "JORNADA": "28",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "58354562",
-       "NOMBRE_FUERA": "CABANES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000012280_escanear0001.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-05-15T18:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245428",
        "JORNADA": "28",
        "CODEQUIPO_CASA": "7000791",
@@ -16106,6 +16074,22 @@
       }
      ],
      "29": [
+      {
+       "CODACTA": "4245438",
+       "JORNADA": "29",
+       "CODEQUIPO_CASA": "58522918",
+       "NOMBRE_CASA": "PENYA ESPORTIVA MONTAGUT A",
+       "ESCUDO_CASA": "00100_0000656112_pemontagut_200x200.png",
+       "CODEQUIPO_FUERA": "58923037",
+       "NOMBRE_FUERA": "PORQUERES, U.E. A",
+       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
+       "CAMPO": "CAMP D´ESPORTS MPAL. DE MONTAGUT",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
       {
        "CODACTA": "4245439",
        "JORNADA": "29",
@@ -16171,22 +16155,6 @@
        "ESTADO": "0"
       },
       {
-       "CODACTA": "4245438",
-       "JORNADA": "29",
-       "CODEQUIPO_CASA": "58522918",
-       "NOMBRE_CASA": "PENYA ESPORTIVA MONTAGUT A",
-       "ESCUDO_CASA": "00100_0000656112_pemontagut_200x200.png",
-       "CODEQUIPO_FUERA": "58923037",
-       "NOMBRE_FUERA": "PORQUERES, U.E. A",
-       "ESCUDO_FUERA": "00100_0000674209_porqueres_200x200.png",
-       "CAMPO": "CAMP D´ESPORTS MPAL. DE MONTAGUT",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-05-22T17:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
        "CODACTA": "4245435",
        "JORNADA": "29",
        "CODEQUIPO_CASA": "47012932",
@@ -16237,6 +16205,22 @@
      ],
      "30": [
       {
+       "CODACTA": "4245445",
+       "JORNADA": "30",
+       "CODEQUIPO_CASA": "58923037",
+       "NOMBRE_CASA": "PORQUERES, U.E. A",
+       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
+       "CODEQUIPO_FUERA": "54313561",
+       "NOMBRE_FUERA": "ROSES CITY FUTBOL CLUB  A",
+       "ESCUDO_FUERA": "00100_0000511684_rosescity.png",
+       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
+       "GOLES_CASA": null,
+       "GOLES_FUERA": null,
+       "COMIENZO1": null,
+       "CERRADA": "0",
+       "ESTADO": "0"
+      },
+      {
        "CODACTA": "4245446",
        "JORNADA": "30",
        "CODEQUIPO_CASA": "59177783",
@@ -16278,22 +16262,6 @@
        "NOMBRE_FUERA": "VALL D'EN BAS CLUB FUTBOL A",
        "ESCUDO_FUERA": "00100_0000573792_valldenbas_200x200.png",
        "CAMPO": "CAMP DE FUTBOL MPAL. DE CORNELLÀ DE TERRI",
-       "GOLES_CASA": null,
-       "GOLES_FUERA": null,
-       "COMIENZO1": "2027-05-29T18:00:00",
-       "CERRADA": "0",
-       "ESTADO": "0"
-      },
-      {
-       "CODACTA": "4245445",
-       "JORNADA": "30",
-       "CODEQUIPO_CASA": "58923037",
-       "NOMBRE_CASA": "PORQUERES, U.E. A",
-       "ESCUDO_CASA": "00100_0000674209_porqueres_200x200.png",
-       "CODEQUIPO_FUERA": "54313561",
-       "NOMBRE_FUERA": "ROSES CITY FUTBOL CLUB  A",
-       "ESCUDO_FUERA": "00100_0000511684_rosescity.png",
-       "CAMPO": "CAMP DE FUTBOL MPAL. DE MIÀNIGUES",
        "GOLES_CASA": null,
        "GOLES_FUERA": null,
        "COMIENZO1": "2027-05-29T18:00:00",
@@ -16371,12 +16339,12 @@
     "data": [
      {
       "position": "1",
-      "points": "28.00",
-      "played": 10,
-      "won": 9,
+      "points": "31.00",
+      "played": 11,
+      "won": 10,
       "drawn": 1,
       "lost": 0,
-      "goalsFor": "54",
+      "goalsFor": "60",
       "goalsAgainst": "3",
       "team": {
        "name": "CABANES, U.E. A",
@@ -16384,10 +16352,6 @@
        "teamId": "58354562"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "G"
@@ -16403,17 +16367,58 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
       "position": "2",
-      "points": "23.00",
-      "played": 10,
-      "won": 7,
+      "points": "25.00",
+      "played": 9,
+      "won": 8,
+      "drawn": 1,
+      "lost": 0,
+      "goalsFor": "27",
+      "goalsAgainst": "7",
+      "team": {
+       "name": "PONTENC CLUB ESP. B",
+       "logo": "00100_0001186244_5006_PONTENC.png",
+       "teamId": "28940766"
+      },
+      "form": [
+       {
+        "date": "2026-11-08T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-14T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-29T00:00:00.000Z",
+        "result": "E"
+       },
+       {
+        "date": "2026-12-13T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "3",
+      "points": "20.00",
+      "played": 9,
+      "won": 6,
       "drawn": 2,
       "lost": 1,
-      "goalsFor": "30",
+      "goalsFor": "27",
       "goalsAgainst": "6",
       "team": {
        "name": "CORNELLA TERRI, A.E. A",
@@ -16444,98 +16449,20 @@
       ]
      },
      {
-      "position": "3",
-      "points": "22.00",
-      "played": 9,
-      "won": 7,
-      "drawn": 1,
-      "lost": 1,
-      "goalsFor": "28",
-      "goalsAgainst": "11",
-      "team": {
-       "name": "PONTENC CLUB ESP. B",
-       "logo": "00100_0001186244_5006_PONTENC.png",
-       "teamId": "28940766"
-      },
-      "form": [
-       {
-        "date": "2026-10-31T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-29T00:00:00.000Z",
-        "result": "E"
-       },
-       {
-        "date": "2026-12-13T00:00:00.000Z",
-        "result": "G"
-       }
-      ]
-     },
-     {
       "position": "4",
-      "points": "21.00",
-      "played": 10,
-      "won": 7,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": "48",
-      "goalsAgainst": "12",
-      "team": {
-       "name": "PORQUERES, U.E. A",
-       "logo": "00100_0000674209_porqueres_200x200.png",
-       "teamId": "58923037"
-      },
-      "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-14T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-29T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-12-12T00:00:00.000Z",
-        "result": "P"
-       }
-      ]
-     },
-     {
-      "position": "5",
       "points": "18.00",
-      "played": 9,
+      "played": 10,
       "won": 6,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": "31",
-      "goalsAgainst": "16",
+      "lost": 4,
+      "goalsFor": "32",
+      "goalsAgainst": "18",
       "team": {
        "name": "ROSES CITY FUTBOL CLUB  A",
        "logo": "00100_0000511684_rosescity.png",
        "teamId": "54313561"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "G"
@@ -16551,28 +16478,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
-      "position": "6",
+      "position": "5",
       "points": "17.00",
       "played": 9,
       "won": 5,
       "drawn": 2,
       "lost": 2,
-      "goalsFor": "22",
-      "goalsAgainst": "14",
+      "goalsFor": "25",
+      "goalsAgainst": "17",
       "team": {
        "name": "BESCANO, C.E. A",
        "logo": "00100_0000739644_bescano_200x200.png",
        "teamId": "58155438"
       },
       "form": [
-       {
-        "date": "2026-11-13T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "G"
@@ -16588,65 +16515,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
-      "position": "7",
-      "points": "15.00",
+      "position": "6",
+      "points": "16.00",
       "played": 9,
       "won": 5,
-      "drawn": 0,
-      "lost": 4,
-      "goalsFor": "16",
-      "goalsAgainst": "15",
-      "team": {
-       "name": "SILS, C.F. A",
-       "logo": "00100_0000963508_00100_0000954468_escut_sils.png",
-       "teamId": "51267388"
-      },
-      "form": [
-       {
-        "date": "2026-11-01T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-11-15T00:00:00.000Z",
-        "result": "P"
-       },
-       {
-        "date": "2026-11-21T00:00:00.000Z",
-        "result": "G"
-       },
-       {
-        "date": "2026-12-13T00:00:00.000Z",
-        "result": "P"
-       }
-      ]
-     },
-     {
-      "position": "8",
-      "points": "13.00",
-      "played": 9,
-      "won": 4,
       "drawn": 1,
-      "lost": 4,
-      "goalsFor": "15",
-      "goalsAgainst": "20",
+      "lost": 3,
+      "goalsFor": "17",
+      "goalsAgainst": "18",
       "team": {
        "name": "L'ESCALA, F.C. A",
        "logo": "00100_0001021751_00100_0000820832_fcle_200.png",
        "teamId": "54391318"
       },
       "form": [
-       {
-        "date": "2026-11-15T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-20T00:00:00.000Z",
         "result": "G"
@@ -16662,28 +16552,65 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
        }
       ]
      },
      {
-      "position": "9",
+      "position": "7",
+      "points": "15.00",
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "goalsFor": "16",
+      "goalsAgainst": "16",
+      "team": {
+       "name": "SILS, C.F. A",
+       "logo": "00100_0000963508_00100_0000954468_escut_sils.png",
+       "teamId": "51267388"
+      },
+      "form": [
+       {
+        "date": "2026-11-08T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-11-15T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-11-21T00:00:00.000Z",
+        "result": "G"
+       },
+       {
+        "date": "2026-12-13T00:00:00.000Z",
+        "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "G"
+       }
+      ]
+     },
+     {
+      "position": "8",
       "points": "11.00",
       "played": 9,
       "won": 3,
       "drawn": 2,
       "lost": 4,
-      "goalsFor": "14",
-      "goalsAgainst": "24",
+      "goalsFor": "13",
+      "goalsAgainst": "21",
       "team": {
        "name": "RIPOLL ATLETIC CLUB FUTBOL A",
        "logo": "00100_0000272464_13095933_1731439670402369_8477283711072030434_n.png",
        "teamId": "25841070"
       },
       "form": [
-       {
-        "date": "2026-11-07T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
@@ -16699,28 +16626,28 @@
        {
         "date": "2026-12-12T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
-      "position": "10",
+      "position": "9",
       "points": "10.00",
-      "played": 10,
+      "played": 11,
       "won": 3,
       "drawn": 1,
-      "lost": 6,
-      "goalsFor": "18",
-      "goalsAgainst": "37",
+      "lost": 7,
+      "goalsFor": "19",
+      "goalsAgainst": "40",
       "team": {
        "name": "PENYA ESPORTIVA MONTAGUT A",
        "logo": "00100_0000656112_pemontagut_200x200.png",
        "teamId": "58522918"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "E"
@@ -16736,28 +16663,28 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
-      "position": "11",
+      "position": "10",
       "points": "10.00",
       "played": 9,
       "won": 3,
       "drawn": 1,
       "lost": 5,
-      "goalsFor": "22",
-      "goalsAgainst": "28",
+      "goalsFor": "25",
+      "goalsAgainst": "24",
       "team": {
        "name": "VALL D'EN BAS CLUB FUTBOL A",
        "logo": "00100_0000573792_valldenbas_200x200.png",
        "teamId": "21691274"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "G"
-       },
        {
         "date": "2026-11-14T00:00:00.000Z",
         "result": "G"
@@ -16773,11 +16700,15 @@
        {
         "date": "2026-12-13T00:00:00.000Z",
         "result": "G"
+       },
+       {
+        "date": "2026-12-19T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
-      "position": "12",
+      "position": "11",
       "points": "9.00",
       "played": 10,
       "won": 3,
@@ -16814,24 +16745,20 @@
       ]
      },
      {
-      "position": "13",
+      "position": "12",
       "points": "4.00",
       "played": 9,
       "won": 1,
       "drawn": 1,
       "lost": 7,
       "goalsFor": "10",
-      "goalsAgainst": "27",
+      "goalsAgainst": "30",
       "team": {
        "name": "CAL AGUIDO, A.D. A",
        "logo": "00100_0000000258_img83152074.png",
        "teamId": "7000791"
       },
       "form": [
-       {
-        "date": "2026-11-08T00:00:00.000Z",
-        "result": "P"
-       },
        {
         "date": "2026-11-15T00:00:00.000Z",
         "result": "P"
@@ -16847,18 +16774,22 @@
        {
         "date": "2026-11-29T00:00:00.000Z",
         "result": "P"
+       },
+       {
+        "date": "2026-12-20T00:00:00.000Z",
+        "result": "P"
        }
       ]
      },
      {
-      "position": "14",
+      "position": "13",
       "points": "3.00",
-      "played": 9,
+      "played": 8,
       "won": 1,
       "drawn": 0,
-      "lost": 8,
+      "lost": 7,
       "goalsFor": "10",
-      "goalsAgainst": "53",
+      "goalsAgainst": "42",
       "team": {
        "name": "CASSA, U.D. B",
        "logo": "00100_0000748761_udcassa_200x200.png",
@@ -16888,14 +16819,14 @@
       ]
      },
      {
-      "position": "15",
+      "position": "14",
       "points": "0.00",
-      "played": 9,
+      "played": 8,
       "won": 0,
       "drawn": 0,
-      "lost": 9,
+      "lost": 8,
       "goalsFor": "3",
-      "goalsAgainst": "55",
+      "goalsAgainst": "42",
       "team": {
        "name": "REMENCES , ASSOCIACIÓ  ESPORTIVA UNIÓ  A",
        "logo": "00100_0001022042_pixlr_bg_result.png",
