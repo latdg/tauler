@@ -1513,6 +1513,7 @@ def recarrega_registres():
             llista = None
         if RECARREGA_NAP_FALLAT or llista is None:
             fallat = True
+        if RECARREGA_NAP_FALLAT or not llista:   # 22.12.2026: si falla o respon buit, es conserva el que hi ha
             llista = desats.get(clau) or llista or []
         nous[clau] = [dict(p) for p in llista]
     RECARREGA_NAP_FALLAT = fallat
