@@ -1196,7 +1196,7 @@ def pollen():
 #   1. ICAEN (dades obertes de la Generalitat, estacions semiràpides o més).
 #   2. Registre estatal del MITERD (fitxer DATEX II de la DGT, molt gran).
 #   3. OpenStreetMap (punts que hi afegeixi qualsevol, també La TdG).
-# Si el registre estatal falla, es torna a provar l'endemà.
+# Si un registre falla, es torna a provar al cap d'un mes (22.12.2026).
 # -----------------------------------------------------------------------------
 RECARREGA_VERSIO = "21-nissan"
 RECARREGA_MUNICIPIS = [
@@ -1458,7 +1458,7 @@ def recarrega_osm():
                 break
         if dades is None:
             global RECARREGA_NAP_FALLAT
-            RECARREGA_NAP_FALLAT = True     # es tornarà a provar l'endemà
+            RECARREGA_NAP_FALLAT = True
             print(f"⚠️ recàrrega: OpenStreetMap no respon ({mun['nom']})", file=sys.stderr)
             continue
         for e in dades.get("elements", []):
@@ -1491,7 +1491,7 @@ def recarrega_osm():
 def recarrega_registres():
     """12.11.2026: torna (icaen, nap, osm). Fa servir els guardats si tenen menys de
     RECARREGA_DIES_REGISTRES dies; si no, els baixa. Si una font falla, se'n fa servir
-    la còpia guardada i es torna a provar l'endemà."""
+    la còpia guardada i no es torna a provar fins al mes següent (22.12.2026)."""
     global RECARREGA_NAP_FALLAT, RECARREGA_REGISTRES_NOUS
     desats = RECARREGA_REGISTRES or {}
     try:
@@ -1524,8 +1524,9 @@ def recarrega_registres():
             for p in nous[k]:
                 if clau_punt(p) not in abans:
                     print(f"🆕 recàrrega: punt nou al registre {k}: {p.get('m')} · {p.get('t')}")
-    # Si alguna font ha fallat, es manté la data dels guardats perquè es torni a baixar l'endemà.
-    nous["data"] = desats.get("data", "2000-01-01T00:00:00+00:00") if fallat else ara().isoformat()
+    # 22.12.2026: encara que alguna font falli, no es torna a provar fins al mes següent
+    # (mentrestant se'n fa servir la còpia guardada).
+    nous["data"] = ara().isoformat()
     RECARREGA_REGISTRES_NOUS = nous
     return ([dict(p) for p in nous[k]] for k in ("icaen", "nap", "osm"))
 
@@ -2974,9 +2975,6 @@ def calcula():
             print(f"✅ {nom}" if resultat[nom] is not None else f"— {nom}: sense dades (el bloc no surt)")
             if nom in CADA_MINUTS:
                 moment = ara()
-                # Si el registre estatal ha fallat, la recàrrega es torna a provar l'endemà.
-                if nom == "recarrega" and RECARREGA_NAP_FALLAT:
-                    moment -= dt.timedelta(minutes=CADA_MINUTS[nom] - 24 * 60)
                 nous_moments[nom] = moment.isoformat()
                 if nom == "pollen" and POLLEN_SETMANA:
                     nous_moments["pollen_setmana"] = POLLEN_SETMANA
