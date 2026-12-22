@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-21T18:08:36+00:00",
+ "generat": "2026-12-22T14:53:56+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,28 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-12-21T18:08:57+00:00",
+  "quan": "2026-12-22T14:54:17+00:00",
   "dies": [
-   {
-    "data": "2026-12-18",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 18/12/2026",
-    "farmacies": [
-     {
-      "farmacia": "PUIGBERT ESTEVAN, C.B",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 20:00",
-      "adreca": "Plaça Jacint Verdaguer, 1",
-      "telefon": "674038640"
-     },
-     {
-      "farmacia": "ESTER COLL BRUNET",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "20:00 - 09:15 (dia seg.)",
-      "adreca": "C/Josep Irla, 14",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-12-19",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 19/12/2026",
@@ -144,6 +124,19 @@
    {
     "data": "2026-12-27",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 27/12/2026",
+    "farmacies": [
+     {
+      "farmacia": "J. GISPERT DOMÈNECH",
+      "poblacio": "VULPELLAC",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "C/Carme Carles, 16",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-28",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 28/12/2026",
     "farmacies": [
      {
       "farmacia": "J. GISPERT DOMÈNECH",
@@ -663,7 +656,7 @@
   }
  },
  "consum": {
-  "actualitzat": "2025-12-17T17:26:09+00:00",
+  "actualitzat": "2026-12-22T09:41:03+00:00",
   "municipis": {
    "17022": [
     {
@@ -679,123 +672,134 @@
     },
     {
      "any": 2014,
-     "total": 27690713,
+     "total": 27695950,
      "sectors": {
       "PRIMARI": 58195,
       "INDUSTRIAL": 2670266,
       "CONSTRUCCIO I OBRES PUBLIQUES": 124802,
-      "SERVEIS": 12622599,
+      "SERVEIS": 12627836,
       "USOS DOMESTICS": 12214851
      }
     },
     {
      "any": 2015,
-     "total": 27369679,
+     "total": 27375743,
      "sectors": {
       "PRIMARI": 62782,
       "INDUSTRIAL": 1352770,
       "CONSTRUCCIO I OBRES PUBLIQUES": 122952,
-      "SERVEIS": 13112608,
+      "SERVEIS": 13118672,
       "USOS DOMESTICS": 12718567
      }
     },
     {
      "any": 2016,
-     "total": 27645854,
+     "total": 27649327,
      "sectors": {
       "PRIMARI": 70886,
       "INDUSTRIAL": 1383708,
       "CONSTRUCCIO I OBRES PUBLIQUES": 107072,
-      "SERVEIS": 13191144,
+      "SERVEIS": 13194617,
       "USOS DOMESTICS": 12893044
      }
     },
     {
      "any": 2017,
-     "total": 27868404,
+     "total": 27870080,
      "sectors": {
       "PRIMARI": 75178,
       "INDUSTRIAL": 1624430,
       "CONSTRUCCIO I OBRES PUBLIQUES": 68700,
-      "SERVEIS": 13193748,
+      "SERVEIS": 13195424,
       "USOS DOMESTICS": 12906348
      }
     },
     {
      "any": 2018,
-     "total": 28368745,
+     "total": 28369526,
      "sectors": {
       "PRIMARI": 74855,
       "INDUSTRIAL": 1692566,
       "CONSTRUCCIO I OBRES PUBLIQUES": 123736,
-      "SERVEIS": 13331017,
-      "USOS DOMESTICS": 13146571
+      "SERVEIS": 13331721,
+      "USOS DOMESTICS": 13146648
      }
     },
     {
      "any": 2019,
-     "total": 28159436,
+     "total": 28154977,
      "sectors": {
-      "PRIMARI": 73199,
+      "PRIMARI": 73247,
       "INDUSTRIAL": 1695154,
       "CONSTRUCCIO I OBRES PUBLIQUES": 161906,
-      "SERVEIS": 13217452,
-      "USOS DOMESTICS": 13011725
+      "SERVEIS": 13212338,
+      "USOS DOMESTICS": 13012332
      }
     },
     {
      "any": 2020,
-     "total": 27286691,
+     "total": 27280714,
      "sectors": {
-      "PRIMARI": 59651,
+      "PRIMARI": 61100,
       "INDUSTRIAL": 1388413,
       "CONSTRUCCIO I OBRES PUBLIQUES": 159149,
-      "SERVEIS": 12092213,
-      "USOS DOMESTICS": 13587265
+      "SERVEIS": 12083600,
+      "USOS DOMESTICS": 13588452
      }
     },
     {
      "any": 2021,
-     "total": 27302075,
+     "total": 27335000,
      "sectors": {
-      "PRIMARI": 66459,
-      "INDUSTRIAL": 1481933,
+      "PRIMARI": 68528,
+      "INDUSTRIAL": 1518153,
       "CONSTRUCCIO I OBRES PUBLIQUES": 178948,
-      "SERVEIS": 12467963,
-      "USOS DOMESTICS": 13106772
+      "SERVEIS": 12461766,
+      "USOS DOMESTICS": 13107605
      }
     },
     {
      "any": 2022,
-     "total": 26931253,
+     "total": 26976261,
      "sectors": {
-      "PRIMARI": 64324,
-      "INDUSTRIAL": 1447464,
+      "PRIMARI": 67071,
+      "INDUSTRIAL": 1485852,
       "CONSTRUCCIO I OBRES PUBLIQUES": 163471,
-      "SERVEIS": 12366202,
-      "USOS DOMESTICS": 12889792
+      "SERVEIS": 12368670,
+      "USOS DOMESTICS": 12891197
      }
     },
     {
      "any": 2023,
-     "total": 26685161,
+     "total": 26782047,
      "sectors": {
-      "PRIMARI": 53347,
-      "INDUSTRIAL": 1383170,
+      "PRIMARI": 59830,
+      "INDUSTRIAL": 1479453,
       "CONSTRUCCIO I OBRES PUBLIQUES": 160150,
-      "SERVEIS": 12169969,
-      "USOS DOMESTICS": 12918525
+      "SERVEIS": 12196267,
+      "USOS DOMESTICS": 12886347
      }
     },
     {
      "any": 2024,
-     "total": 26684164,
+     "total": 27080755,
      "sectors": {
-      "PRIMARI": 46513,
-      "INDUSTRIAL": 1149701,
+      "PRIMARI": 58804,
+      "INDUSTRIAL": 1237988,
       "CONSTRUCCIO I OBRES PUBLIQUES": 145488,
-      "SERVEIS": 12141976,
-      "USOS DOMESTICS": 13200486
+      "SERVEIS": 12277394,
+      "USOS DOMESTICS": 13361081
+     }
+    },
+    {
+     "any": 2025,
+     "total": 28622634,
+     "sectors": {
+      "PRIMARI": 78646,
+      "INDUSTRIAL": 1298811,
+      "CONSTRUCCIO I OBRES PUBLIQUES": 151536,
+      "SERVEIS": 12831811,
+      "USOS DOMESTICS": 14261830
      }
     }
    ],
@@ -805,130 +809,141 @@
      "total": 6269350,
      "sectors": {
       "PRIMARI": 40544,
-      "INDUSTRIAL": 1415368,
+      "INDUSTRIAL": 1460572,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 2672675,
+      "SERVEIS": 2627471,
       "USOS DOMESTICS": 2140763
      }
     },
     {
      "any": 2014,
-     "total": 6502054,
+     "total": 6514077,
      "sectors": {
       "PRIMARI": 45540,
-      "INDUSTRIAL": 1529804,
+      "INDUSTRIAL": 1698189,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 2893253,
+      "SERVEIS": 2736891,
       "USOS DOMESTICS": 2033457
      }
     },
     {
      "any": 2015,
-     "total": 6933894,
+     "total": 6947793,
      "sectors": {
       "PRIMARI": 37825,
-      "INDUSTRIAL": 1657123,
-      "SERVEIS": 3211948,
+      "INDUSTRIAL": 1820214,
+      "SERVEIS": 3062756,
       "USOS DOMESTICS": 2026998
      }
     },
     {
      "any": 2016,
-     "total": 7441473,
+     "total": 7449428,
      "sectors": {
       "PRIMARI": 47847,
-      "INDUSTRIAL": 1751218,
+      "INDUSTRIAL": 1916090,
       "CONSTRUCCIO I OBRES PUBLIQUES": 4507,
-      "SERVEIS": 3473428,
+      "SERVEIS": 3316511,
       "USOS DOMESTICS": 2164473
      }
     },
     {
      "any": 2017,
-     "total": 7847007,
+     "total": 7850981,
      "sectors": {
       "PRIMARI": 29003,
-      "INDUSTRIAL": 1810070,
+      "INDUSTRIAL": 1990393,
       "CONSTRUCCIO I OBRES PUBLIQUES": 3550,
-      "SERVEIS": 3758772,
+      "SERVEIS": 3582423,
       "USOS DOMESTICS": 2245612
      }
     },
     {
      "any": 2018,
-     "total": 8453525,
+     "total": 8455385,
      "sectors": {
       "PRIMARI": 14968,
-      "INDUSTRIAL": 1929941,
+      "INDUSTRIAL": 2121988,
       "CONSTRUCCIO I OBRES PUBLIQUES": 2742,
-      "SERVEIS": 4210911,
-      "USOS DOMESTICS": 2294963
+      "SERVEIS": 4020690,
+      "USOS DOMESTICS": 2294997
      }
     },
     {
      "any": 2019,
-     "total": 8746902,
+     "total": 8742209,
      "sectors": {
       "PRIMARI": 0,
-      "INDUSTRIAL": 1891003,
+      "INDUSTRIAL": 2100254,
       "CONSTRUCCIO I OBRES PUBLIQUES": 10304,
-      "SERVEIS": 4686698,
-      "USOS DOMESTICS": 2158897
+      "SERVEIS": 4472570,
+      "USOS DOMESTICS": 2159081
      }
     },
     {
      "any": 2020,
-     "total": 6983660,
+     "total": 6979397,
      "sectors": {
-      "PRIMARI": 4520,
-      "INDUSTRIAL": 1904976,
+      "PRIMARI": 6031,
+      "INDUSTRIAL": 2123966,
       "CONSTRUCCIO I OBRES PUBLIQUES": 21510,
-      "SERVEIS": 2810017,
-      "USOS DOMESTICS": 2242637
+      "SERVEIS": 2585647,
+      "USOS DOMESTICS": 2242243
      }
     },
     {
      "any": 2021,
-     "total": 7736867,
+     "total": 7693545,
      "sectors": {
-      "PRIMARI": 20994,
-      "INDUSTRIAL": 2161090,
+      "PRIMARI": 23175,
+      "INDUSTRIAL": 2372429,
       "CONSTRUCCIO I OBRES PUBLIQUES": 10985,
-      "SERVEIS": 3455229,
-      "USOS DOMESTICS": 2088569
+      "SERVEIS": 3200479,
+      "USOS DOMESTICS": 2086477
      }
     },
     {
      "any": 2022,
-     "total": 9115234,
+     "total": 9094071,
      "sectors": {
-      "PRIMARI": 40660,
-      "INDUSTRIAL": 2125169,
+      "PRIMARI": 43186,
+      "INDUSTRIAL": 2343712,
       "CONSTRUCCIO I OBRES PUBLIQUES": 4024,
-      "SERVEIS": 4771136,
-      "USOS DOMESTICS": 2174245
+      "SERVEIS": 4536460,
+      "USOS DOMESTICS": 2166689
      }
     },
     {
      "any": 2023,
-     "total": 8947595,
+     "total": 8977602,
      "sectors": {
-      "PRIMARI": 47341,
-      "INDUSTRIAL": 2007929,
+      "PRIMARI": 53499,
+      "INDUSTRIAL": 2140672,
       "CONSTRUCCIO I OBRES PUBLIQUES": 6144,
-      "SERVEIS": 4620385,
-      "USOS DOMESTICS": 2265796
+      "SERVEIS": 4549064,
+      "USOS DOMESTICS": 2228223
      }
     },
     {
      "any": 2024,
-     "total": 8950714,
+     "total": 9423826,
      "sectors": {
-      "PRIMARI": 60591,
-      "INDUSTRIAL": 1922590,
+      "PRIMARI": 73000,
+      "INDUSTRIAL": 2185315,
       "CONSTRUCCIO I OBRES PUBLIQUES": 8416,
-      "SERVEIS": 4630914,
-      "USOS DOMESTICS": 2328203
+      "SERVEIS": 4776078,
+      "USOS DOMESTICS": 2381017
+     }
+    },
+    {
+     "any": 2025,
+     "total": 9953092,
+     "sectors": {
+      "PRIMARI": 89424,
+      "INDUSTRIAL": 2379558,
+      "CONSTRUCCIO I OBRES PUBLIQUES": 4900,
+      "SERVEIS": 4901135,
+      "USOS DOMESTICS": 2578075
      }
     }
    ],
@@ -946,123 +961,134 @@
     },
     {
      "any": 2014,
-     "total": 10169549,
+     "total": 10177365,
      "sectors": {
       "PRIMARI": 106815,
       "INDUSTRIAL": 2399805,
       "CONSTRUCCIO I OBRES PUBLIQUES": 23098,
-      "SERVEIS": 3528760,
+      "SERVEIS": 3536576,
       "USOS DOMESTICS": 4111071
      }
     },
     {
      "any": 2015,
-     "total": 10551223,
+     "total": 10560335,
      "sectors": {
       "PRIMARI": 121920,
       "INDUSTRIAL": 2556650,
       "CONSTRUCCIO I OBRES PUBLIQUES": 54811,
-      "SERVEIS": 3504054,
+      "SERVEIS": 3513166,
       "USOS DOMESTICS": 4313788
      }
     },
     {
      "any": 2016,
-     "total": 10429566,
+     "total": 10434803,
      "sectors": {
       "PRIMARI": 113019,
       "INDUSTRIAL": 2600561,
       "CONSTRUCCIO I OBRES PUBLIQUES": 3382,
-      "SERVEIS": 3400248,
+      "SERVEIS": 3405485,
       "USOS DOMESTICS": 4312356
      }
     },
     {
      "any": 2017,
-     "total": 10868529,
+     "total": 10870718,
      "sectors": {
       "PRIMARI": 118720,
       "INDUSTRIAL": 2948458,
       "CONSTRUCCIO I OBRES PUBLIQUES": 3910,
-      "SERVEIS": 3503386,
+      "SERVEIS": 3505575,
       "USOS DOMESTICS": 4294055
      }
     },
     {
      "any": 2018,
-     "total": 10987742,
+     "total": 10988339,
      "sectors": {
       "PRIMARI": 149752,
       "INDUSTRIAL": 2750468,
       "CONSTRUCCIO I OBRES PUBLIQUES": 6052,
-      "SERVEIS": 3638875,
-      "USOS DOMESTICS": 4442595
+      "SERVEIS": 3639409,
+      "USOS DOMESTICS": 4442658
      }
     },
     {
      "any": 2019,
-     "total": 11028846,
+     "total": 11004714,
      "sectors": {
-      "PRIMARI": 150641,
+      "PRIMARI": 150669,
       "INDUSTRIAL": 2815335,
       "CONSTRUCCIO I OBRES PUBLIQUES": 30934,
-      "SERVEIS": 3448706,
-      "USOS DOMESTICS": 4583230
+      "SERVEIS": 3423986,
+      "USOS DOMESTICS": 4583790
      }
     },
     {
      "any": 2020,
-     "total": 10456108,
+     "total": 10408501,
      "sectors": {
-      "PRIMARI": 120802,
-      "INDUSTRIAL": 2369194,
+      "PRIMARI": 121520,
+      "INDUSTRIAL": 2369189,
       "CONSTRUCCIO I OBRES PUBLIQUES": 38799,
-      "SERVEIS": 3140719,
-      "USOS DOMESTICS": 4786594
+      "SERVEIS": 3090686,
+      "USOS DOMESTICS": 4788307
      }
     },
     {
      "any": 2021,
-     "total": 10796319,
+     "total": 10689717,
      "sectors": {
-      "PRIMARI": 121761,
-      "INDUSTRIAL": 2623971,
+      "PRIMARI": 123096,
+      "INDUSTRIAL": 2558019,
       "CONSTRUCCIO I OBRES PUBLIQUES": 30280,
-      "SERVEIS": 3375321,
-      "USOS DOMESTICS": 4644986
+      "SERVEIS": 3330642,
+      "USOS DOMESTICS": 4647680
      }
     },
     {
      "any": 2022,
-     "total": 11379742,
+     "total": 11260631,
      "sectors": {
-      "PRIMARI": 87163,
-      "INDUSTRIAL": 2697904,
+      "PRIMARI": 84032,
+      "INDUSTRIAL": 2628176,
       "CONSTRUCCIO I OBRES PUBLIQUES": 71394,
-      "SERVEIS": 3603682,
-      "USOS DOMESTICS": 4919599
+      "SERVEIS": 3549576,
+      "USOS DOMESTICS": 4927453
      }
     },
     {
      "any": 2023,
-     "total": 10570334,
+     "total": 10353890,
      "sectors": {
-      "PRIMARI": 81799,
-      "INDUSTRIAL": 1990720,
+      "PRIMARI": 77028,
+      "INDUSTRIAL": 1878833,
       "CONSTRUCCIO I OBRES PUBLIQUES": 30108,
-      "SERVEIS": 3500469,
-      "USOS DOMESTICS": 4967238
+      "SERVEIS": 3407516,
+      "USOS DOMESTICS": 4960405
      }
     },
     {
      "any": 2024,
-     "total": 10917249,
+     "total": 11095809,
      "sectors": {
-      "PRIMARI": 76857,
-      "INDUSTRIAL": 1975512,
+      "PRIMARI": 77516,
+      "INDUSTRIAL": 1909794,
       "CONSTRUCCIO I OBRES PUBLIQUES": 65553,
-      "SERVEIS": 3776721,
-      "USOS DOMESTICS": 5022606
+      "SERVEIS": 3875570,
+      "USOS DOMESTICS": 5167376
+     }
+    },
+    {
+     "any": 2025,
+     "total": 12093781,
+     "sectors": {
+      "PRIMARI": 52973,
+      "INDUSTRIAL": 2005983,
+      "CONSTRUCCIO I OBRES PUBLIQUES": 92889,
+      "SERVEIS": 4372056,
+      "USOS DOMESTICS": 5569880
      }
     }
    ],
@@ -1080,123 +1106,134 @@
     },
     {
      "any": 2014,
-     "total": 4898950,
+     "total": 4901741,
      "sectors": {
       "PRIMARI": 29297,
       "INDUSTRIAL": 188673,
       "CONSTRUCCIO I OBRES PUBLIQUES": 115705,
-      "SERVEIS": 1951551,
+      "SERVEIS": 1954342,
       "USOS DOMESTICS": 2613724
      }
     },
     {
      "any": 2015,
-     "total": 4976661,
+     "total": 4979888,
      "sectors": {
       "PRIMARI": 39715,
       "INDUSTRIAL": 221428,
       "CONSTRUCCIO I OBRES PUBLIQUES": 47292,
-      "SERVEIS": 1974524,
+      "SERVEIS": 1977751,
       "USOS DOMESTICS": 2693702
      }
     },
     {
      "any": 2016,
-     "total": 5131166,
+     "total": 5133013,
      "sectors": {
       "PRIMARI": 45818,
       "INDUSTRIAL": 224124,
       "CONSTRUCCIO I OBRES PUBLIQUES": 40046,
-      "SERVEIS": 2093758,
+      "SERVEIS": 2095605,
       "USOS DOMESTICS": 2727420
      }
     },
     {
      "any": 2017,
-     "total": 5222201,
+     "total": 5223119,
      "sectors": {
       "PRIMARI": 47685,
       "INDUSTRIAL": 255746,
       "CONSTRUCCIO I OBRES PUBLIQUES": 53072,
-      "SERVEIS": 2084679,
+      "SERVEIS": 2085597,
       "USOS DOMESTICS": 2781019
      }
     },
     {
      "any": 2018,
-     "total": 5412106,
+     "total": 5412605,
      "sectors": {
       "PRIMARI": 48777,
       "INDUSTRIAL": 217826,
       "CONSTRUCCIO I OBRES PUBLIQUES": 18982,
-      "SERVEIS": 2100321,
-      "USOS DOMESTICS": 3026200
+      "SERVEIS": 2100737,
+      "USOS DOMESTICS": 3026283
      }
     },
     {
      "any": 2019,
-     "total": 5349871,
+     "total": 5349388,
      "sectors": {
       "PRIMARI": 62719,
       "INDUSTRIAL": 199219,
       "CONSTRUCCIO I OBRES PUBLIQUES": 19247,
-      "SERVEIS": 2078209,
-      "USOS DOMESTICS": 2990477
+      "SERVEIS": 2076835,
+      "USOS DOMESTICS": 2991368
      }
     },
     {
      "any": 2020,
-     "total": 5361940,
+     "total": 5364427,
      "sectors": {
       "PRIMARI": 62988,
       "INDUSTRIAL": 182052,
       "CONSTRUCCIO I OBRES PUBLIQUES": 20155,
-      "SERVEIS": 2008508,
-      "USOS DOMESTICS": 3088237
+      "SERVEIS": 2006859,
+      "USOS DOMESTICS": 3092373
      }
     },
     {
      "any": 2021,
-     "total": 5444349,
+     "total": 5403108,
      "sectors": {
       "PRIMARI": 59852,
-      "INDUSTRIAL": 286136,
+      "INDUSTRIAL": 236721,
       "CONSTRUCCIO I OBRES PUBLIQUES": 19239,
-      "SERVEIS": 2158349,
-      "USOS DOMESTICS": 2920773
+      "SERVEIS": 2157849,
+      "USOS DOMESTICS": 2929447
      }
     },
     {
      "any": 2022,
-     "total": 5298245,
+     "total": 5280084,
      "sectors": {
       "PRIMARI": 55119,
-      "INDUSTRIAL": 219931,
+      "INDUSTRIAL": 168454,
       "CONSTRUCCIO I OBRES PUBLIQUES": 20958,
-      "SERVEIS": 2063581,
-      "USOS DOMESTICS": 2938656
+      "SERVEIS": 2069467,
+      "USOS DOMESTICS": 2966086
      }
     },
     {
      "any": 2023,
-     "total": 5305787,
+     "total": 5349337,
      "sectors": {
       "PRIMARI": 48519,
-      "INDUSTRIAL": 200977,
+      "INDUSTRIAL": 178972,
       "CONSTRUCCIO I OBRES PUBLIQUES": 24467,
-      "SERVEIS": 2130183,
-      "USOS DOMESTICS": 2901641
+      "SERVEIS": 2154655,
+      "USOS DOMESTICS": 2942724
      }
     },
     {
      "any": 2024,
-     "total": 5641621,
+     "total": 5935895,
      "sectors": {
       "PRIMARI": 56176,
-      "INDUSTRIAL": 211393,
+      "INDUSTRIAL": 202331,
       "CONSTRUCCIO I OBRES PUBLIQUES": 42023,
-      "SERVEIS": 2306708,
-      "USOS DOMESTICS": 3025321
+      "SERVEIS": 2387043,
+      "USOS DOMESTICS": 3248322
+     }
+    },
+    {
+     "any": 2025,
+     "total": 6432410,
+     "sectors": {
+      "PRIMARI": 97236,
+      "INDUSTRIAL": 202548,
+      "CONSTRUCCIO I OBRES PUBLIQUES": 59548,
+      "SERVEIS": 2481795,
+      "USOS DOMESTICS": 3591283
      }
     }
    ],
@@ -1214,115 +1251,125 @@
     },
     {
      "any": 2014,
-     "total": 1055450,
+     "total": 1055764,
      "sectors": {
       "PRIMARI": 0,
       "INDUSTRIAL": 30945,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 373061,
+      "SERVEIS": 373375,
       "USOS DOMESTICS": 651444
      }
     },
     {
      "any": 2015,
-     "total": 1109920,
+     "total": 1110292,
      "sectors": {
       "PRIMARI": 0,
       "INDUSTRIAL": 30043,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 401014,
+      "SERVEIS": 401386,
       "USOS DOMESTICS": 678863
      }
     },
     {
      "any": 2016,
-     "total": 1171282,
+     "total": 1171497,
      "sectors": {
       "PRIMARI": 0,
       "INDUSTRIAL": 28457,
       "CONSTRUCCIO I OBRES PUBLIQUES": 17732,
-      "SERVEIS": 416769,
+      "SERVEIS": 416984,
       "USOS DOMESTICS": 708324
      }
     },
     {
      "any": 2017,
-     "total": 1237692,
+     "total": 1237752,
      "sectors": {
       "INDUSTRIAL": 29921,
       "CONSTRUCCIO I OBRES PUBLIQUES": 21276,
-      "SERVEIS": 471189,
+      "SERVEIS": 471249,
       "USOS DOMESTICS": 715306
      }
     },
     {
      "any": 2018,
-     "total": 1310753,
+     "total": 1310734,
      "sectors": {
       "INDUSTRIAL": 31375,
       "CONSTRUCCIO I OBRES PUBLIQUES": 27108,
-      "SERVEIS": 460008,
-      "USOS DOMESTICS": 792262
+      "SERVEIS": 459983,
+      "USOS DOMESTICS": 792268
      }
     },
     {
      "any": 2019,
-     "total": 1254215,
+     "total": 1251689,
      "sectors": {
       "INDUSTRIAL": 50938,
       "CONSTRUCCIO I OBRES PUBLIQUES": 23412,
-      "SERVEIS": 450792,
-      "USOS DOMESTICS": 729073
+      "SERVEIS": 448270,
+      "USOS DOMESTICS": 729069
      }
     },
     {
      "any": 2020,
-     "total": 1270363,
+     "total": 1264501,
      "sectors": {
       "INDUSTRIAL": 44157,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 422194,
-      "USOS DOMESTICS": 804012
+      "SERVEIS": 416859,
+      "USOS DOMESTICS": 803485
      }
     },
     {
      "any": 2021,
-     "total": 1234244,
+     "total": 1227662,
      "sectors": {
       "INDUSTRIAL": 38589,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 441155,
-      "USOS DOMESTICS": 754500
+      "SERVEIS": 436191,
+      "USOS DOMESTICS": 752882
      }
     },
     {
      "any": 2022,
-     "total": 1279867,
+     "total": 1267026,
      "sectors": {
       "INDUSTRIAL": 33801,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 451594,
-      "USOS DOMESTICS": 794472
+      "SERVEIS": 444252,
+      "USOS DOMESTICS": 788973
      }
     },
     {
      "any": 2023,
-     "total": 1301604,
+     "total": 1267176,
      "sectors": {
       "INDUSTRIAL": 32074,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 460738,
-      "USOS DOMESTICS": 808792
+      "SERVEIS": 445180,
+      "USOS DOMESTICS": 789922
      }
     },
     {
      "any": 2024,
-     "total": 1321563,
+     "total": 1317872,
      "sectors": {
       "INDUSTRIAL": 35232,
       "CONSTRUCCIO I OBRES PUBLIQUES": 0,
-      "SERVEIS": 438857,
-      "USOS DOMESTICS": 847474
+      "SERVEIS": 433597,
+      "USOS DOMESTICS": 849043
+     }
+    },
+    {
+     "any": 2025,
+     "total": 1417614,
+     "sectors": {
+      "INDUSTRIAL": 70173,
+      "CONSTRUCCIO I OBRES PUBLIQUES": 0,
+      "SERVEIS": 414829,
+      "USOS DOMESTICS": 932612
      }
     }
    ]

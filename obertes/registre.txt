@@ -9,13 +9,13 @@ Traceback (most recent call last):
     raise RuntimeError(f"{ident}: el servidor no respon")
 RuntimeError: 2b4s-skfm: el servidor no respon
 Farmàcies: camps del formulari «city» i «date»
-Farmàcies 2026-12-21: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 21/12/2026
 Farmàcies 2026-12-22: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 22/12/2026
 Farmàcies 2026-12-23: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 23/12/2026
 Farmàcies 2026-12-24: 2 de guàrdia; 2 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 24/12/2026
 Farmàcies 2026-12-25: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 25/12/2026
 Farmàcies 2026-12-26: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 26/12/2026
 Farmàcies 2026-12-27: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 27/12/2026
+Farmàcies 2026-12-28: 1 de guàrdia; 1 a la zona · FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 28/12/2026
 farmacies fet
 2b4s-skfm: intent 1 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
 2b4s-skfm: intent 2 fallit (403 Client Error: Forbidden for url: https://analisi.transparenciacatalunya.cat/resource/2b4s-skfm.json?%24limit=5000&%24offset=0&%24order=%3Aid&%24where=comarca+like+%27%25Baix+Empord%25%27&%24select=codi_ine_municipi%2Cmunicipi%2Cdata_d_inscripci%2Cdata_de_posada_en_servei%2Cpot_ncia%2Ctecnologia%2Csecci_registre)
