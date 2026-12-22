@@ -1198,7 +1198,7 @@ def pollen():
 #   3. OpenStreetMap (punts que hi afegeixi qualsevol, també La TdG).
 # Si el registre estatal falla, es torna a provar l'endemà.
 # -----------------------------------------------------------------------------
-RECARREGA_VERSIO = "20-cadascun"
+RECARREGA_VERSIO = "21-nissan"
 RECARREGA_MUNICIPIS = [
     {"nom": "La Bisbal d'Empordà", "codi": "170221", "ine": "17022",
      "termes": ["bisbal d'emporda", "bisbal de l'emporda", "bisbal de ampurdan", "bisbal d'ampurdan", "bisbal del ampurdan", "castell d'emporda"]},
@@ -1231,11 +1231,12 @@ RECARREGA_REGISTRES_NOUS = None  # els baixats ara, per guardar-los
 
 # 05.11.2026: punts afegits a mà per La TdG (no surten a cap registre).
 # «lliure»: False si no són d'accés lliure.
+# «horari»: True si el recinte es tanca fora de l'horari comercial (22.12.2026; taronja al mapa).
 RECARREGA_MANUALS = [
     {"m": "La Bisbal d'Empordà", "n": "Supermercat Ametller Origen", "la": 41.969722, "lo": 3.031667, "lliure": True,
      "t": "- Supermercat Ametller Origen: 1 carregador amb 2 punts de recàrrega, de lliure accés per als clients."},
-    {"m": "La Bisbal d'Empordà", "n": "Supermercat Mercadona", "la": 41.971111, "lo": 3.030833, "lliure": True,
-     "t": "- Supermercat Mercadona: 2 carregadors amb 2 punts de recàrrega cadascun, de lliure accés per als clients."},
+    {"m": "La Bisbal d'Empordà", "n": "Supermercat Mercadona", "la": 41.971111, "lo": 3.030833, "lliure": True, "horari": True,
+     "t": "- Supermercat Mercadona: 2 carregadors amb 2 punts de recàrrega cadascun, de lliure accés per als clients, només en horari comercial."},
     {"m": "La Bisbal d'Empordà", "n": "Supermercat Condis", "la": 41.970000, "lo": 3.030278, "lliure": True,
      "t": "- Supermercat Condis: 3 punts de recàrrega, de lliure accés per als clients."},
     {"m": "La Bisbal d'Empordà", "n": "Departament d'Agricultura, Ramaderia i Pesca (DARP)", "la": 41.953333, "lo": 3.035556, "lliure": False,
@@ -1245,6 +1246,10 @@ RECARREGA_MANUALS = [
     # que queda a menys de 150 m i, per tant, ja no surt.
     {"m": "Forallac", "n": "Ajuntament", "la": 41.959167, "lo": 3.055278, "lliure": True,
      "t": "- Ajuntament: 1 carregador amb 2 punts de recàrrega, de lliure accés."},
+    # 22.12.2026: dos carregadors al concessionari, posició mesurada in situ per La TdG
+    # (41° 57' 27" N, 3° 3' 35" E). Un cop tancat, no s'hi pot accedir.
+    {"m": "Forallac", "n": "Nissan Camps Motor (Vulpellac)", "la": 41.957500, "lo": 3.059722, "lliure": True, "horari": True,
+     "t": "- Nissan Camps Motor (Vulpellac): 2 punts de recàrrega, de lliure accés només en horari comercial."},
     # 09.11.2026: punts comprovats in situ per La TdG. Substitueixen els del registre
     # que queden a menys de 150 m.
     # «icaen»: True → s'hi afegeixen les dades tècniques del registre de l'ICAEN
@@ -1570,7 +1575,7 @@ def recarrega():
             text.append(f"{mun['nom']} ({total})\n" + "\n".join(l["t"] for l in del_mun))
         else:   # 31.10.2026: tots els municipis hi surten, també els que no en tenen cap
             text.append(mun["nom"] + "\n- Cap punt de recàrrega registrat.")
-    RECARREGA_PUNTS = [{"m": p["m"], "n": p["n"], "t": p["t"][2:], "la": p["la"], "lo": p["lo"], "lliure": p.get("lliure", True)}
+    RECARREGA_PUNTS = [{"m": p["m"], "n": p["n"], "t": p["t"][2:], "la": p["la"], "lo": p["lo"], "lliure": p.get("lliure", True), "horari": p.get("horari", False)}
                        for p in totes if p.get("la") is not None and p.get("lo") is not None]
     return "\n\n".join(text)
 

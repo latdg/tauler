@@ -1536,7 +1536,7 @@ async function mapesIncidencies(b) {
     const mapa = await mapaBase("mapaRecarrega", MUN_ANTENES, "Recàrrega: ICAEN, MITERD / DGT, OpenStreetMap i La TdG", null, vistaDe(ll.map(p => [p.la, p.lo])));
     if (mapa) {
       carrers(mapa);
-      ll.forEach(p => punt(mapa, p.la, p.lo, p.lliure === false ? "#9a958a" : "#2e8b57", 8, "🔌 " + p.n,
+      ll.forEach(p => punt(mapa, p.la, p.lo, p.lliure === false ? "#9a958a" : p.horari ? "#f39200" : "#2e8b57", 8, "🔌 " + p.n,
         `<b>🔌 ${esc(p.n)}</b><br>${esc(p.m)}<br>${esc(p.t)}`));
     }
   }
@@ -1987,7 +1987,7 @@ function pinta(d) {
     agrupat(b.recarrega) +
     (b.recarregaMapa && b.recarregaMapa.length
       ? '<div id="mapaRecarrega" style="height:420px;border-radius:10px;border:1px solid var(--linia);background:#ebe9e4;margin-top:10px"></div>' +
-        '<div class="llegenda"><span><i style="background:#2e8b57"></i>d\'accés lliure o per als clients</span><span><i style="background:#9a958a"></i>privats o no de lliure accés</span></div>'
+        '<div class="llegenda"><span><i style="background:#2e8b57"></i>d\'accés lliure o per als clients</span><span><i style="background:#f39200"></i>tancats fora de l\'horari comercial</span><span><i style="background:#9a958a"></i>privats o no de lliure accés</span></div>'
       : ""), "ICAEN, MITERD / DGT, OpenStreetMap i La TdG");
 
   // 13. 🏢 BORME
