@@ -1,8 +1,9 @@
 {
- "generat": "2026-12-22T23:21:21+00:00",
+ "generat": "2026-12-23T14:05:23+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)"
+  "Odeón Girona (Salt)",
+  "Cinema Montgrí"
  ],
  "films": [
   {
@@ -2195,36 +2196,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "101 dalmates",
-   "titol": "101 dàlmates",
-   "titolFont": "101 Dàlmates (1961)",
-   "sinopsi": "En Pongo i la Perdita viuen a Londres amb els seus cadells. Quan desapareixen, els dos dàlmates sospiten de la Cruella de Vil i fan córrer l’avís de gos en",
-   "durada": "81",
-   "genere": "Animació, Familiar",
-   "edat": "",
-   "director": "Clyde Geronimi, Hamilton Luske i Wolfgang Reitherman",
-   "actors": "Rod Taylor, Cate Bauer, Betty Lou Gerson, Ben Wright i J. Pat O’Malley (veus originals)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/9qF8fAt6bPdkjbeK2YcP2HPMA7p.jpg",
-   "web": "https://cinemamontgri.cat/101-dalmates-1961/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-23",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.179,
-   "vots": 6885,
-   "plataformes": [
-    "Disney+"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/12230-one-hundred-and-one-dalmatians/watch?locale=ES"
-  },
-  {
    "key": "wild horse nine",
    "titol": "Wild Horse Nine",
    "titolFont": "Wild Horse Nine",
@@ -2279,6 +2250,36 @@
    "vots": 441,
    "plataformes": [],
    "plataformesUrl": ""
+  },
+  {
+   "key": "101 dalmates",
+   "titol": "101 dàlmates",
+   "titolFont": "101 Dàlmates (1961)",
+   "sinopsi": "En Pongo i la Perdita viuen a Londres amb els seus cadells. Quan desapareixen, els dos dàlmates sospiten de la Cruella de Vil i fan córrer l’avís de gos en",
+   "durada": "81",
+   "genere": "Animació, Familiar",
+   "edat": "",
+   "director": "Clyde Geronimi, Hamilton Luske i Wolfgang Reitherman",
+   "actors": "Rod Taylor, Cate Bauer, Betty Lou Gerson, Ben Wright i J. Pat O’Malley (veus originals)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/9qF8fAt6bPdkjbeK2YcP2HPMA7p.jpg",
+   "web": "https://cinemamontgri.cat/101-dalmates-1961/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-23",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.179,
+   "vots": 6885,
+   "plataformes": [
+    "Disney+"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/12230-one-hundred-and-one-dalmatians/watch?locale=ES"
   },
   {
    "key": "jumanji mundo abierto",
@@ -2999,34 +3000,6 @@
    "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
   },
   {
-   "key": "rose",
-   "titol": "Rose",
-   "titolFont": "Rose",
-   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
-   "durada": "94",
-   "genere": "Drama, Històric",
-   "edat": "",
-   "director": "Markus Schleinzer",
-   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
-   "web": "https://cinemamontgri.cat/rose/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "VOSC",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.735,
-   "vots": 85,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "talento para matar",
    "titol": "Talento para matar",
    "titolFont": "Talento para matar",
@@ -3081,6 +3054,76 @@
    "vots": 71,
    "plataformes": [],
    "plataformesUrl": ""
+  },
+  {
+   "key": "rose",
+   "titol": "Rose",
+   "titolFont": "Rose",
+   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
+   "durada": "94",
+   "genere": "Drama, Històric",
+   "edat": "",
+   "director": "Markus Schleinzer",
+   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
+   "web": "https://cinemamontgri.cat/rose/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-01",
+     "hora": "21:30",
+     "format": "VOSC",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.735,
+   "vots": 85,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "el gat amb barret",
+   "titol": "El gat amb barret",
+   "titolFont": "El gat amb barret",
+   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
+   "durada": "",
+   "genere": "",
+   "edat": "",
+   "director": "Erica Rivinoja i Alessandro Carloni",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
+   "sessions": [
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-02",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-03",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 6.9,
+   "vots": 75,
+   "plataformes": [],
+   "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
   },
   {
    "key": "ray gunn",
@@ -3167,48 +3210,6 @@
    "vots": 616,
    "plataformes": [],
    "plataformesUrl": ""
-  },
-  {
-   "key": "el gat amb barret",
-   "titol": "El gat amb barret",
-   "titolFont": "El gat amb barret",
-   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Erica Rivinoja i Alessandro Carloni",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-02",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-03",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-04",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 6.9,
-   "vots": 75,
-   "plataformes": [],
-   "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
   },
   {
    "key": "una guineu sota la lluna rosa",
@@ -3377,8 +3378,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 7.8,
-   "vots": 4,
+   "nota": 8.2,
+   "vots": 5,
    "plataformes": [],
    "plataformesUrl": ""
   },
