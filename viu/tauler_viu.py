@@ -380,8 +380,10 @@ def incidencies():
         dins = [dins_comarca(*pt) for pt in punts]
         if any(d is True for d in dins):
             pass                                   # algun punt cau dins de la comarca
-        elif not te_municipi_baix_emporda(item["title"] + " " + item["description"]):
-            continue                               # ni és dins ni porta cap nom de la comarca
+        # 23.12.2026: el nom es mira només al camp del municipi. El destí del sentit
+        # («cap a PLATJA D'ARO») hi feia entrar obres de Maçanet de la Selva o Vidreres.
+        elif not te_municipi_baix_emporda(parts[1] or item["title"] + " " + item["description"]):
+            continue                               # ni és dins ni és a cap municipi de la comarca
         elif punts and None not in dins and min(km_a_comarca(*pt) for pt in punts) > 15:
             continue                               # el nom diu Baix Empordà, però és lluny (error de Trànsit)
         # Si només en coneixem un extrem (el GML en dona un sol punt) i és just fora,
