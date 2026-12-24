@@ -467,6 +467,7 @@ async function json(cami) {
 const NOMS_CURTS = [
   // 01.11.2026: el bloc dels busos, el primer (el títol porta «Baix Empordà»).
   [/serveis d'autob/i, "Busos"],
+  [/zones inundables/i, "Zones inundables"],   // 24.12.2026: abans que «Riu Daró»
   // 31.10.2026: els blocs d'incidències, primer (així «aturats» no es confon amb l'atur).
   [/avisos meteorol/i, "Avisos meteorològics"], [/protecci[óo] civil/i, "Protecció Civil"], [/bombers/i, "Bombers"],
   [/terratr[èe]mols/i, "Terratrèmols"], [/balises v16/i, "Balises V16"], [/talls de llum/i, "Talls de llum"],
@@ -511,7 +512,7 @@ const kmCa = k => String(k || "").replace(/(\d)\.(\d)/g, "$1,$2");
 
 // 09.11.2026: BLOCS PLEGATS a La TdG ampliada (només es veu el títol; s'obren en clicar-hi).
 // Incendis i sequera i focus de calor, plegats tot l'any excepte a l'estiu (del 21.06 al 22.09).
-const RX_PLEGAT = /rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada|rutes de la palanca/i;   // 12.11.2026: també la radiació ultraviolada
+const RX_PLEGAT = /rec[àa]rrega|desfibril|antenes|cobertura del 112|borme|subhastes|verdor|p[òo]l·lens|qualitat de l'aire|clima en context|pluja d'ahir|ultraviolada|rutes de la palanca|zones inundables/i;   // 12.11.2026: també la radiació ultraviolada
 const RX_PLEGAT_FORA_ESTIU = /incendi|focus de calor/i;
 function esEstiu(d = new Date()) {
   const md = (d.getMonth() + 1) * 100 + d.getDate();
@@ -1684,7 +1685,7 @@ const APARTATS = [
   ["⚠️ Avisos i emergències", ["Avisos meteorològics", "Protecció Civil", "Bombers", "Incendis i sequera", "Focus de calor", "Llamps", "Terratrèmols"]],
   ["🚗 Trànsit i mobilitat", ["Trànsit", "Busos", "Balises V16", "Carburants", "Recàrrega"]],  // 13.12.2026: l'aviació passa a La TdG dades
   ["💡 Subministraments i serveis", ["Preu de la llum", "Talls de llum", "Talls d'aigua", "Desfibril·ladors", "Antenes", "Cobertura del 112"]],
-  ["🌿 Temps, aigua i natura", ["Radar 3D", "Pluja d'ahir", "Rius", "Radiació UV", "Clima", "Aire", "Pòl·lens", "Natura", "Verdor", "Rutes"]],
+  ["🌿 Temps, aigua i natura", ["Radar 3D", "Pluja d'ahir", "Rius", "Zones inundables", "Radiació UV", "Clima", "Aire", "Pòl·lens", "Natura", "Verdor", "Rutes"]],
   ["🏛️ Economia i territori", ["BORME", "Subhastes"]],
   ["🏅 Esports", ["Partits i resultats", "Classificacions"]],
   ["🎙️ Fonoteca", ["Fonoteca"]],
@@ -1849,6 +1850,10 @@ function pinta(d) {
     '<p class="font">Darreres 6 hores · <a href="riu/">gràfica ampliada i registre hora a hora</a></p>' : "") +
     (b.rius ? taulaRius(b.rius) : ""),
     "Agència Catalana de l'Aigua");
+
+  // 5a. 🌊 ZONES INUNDABLES (24.12.2026), plegat: el mapa es carrega en obrir-lo (carregaInundacio).
+  h += seccio("🌊 Zones inundables del Daró",
+    '<p class="font dalt" id="inundaPeu"></p><div id="inundaCos"><p class="buit">Carregant…</p></div>', "", false);
 
   // 5b. 🌧️ RADAR 3D (07.11.2026): la pluja de les dues últimes hores en columnes que
   // s'aixequen segons la intensitat (RainViewer). La pàgina és radar/ i aquí va incrustada.
@@ -2376,6 +2381,67 @@ async function carregaPals112() {
         `<br><a href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=16/${p.lat}/${p.lon}" target="_blank" rel="noopener">Obre-ho al mapa</a>`,
         { maxWidth: 260 }).addTo(mapa);
   });
+}
+
+// -----------------------------------------------------------------------------
+// ZONES INUNDABLES DEL DARÓ (24.12.2026): mapes de perillositat de l'ACA (3r cicle),
+// tram ES100100_110, extrets del PDF oficial amb inundacio/inundacio.py. Mapa de
+// probabilitat: no té res a veure amb el cabal d'ara. Res no es baixa fins que s'obre.
+// -----------------------------------------------------------------------------
+const PERIODES_IN = {
+  "10": ["10 anys", "Probabilitat alta: cada any hi ha un 10 % de possibilitats que passi."],
+  "100": ["100 anys", "Probabilitat mitjana: cada any hi ha un 1 % de possibilitats que passi."],
+  "500": ["500 anys", "Probabilitat baixa: cada any hi ha un 0,2 % de possibilitats que passi."]
+};
+const PUNTS_IN = {
+  proteccio: ["#1d1d1b", "Punt d'interès per a la protecció civil", "punts de protecció civil"],
+  patrimoni: ["#2b6cb0", "Element del patrimoni cultural", "patrimoni cultural"],
+  edar: ["#2e8b57", "Depuradora", "depuradores"],
+  emissions: ["#7a4fa3", "Indústria amb control d'emissions", "indústries amb control d'emissions"]
+};
+function carregaInundacio() {
+  const cos = document.getElementById("inundaCos");
+  const det = cos && cos.closest("details");
+  if (!cos) return;
+  let fet = false;
+  const obre = () => { if (!fet && (!det || det.open)) { fet = true; pintaInundacio(cos).catch(e => { console.error("inundacio", e); fet = false; cos.innerHTML = '<p class="buit">No s\'ha pogut carregar el mapa.</p>'; }); } };
+  if (det) det.addEventListener("toggle", obre);
+  obre();
+}
+async function pintaInundacio(cos) {
+  const d = await json("dades/inundacio.json");
+  document.getElementById("inundaPeu").textContent = `Font: ${d.font}, mapes ${/^[aeiou]/i.test(d.dataMapes) ? "d'" : "de "}${d.dataMapes}`;
+  cos.innerHTML =
+    `<p><b>Mapa de probabilitat${d.definitiu ? "" : ", pendent d'informació pública"}. No mostra una inundació en curs.</b></p>` +
+    `<div class="tria-mun peces" id="inundaTria">${Object.entries(PERIODES_IN).map(([k, v]) => `<button type="button" data-t="${k}" aria-pressed="false">${v[0]}</button>`).join("")}</div>` +
+    '<p class="font dalt" id="inundaText"></p><div class="mapa-inc" id="mapaInunda"></div>' +
+    '<div class="llegenda"><span><b>Fondària de l\'aigua:</b></span><span><i style="background:#fff200"></i>fins a 0,40 m</span><span><i style="background:#ffa500"></i>de 0,40 a 1 m</span><span><i style="background:#e31a1c"></i>més d\'1 m</span></div>' +
+    `<div class="llegenda">${Object.entries(PUNTS_IN).filter(([k]) => d.punts.some(p => p.tipus === k)).map(([, v]) => `<span><i style="background:${v[0]};border-radius:50%"></i>${v[2]}</span>`).join("")}</div>` +
+    `<p class="font">El període de retorn és cada quant s'espera, de mitjana, una avinguda com aquella: no vol dir que passi un sol cop en aquests anys. ` +
+    `El mapa és per veure zones, no cases concretes (cada punt fa uns 6 metres). Només cobreix el Daró des de just abans de la Bisbal i part del Baix Ter: que un lloc no surti pintat no vol dir que no s'hi pugui inundar. ` +
+    `<a href="${esc(d.url)}" target="_blank" rel="noopener">Mapes oficials de l'ACA</a>. En una emergència, truca al 112.</p>`;
+  const mapa = await mapaBase("mapaInunda", MUN_ANTENES, "Zones inundables: ACA", null, [[41.945, 3.012], [41.985, 3.058]]);
+  if (!mapa) return;
+  carrers(mapa, true);
+  mapa._latdgFit = null;   // que el plegat no torni a allunyar el mapa: s'han de veure els carrers
+  mapa.createPane("inunda").style.zIndex = 300;
+  let capa = null;
+  const punts = L.layerGroup().addTo(mapa);
+  const tria = document.getElementById("inundaTria");
+  const posa = t => {
+    if (capa) mapa.removeLayer(capa);
+    capa = L.imageOverlay(d.imatges[t] + "?v=" + encodeURIComponent(d.generat), d.limits, { pane: "inunda", opacity: .65, alt: "Zones inundables, " + PERIODES_IN[t][0] }).addTo(mapa);
+    punts.clearLayers();
+    d.punts.filter(p => p.periodes.includes(t)).forEach(p => {
+      const [color, nom] = PUNTS_IN[p.tipus];
+      L.circleMarker([p.lat, p.lon], { radius: 7, color: "#fff", weight: 2, fillColor: color, fillOpacity: 1 }).bindTooltip(nom)
+        .bindPopup(`<b>${nom}</b><br>L'ACA el marca dins de la zona de ${PERIODES_IN[t][0]}, però no en diu el nom.`, { maxWidth: 240 }).addTo(punts);
+    });
+    document.getElementById("inundaText").textContent = PERIODES_IN[t][1];
+    tria.querySelectorAll("button").forEach(b => { const a = b.dataset.t === t; b.classList.toggle("actiu", a); b.setAttribute("aria-pressed", a); });
+  };
+  tria.querySelectorAll("button").forEach(b => b.onclick = () => posa(b.dataset.t));
+  posa("100");
 }
 
 // -----------------------------------------------------------------------------
@@ -2919,6 +2985,7 @@ async function inicia() {
     carregaVerdor();
     carregaAntenes();
     carregaPals112();
+    carregaInundacio();
     carregaDea();
     carregaNatura();
     carregaServeis();
