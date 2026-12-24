@@ -3,9 +3,8 @@ on: { push: { branches: [prova-carburants] } }
 jobs:
   prova:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 14
+    strategy: { matrix: { n: [1, 2, 3, 4] } }
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          pip install -q requests xlrd==2.0.1
-          python prova.py
+      - run: pip install -q requests xlrd==2.0.1 && python prova.py

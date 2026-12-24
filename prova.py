@@ -1,9 +1,10 @@
-import sys,json; sys.path.insert(0,'viu')
+import sys,time,requests; sys.path.insert(0,'viu')
 import tauler_viu as T
-j=T.carburants(); old=json.load(open('dades/darrer.json'))['blocs']['carburants']
-print("ZZ",j['data'],len(j['estacions']),'abans',len(old['estacions']),[c['nom'] for c in j['carburants']])
-A={(round(e['lat'],4),round(e['lon'],4)):e for e in old['estacions']}
-for i,e in enumerate(j['estacions']):
-    a=A.pop((round(e['lat'],4),round(e['lon'],4)),None)
-    print("ZZ",e['nom'],'|',e['municipi'],'|',e['adreca'],'|',e['horari'],e['local'],[c['preus'][i] for c in j['carburants']],'' if a and (a['nom'],a['municipi'],a['local'])==(e['nom'],e['municipi'],e['local']) else ('ABANS',a and (a['nom'],a['municipi'],a['adreca'])))
-print("ZZ desaparegudes",[(e['nom'],e['municipi']) for e in A.values()])
+print("ZZ ip",requests.get('https://api.ipify.org',timeout=20).text, T.CAPCALERES)
+for i in range(8):
+    t=time.time()
+    try:
+        r=requests.get(T.CARBURANTS_XLS,headers=T.CAPCALERES,timeout=60); print("ZZ",i,r.status_code,len(r.content),r.headers.get('Last-Modified'),r.content[:60],round(time.time()-t,1))
+        j=T.carburants_geoportal(); print("ZZ ok",j['Fecha'],len(j['ListaEESSPrecio']))
+    except Exception as e: print("ZZ",i,type(e).__name__,str(e)[:300],round(time.time()-t,1))
+    time.sleep(8)
