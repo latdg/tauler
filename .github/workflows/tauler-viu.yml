@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       - name: Instal·la dependències
-        run: pip install requests
+        run: pip install requests xlrd==2.0.1   # xlrd: preus dels carburants (24.12.2026)
 
       - name: Bucle (cada 15 minuts, 5 h 30 min)
         env:   # 07.11.2026: Netatmo (pluja d'ahir)
