@@ -1852,7 +1852,7 @@ function pinta(d) {
     "Agència Catalana de l'Aigua");
 
   // 5a. 🌊 ZONES INUNDABLES (24.12.2026), plegat: el mapa es carrega en obrir-lo (carregaInundacio).
-  h += seccio("🌊 Zones inundables del Daró",
+  h += seccio("🌊 Zones inundables del Daró i el Baix Ter",
     '<p class="font dalt" id="inundaPeu"></p><div id="inundaCos"><p class="buit">Carregant…</p></div>', "", false);
 
   // 5b. 🌧️ RADAR 3D (07.11.2026): la pluja de les dues últimes hores en columnes que
@@ -2384,8 +2384,9 @@ async function carregaPals112() {
 }
 
 // -----------------------------------------------------------------------------
-// ZONES INUNDABLES DEL DARÓ (24.12.2026): mapes de perillositat de l'ACA (3r cicle),
-// tram ES100100_110, extrets del PDF oficial amb inundacio/inundacio.py. Mapa de
+// ZONES INUNDABLES (24.12.2026): mapes de perillositat de l'ACA (3r cicle), units a
+// partir dels PDF oficials de cada tram amb inundacio/inundacio.py (el Daró i el Baix
+// Ter; els trams surten de dades/inundacio.json, d.trams). Mapa de
 // probabilitat: no té res a veure amb el cabal d'ara. Res no es baixa fins que s'obre.
 // -----------------------------------------------------------------------------
 const PERIODES_IN = {
@@ -2399,6 +2400,7 @@ const PUNTS_IN = {
   edar: ["#2e8b57", "Depuradora", "depuradores"],
   emissions: ["#7a4fa3", "Indústria amb control d'emissions", "indústries amb control d'emissions"]
 };
+const VISTES_IN = { bisbal: ["La Bisbal", [[41.945, 3.012], [41.985, 3.058]]], ter: ["Baix Ter", [[41.975, 3.02], [42.099, 3.2]]], tot: ["Tot el mapa", null] };
 function carregaInundacio() {
   const cos = document.getElementById("inundaCos");
   const det = cos && cos.closest("details");
@@ -2414,13 +2416,15 @@ async function pintaInundacio(cos) {
   cos.innerHTML =
     `<p><b>Mapa de probabilitat${d.definitiu ? "" : ", pendent d'informació pública"}. No mostra una inundació en curs.</b></p>` +
     `<div class="tria-mun peces" id="inundaTria">${Object.entries(PERIODES_IN).map(([k, v]) => `<button type="button" data-t="${k}" aria-pressed="false">${v[0]}</button>`).join("")}</div>` +
-    '<p class="font dalt" id="inundaText"></p><div class="mapa-inc" id="mapaInunda"></div>' +
+    '<p class="font dalt" id="inundaText"></p>' +
+    `<div class="tria-mun peces" id="inundaVista">${Object.entries(VISTES_IN).map(([k, v]) => `<button type="button" data-v="${k}">📍 ${v[0]}</button>`).join("")}</div>` +
+    '<div class="mapa-inc" id="mapaInunda"></div>' +
     '<div class="llegenda"><span><b>Fondària de l\'aigua:</b></span><span><i style="background:#fff200"></i>fins a 0,40 m</span><span><i style="background:#ffa500"></i>de 0,40 a 1 m</span><span><i style="background:#e31a1c"></i>més d\'1 m</span></div>' +
     `<div class="llegenda">${Object.entries(PUNTS_IN).filter(([k]) => d.punts.some(p => p.tipus === k)).map(([, v]) => `<span><i style="background:${v[0]};border-radius:50%"></i>${v[2]}</span>`).join("")}</div>` +
     `<p class="font">El període de retorn és cada quant s'espera, de mitjana, una avinguda com aquella: no vol dir que passi un sol cop en aquests anys. ` +
-    `El mapa és per veure zones, no cases concretes (cada punt fa uns 6 metres). Només cobreix el Daró des de just abans de la Bisbal i part del Baix Ter: que un lloc no surti pintat no vol dir que no s'hi pugui inundar. ` +
+    `El mapa és per veure zones, no cases concretes (cada punt fa uns 6 metres). Recull els trams de risc següents: ${d.trams.map(t => esc(t.nom)).join("; ")}. On el dibuix es talla en línia recta s'acaba el mapa de l'ACA, no la zona inundable. Que un lloc no surti pintat no vol dir que no s'hi pugui inundar. ` +
     `<a href="${esc(d.url)}" target="_blank" rel="noopener">Mapes oficials de l'ACA</a>. En una emergència, truca al 112.</p>`;
-  const mapa = await mapaBase("mapaInunda", MUN_ANTENES, "Zones inundables: ACA", null, [[41.945, 3.012], [41.985, 3.058]]);
+  const mapa = await mapaBase("mapaInunda", MUN_ANTENES, "Zones inundables: ACA", null, VISTES_IN.bisbal[1]);
   if (!mapa) return;
   carrers(mapa, true);
   mapa._latdgFit = null;   // que el plegat no torni a allunyar el mapa: s'han de veure els carrers
@@ -2434,13 +2438,20 @@ async function pintaInundacio(cos) {
     punts.clearLayers();
     d.punts.filter(p => p.periodes.includes(t)).forEach(p => {
       const [color, nom] = PUNTS_IN[p.tipus];
-      L.circleMarker([p.lat, p.lon], { radius: 7, color: "#fff", weight: 2, fillColor: color, fillOpacity: 1 }).bindTooltip(nom)
+      L.circleMarker([p.lat, p.lon], { radius: mapa.getZoom() >= 13 ? 7 : 4, color: "#fff", weight: 1.5, fillColor: color, fillOpacity: 1 }).bindTooltip(nom)
         .bindPopup(`<b>${nom}</b><br>L'ACA el marca dins de la zona de ${PERIODES_IN[t][0]}, però no en diu el nom.`, { maxWidth: 240 }).addTo(punts);
     });
     document.getElementById("inundaText").textContent = PERIODES_IN[t][1];
     tria.querySelectorAll("button").forEach(b => { const a = b.dataset.t === t; b.classList.toggle("actiu", a); b.setAttribute("aria-pressed", a); });
   };
   tria.querySelectorAll("button").forEach(b => b.onclick = () => posa(b.dataset.t));
+  document.getElementById("inundaVista").querySelectorAll("button").forEach(b => b.onclick = () => {
+    mapa.fitBounds(VISTES_IN[b.dataset.v][1] || d.limits, { padding: [4, 4] });
+    mapa._latdgFit = null;
+  });
+  // De lluny, els punts més petits, que no tapin les zones.
+  const mida = () => mapa.getZoom() >= 13 ? 7 : 4;
+  mapa.on("zoomend", () => punts.eachLayer(p => p.setRadius(mida())));
   posa("100");
 }
 

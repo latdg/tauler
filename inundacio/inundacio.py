@@ -1,16 +1,18 @@
 # =============================================================================
-# ZONES INUNDABLES DEL DARÓ — La TdG · 24.12.2026
-# Mapes de perillositat i risc d'inundació de l'ACA (3r cicle), tram de risc
-# ES100100_110: el Daró de la Bisbal d'Empordà al Ter. L'ACA els publica en PDF
-# (QGIS) amb coordenades; d'aquí en surten:
+# ZONES INUNDABLES DEL BAIX EMPORDÀ — La TdG · 24.12.2026
+# Mapes de perillositat i risc d'inundació de l'ACA (3r cicle). Cada tram de risc
+# és un PDF (QGIS) amb coordenades; tots els que es passen s'uneixen en un sol mapa
+# (els noms, a TRAMS). D'aquí en surten:
 #   inundacio/t10.png, t100.png, t500.png  fondària per a cada període de retorn
 #                                          (Web Mercator, fons transparent)
 #   dades/inundacio.json                   límits, punts sensibles i encreuament
 #                                          amb els edificis del Cadastre
 # Es llança A MÀ i només quan l'ACA canvia els mapes (p. ex. en aprovar-los):
 #   pip install pikepdf pillow numpy pyproj shapely
-#   python inundacio/inundacio.py Perillositat_risc_ES100100_110.pdf
-# El PDF (250 MB) no es puja al repositori.
+#   python inundacio/inundacio.py Perillositat_risc_ES100100_110.pdf Perillositat_risc_ES100100_120.pdf ...
+# (sempre TOTS els trams: el mapa es torna a fer sencer)
+# Els PDF (uns 250 MB cada un) no es pugen al repositori.
+# Als PNG: 0, fora dels mapes; 1-3, fondària; 4, dins d'un mapa però sense inundar.
 # Un edifici compta quan la meitat o més de la planta és dins de la zona inundable.
 # =============================================================================
 import json
@@ -38,6 +40,16 @@ MUNICIPIS = ["17022", "17902", "17057", "17901", "17205"]
 # La capa de l'ACA queda uns 7 m al sud dels edificis del Cadastre (comprovat a
 # la Bisbal, Corçà, Forallac i Ullastret, 24.12.2026): es corregeix aquí.
 CORRECCIO_NORD, CORRECCIO_PUNTS = 7.0, 4.5
+TRAMS = {
+    "ES100100_110": "el Daró, de la Bisbal d'Empordà al Ter",
+    "ES100100_120": "el Ter, de Verges al mar",
+    "ES100618_010": "les rieres de l'Aubi, de Bell-lloc i de Belitrà, a Palamós i Calonge i Sant Antoni",
+    "ES100618_020": "la riera dels Molins i el Rifred, a Calonge i Sant Antoni",
+    "ES100618_030": "la riera de Fenals, a Platja d'Aro",
+    "ES100618_035": "el Ridaura, de Santa Cristina d'Aro a Platja d'Aro",
+    "ES100618_040": "les rieres de Sant Feliu de Guíxols",
+}
+PAS = 8.0                           # metres Web Mercator per píxel (uns 6 m sobre el terreny)
 ESCALA = 0.36                       # punts de PDF per unitat de dibuix de QGIS (200 ppp)
 A_UTM = Transformer.from_crs(4326, 25831, always_xy=True)
 A_GEO = Transformer.from_crs(25831, 4326, always_xy=True)
@@ -86,11 +98,17 @@ class Mapa:
                 self.y0 + self.my * (self.oy + self.s * fila) * ESCALA + CORRECCIO_NORD)
 
     def fondaria(self, t):
-        o = capes_grans(self.pdf.pages[PAG_FONDARIA[t]], "/Mask")[-1]
-        rgb = np.array(PdfImage(o).as_pil_image().convert("RGB")).astype(int)
-        aigua = np.array(PdfImage(o.Mask).as_pil_image().convert("L")) < 128
-        classe = ((rgb[..., None, :] - COLORS) ** 2).sum(-1).argmin(-1) + 1
-        return np.where(aigua, classe, 0).astype("uint8")
+        # Pot haver-hi més d'una capa; només compten les que tenen els colors de la llegenda.
+        res = 0
+        for o in capes_grans(self.pdf.pages[PAG_FONDARIA[t]], "/Mask"):
+            rgb = np.array(PdfImage(o).as_pil_image().convert("RGB")).astype(int)
+            aigua = np.array(PdfImage(o.Mask).as_pil_image().convert("L")) < 128
+            d = ((rgb[..., None, :] - COLORS) ** 2).sum(-1)
+            propi = aigua.any() and float((d.min(-1)[aigua] < 5000).mean()) > .9
+            print("  capa de fondària", t, int(aigua.sum()), "píxels", "" if propi else "· DESCARTADA (altres colors)")
+            if propi:
+                res = np.maximum(res, np.where(aigua, d.argmin(-1) + 1, 0))
+        return res.astype("uint8")
 
     def zona(self, t):
         """Zona inundable sencera (la de la capa de població, que també pinta els edificis)."""
@@ -126,25 +144,40 @@ class Mapa:
         return surt
 
 
-def png_mercator(mapa, classes, fitxer):
-    h, w = classes.shape
-    xs, ys = zip(*[UTM_MERC.transform(*mapa.a_utm(f, c)) for f, c in ((0, 0), (0, w), (h, 0), (h, w))])
-    x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
-    pas = 8.0                                     # uns 6 m sobre el terreny
-    ample, alt = int((x1 - x0) / pas), int((y1 - y0) / pas)
-    X, Y = np.meshgrid(x0 + (np.arange(ample) + .5) * pas, y1 - (np.arange(alt) + .5) * pas)
-    f, c = mapa.a_pixel(*MERC_UTM.transform(X, Y))
-    f, c = np.floor(f).astype(int), np.floor(c).astype(int)
-    dins = (f >= 0) & (f < h) & (c >= 0) & (c < w)
-    out = np.zeros((alt, ample), "uint8")
-    out[dins] = classes[f[dins], c[dins]]
-    im = Image.fromarray(out, "P")
-    im.putpalette([0, 0, 0] + COLORS.flatten().tolist())
-    im.save(fitxer, transparency=0, optimize=True)
-    geo = Transformer.from_crs(3857, 4326, always_xy=True)
-    lo0, la0 = geo.transform(x0, y1 - alt * pas)
-    lo1, la1 = geo.transform(x0 + ample * pas, y1)
-    return [[round(la0, 6), round(lo0, 6)], [round(la1, 6), round(lo1, 6)]]
+def caixa_mercator(mapes, forma):
+    h, w = forma
+    q = [UTM_MERC.transform(*m.a_utm(f, c)) for m in mapes for f, c in ((0, 0), (0, w), (h, 0), (h, w))]
+    x0, y1 = min(p[0] for p in q), max(p[1] for p in q)
+    return x0, y1, int((max(p[0] for p in q) - x0) / PAS), int((y1 - min(p[1] for p in q)) / PAS)
+
+
+def png_mercator(mapes, fondaries, caixa, fitxer):
+    x0, y1, ample, alt = caixa
+    X, Y = np.meshgrid(x0 + (np.arange(ample) + .5) * PAS, y1 - (np.arange(alt) + .5) * PAS)
+    X, Y = MERC_UTM.transform(X, Y)
+    aigua, cobert = np.zeros((alt, ample), "uint8"), np.zeros((alt, ample), bool)
+    for m, classes in zip(mapes, fondaries):
+        v, dins = llegir(classes, *m.a_pixel(X, Y))
+        comuns = dins & cobert
+        if comuns.any():
+            print("  encaix entre mapes:", round(100 * float(((v > 0) == (aigua > 0))[comuns].mean()), 1), "% de coincidència")
+        aigua, cobert = np.maximum(aigua, v), cobert | dins
+    im = Image.fromarray(np.where(aigua > 0, aigua, np.where(cobert, 4, 0)).astype("uint8"), "P")
+    im.putpalette([0, 0, 0] + COLORS.flatten().tolist() + [0, 0, 0])
+    im.save(fitxer, transparency=bytes([0, 255, 255, 255, 0]), optimize=True)
+
+
+def ajunta_punts(llistes):
+    """Un punt que surt a dos mapes (a menys de 15 m i del mateix tipus) només compta un cop."""
+    res = []
+    for p in (p for ll in llistes for p in ll):
+        x, y = A_UTM.transform(p["lon"], p["lat"])
+        igual = next((q for q in res if q["tipus"] == p["tipus"] and np.hypot(q["x"] - x, q["y"] - y) < 15), None)
+        if igual:
+            igual["periodes"] = [t for t in PERIODES if t in igual["periodes"] or t in p["periodes"]]
+        else:
+            res.append({**p, "x": x, "y": y})
+    return [{k: v for k, v in p.items() if k not in "xy"} for p in res]
 
 
 def mostra(g):
@@ -167,7 +200,7 @@ def llegir(capa, f, c):
     return v, dins
 
 
-def edificis(mapa, fond, zones):
+def edificis(mapes, fond, zones):
     noms = json.loads((ARREL / "dades" / "edificis.json").read_text(encoding="utf-8"))["municipis"]
     res = {}
     for codi in MUNICIPIS:
@@ -176,26 +209,35 @@ def edificis(mapa, fond, zones):
              {t: {"edificis": 0, "habitatges": 0, "mesUnMetre": 0, "usos": {}} for t in PERIODES}}
         for e in fs:
             g = shapely.transform(shape(e["geometry"]), lambda a: np.column_stack(A_UTM.transform(a[:, 0], a[:, 1]))).buffer(0)
-            f, c = mapa.a_pixel(*mostra(g))
-            r["coberts"] += bool(llegir(zones["10"], f, c)[1].any())
+            punts, p = mostra(g), e["properties"]
             x0, y0, x1, y1 = g.bounds
-            f0, c0 = mapa.a_pixel(x0 - 7, y1 + 7)
-            f1, c1 = mapa.a_pixel(x1 + 7, y0 - 7)
-            for t in PERIODES:
-                if llegir(zones[t], f, c)[0].mean() < .5:
+            cobert, part, metre = False, dict.fromkeys(PERIODES, 0.0), dict.fromkeys(PERIODES, False)
+            for m, fo, zo in zip(mapes, fond, zones):
+                f, c = m.a_pixel(*punts)
+                if not llegir(zo["10"], f, c)[1].any():
                     continue
-                q, p = r["periodes"][t], e["properties"]
+                cobert = True
+                f0, c0 = m.a_pixel(x0 - 7, y1 + 7)
+                f1, c1 = m.a_pixel(x1 + 7, y0 - 7)
+                for t in PERIODES:
+                    part[t] = max(part[t], float(llegir(zo[t], f, c)[0].mean()))
+                    vora = fo[t][max(0, int(f0)):max(0, int(f1) + 1), max(0, int(c0)):max(0, int(c1) + 1)]
+                    metre[t] |= bool(vora.size and vora.max() == 3)
+            r["coberts"] += cobert
+            for t in PERIODES:
+                if part[t] < .5:
+                    continue
+                q = r["periodes"][t]
                 q["edificis"] += 1
                 q["habitatges"] += p.get("hab", 0)
-                vora = fond[t][max(0, int(f0)):max(0, int(f1) + 1), max(0, int(c0)):max(0, int(c1) + 1)]
-                q["mesUnMetre"] += bool(vora.size and vora.max() == 3)
+                q["mesUnMetre"] += metre[t]
                 us = p.get("us") or "Altres"
                 q["usos"][us] = q["usos"].get(us, 0) + 1
         res[codi] = r
     return res
 
 
-def escoles(mapa, zones):
+def escoles(mapes, zones):
     """Les coordenades del registre tenen 3 decimals (±50 m): «dins» només si tot el marge és dins."""
     if not OBERTES.exists():
         return []
@@ -204,10 +246,10 @@ def escoles(mapa, zones):
         if e["mun"] not in MUNICIPIS or not e.get("lat"):
             continue
         LO, LA = np.meshgrid(e["lon"] + np.linspace(-.0005, .0005, 9), e["lat"] + np.linspace(-.0005, .0005, 9))
-        f, c = mapa.a_pixel(*A_UTM.transform(LO.ravel(), LA.ravel()))
+        utm = A_UTM.transform(LO.ravel(), LA.ravel())
         est = {}
         for t in PERIODES:
-            part = llegir(zones[t], f, c)[0].mean()
+            part = max(llegir(zo[t], *m.a_pixel(*utm))[0].mean() for m, zo in zip(mapes, zones))
             if part > 0:
                 est[t] = "dins" if part == 1 else "vora"
         if est:
@@ -216,25 +258,37 @@ def escoles(mapa, zones):
 
 
 def main():
-    pdf = pikepdf.open(sys.argv[1])
-    mapa = Mapa(pdf)
-    fond = {t: mapa.fondaria(t) for t in PERIODES}
-    zones = {t: mapa.zona(t) | (fond[t] > 0) for t in PERIODES}
+    trams, mapes, fond, zones = [], [], [], []
+    for fitxer in sys.argv[1:]:
+        codi = re.search(r"ES\d{6}_\d{3}", Path(fitxer).name).group()
+        print(codi, TRAMS[codi])
+        m = Mapa(pikepdf.open(fitxer))
+        trams.append({"codi": codi, "nom": TRAMS[codi]})
+        mapes.append(m)
+        fond.append({t: m.fondaria(t) for t in PERIODES})
+        zones.append({t: m.zona(t) | (fond[-1][t] > 0) for t in PERIODES})
     carpeta = Path(__file__).resolve().parent
+    caixa = caixa_mercator(mapes, fond[0]["10"].shape)
     for t in PERIODES:
-        limits = png_mercator(mapa, fond[t], carpeta / f"t{t}.png")
+        png_mercator(mapes, [f[t] for f in fond], caixa, carpeta / f"t{t}.png")
+    x0, y1, ample, alt = caixa
+    geo = Transformer.from_crs(3857, 4326, always_xy=True)
+    lo0, la0 = geo.transform(x0, y1 - alt * PAS)
+    lo1, la1 = geo.transform(x0 + ample * PAS, y1)
     sortida = {
         "generat": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "tram": "ES100100_110", "dataMapes": "desembre del 2026", "definitiu": False,
+        "trams": trams, "dataMapes": "desembre del 2026", "definitiu": False,
         "font": "Agència Catalana de l'Aigua",
         "url": "https://aca.gencat.cat/ca/laca/informacio-publica/projectes-de-disposicions-plans-i-programes/",
-        "limits": limits, "imatges": {t: f"inundacio/t{t}.png" for t in PERIODES},
-        "punts": mapa.punts(), "municipis": edificis(mapa, fond, zones), "escoles": escoles(mapa, zones),
+        "limits": [[round(la0, 6), round(lo0, 6)], [round(la1, 6), round(lo1, 6)]],
+        "imatges": {t: f"inundacio/t{t}.png" for t in PERIODES},
+        "punts": ajunta_punts([m.punts() for m in mapes]),
+        "municipis": edificis(mapes, fond, zones), "escoles": escoles(mapes, zones),
     }
     (ARREL / "dades" / "inundacio.json").write_text(json.dumps(sortida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for c, m in sortida["municipis"].items():
         print(m["nom"], m["coberts"], "/", m["edificis"], {t: (q["edificis"], q["habitatges"], q["mesUnMetre"]) for t, q in m["periodes"].items()})
-    print(limits, len(sortida["punts"]), "punts", sortida["escoles"])
+    print(sortida["limits"], len(sortida["punts"]), "punts", sortida["escoles"])
 
 
 if __name__ == "__main__":
