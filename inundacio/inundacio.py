@@ -38,8 +38,9 @@ PAG_PUNTS = {"10": 11, "100": 12, "500": 13}
 COLORS = np.array([[255, 242, 0], [255, 165, 0], [227, 26, 28]])   # fins a 0,40 m · 0,40-1 m · més d'1 m
 MUNICIPIS = ["17022", "17902", "17057", "17901", "17205"]
 # La capa de l'ACA queda uns 7 m al sud dels edificis del Cadastre (comprovat a
-# la Bisbal, Corçà, Forallac i Ullastret, 24.12.2026): es corregeix aquí.
-CORRECCIO_NORD, CORRECCIO_PUNTS = 7.0, 4.5
+# la Bisbal, Corçà, Forallac i Ullastret, 24.12.2026): es corregeix aquí. És un
+# desplaçament del paper: als mapes de més detall és proporcionalment més petit.
+CORRECCIO_NORD, CORRECCIO_PUNTS = 7.0, 4.5      # metres als mapes 1:50.000
 TRAMS = {
     "ES100100_110": "el Daró, de la Bisbal d'Empordà al Ter",
     "ES100100_120": "el Ter, de Verges al mar",
@@ -87,15 +88,17 @@ class Mapa:
         b = contingut(pdf.pages[PAG_POBLACIO["100"]])
         s, _, _, _, ox, oy = [float(v) for v in re.search(rb"(1\.000\d+) (0) (0) (1\.000\d+) (15\d\.\d+) (6\d\.\d+)\s+cm", b).groups()]
         self.s, self.ox, self.oy = s, ox, oy
+        self.escala = round(self.mx / 0.0254 * 72 / 100) * 100      # 1:50.000, 1:25.000, 1:10.000, 1:5.000
+        self.nord, self.nord_punts = CORRECCIO_NORD * self.escala / 50000, CORRECCIO_PUNTS * self.escala / 50000
 
     def a_pixel(self, x, y):
         X = (np.asarray(x) - self.x0) / self.mx / ESCALA
-        Y = (np.asarray(y) - CORRECCIO_NORD - self.y0) / self.my / ESCALA
+        Y = (np.asarray(y) - self.nord - self.y0) / self.my / ESCALA
         return (Y - self.oy) / self.s, (X - self.ox) / self.s
 
     def a_utm(self, fila, col):
         return (self.x0 + self.mx * (self.ox + self.s * col) * ESCALA,
-                self.y0 + self.my * (self.oy + self.s * fila) * ESCALA + CORRECCIO_NORD)
+                self.y0 + self.my * (self.oy + self.s * fila) * ESCALA + self.nord)
 
     def fondaria(self, t):
         # Pot haver-hi més d'una capa; només compten les que tenen els colors de la llegenda.
@@ -104,7 +107,7 @@ class Mapa:
             rgb = np.array(PdfImage(o).as_pil_image().convert("RGB")).astype(int)
             aigua = np.array(PdfImage(o.Mask).as_pil_image().convert("L")) < 128
             d = ((rgb[..., None, :] - COLORS) ** 2).sum(-1)
-            propi = aigua.any() and float((d.min(-1)[aigua] < 5000).mean()) > .9
+            propi = aigua.any() and float((d.min(-1)[aigua] < 5000).mean()) > .5
             print("  capa de fondària", t, int(aigua.sum()), "píxels", "" if propi else "· DESCARTADA (altres colors)")
             if propi:
                 res = np.maximum(res, np.where(aigua, d.argmin(-1) + 1, 0))
@@ -135,7 +138,7 @@ class Mapa:
             tipus = dict(zip(sorted(llegenda, key=llegenda.get), ["emissions", "edar", "patrimoni", "proteccio"]))
             for im, x, y in icones:
                 X = self.x0 + self.mx * x * ESCALA
-                Y = self.y0 + self.my * y * ESCALA + CORRECCIO_PUNTS
+                Y = self.y0 + self.my * y * ESCALA + self.nord_punts
                 res.setdefault((tipus[im], round(X), round(Y)), []).append(t)
         surt = []
         for (k, X, Y), ts in sorted(res.items()):
@@ -151,17 +154,43 @@ def caixa_mercator(mapes, forma):
     return x0, y1, int((max(p[0] for p in q) - x0) / PAS), int((y1 - min(p[1] for p in q)) / PAS)
 
 
+def finestra(m, forma, caixa):
+    """El tros del mapa comú que toca a un tram i, per a 9 punts de cada píxel, d'on es llegeixen."""
+    if not hasattr(m, "tros"):
+        x0, y1, ample, alt = caixa
+        h, w = forma
+        q = [UTM_MERC.transform(*m.a_utm(f, c)) for f, c in ((0, 0), (0, w), (h, 0), (h, w))]
+        c0 = max(0, int((min(p[0] for p in q) - x0) / PAS) - 1)
+        c1 = min(ample, int((max(p[0] for p in q) - x0) / PAS) + 2)
+        f0 = max(0, int((y1 - max(p[1] for p in q)) / PAS) - 1)
+        f1 = min(alt, int((y1 - min(p[1] for p in q)) / PAS) + 2)
+        llocs = []
+        for dy in (1 / 6, 1 / 2, 5 / 6):
+            for dx in (1 / 6, 1 / 2, 5 / 6):
+                X, Y = np.meshgrid(x0 + (np.arange(c0, c1) + dx) * PAS, y1 - (np.arange(f0, f1) + dy) * PAS)
+                f, c = m.a_pixel(*MERC_UTM.transform(X, Y))
+                llocs.append((np.floor(f).astype("int32"), np.floor(c).astype("int32")))
+        m.tros = (slice(f0, f1), slice(c0, c1)), llocs
+    return m.tros
+
+
 def png_mercator(mapes, fondaries, caixa, fitxer):
-    x0, y1, ample, alt = caixa
-    X, Y = np.meshgrid(x0 + (np.arange(ample) + .5) * PAS, y1 - (np.arange(alt) + .5) * PAS)
-    X, Y = MERC_UTM.transform(X, Y)
+    """Uneix els mapes: on se n'encavalquen dos, mana el de més detall. De cada píxel
+    es miren 9 punts, perquè les rieres estretes no quedin trencades."""
+    _, _, ample, alt = caixa
     aigua, cobert = np.zeros((alt, ample), "uint8"), np.zeros((alt, ample), bool)
-    for m, classes in zip(mapes, fondaries):
-        v, dins = llegir(classes, *m.a_pixel(X, Y))
-        comuns = dins & cobert
+    for m, classes in sorted(zip(mapes, fondaries), key=lambda q: -q[0].escala):
+        tros, llocs = finestra(m, classes.shape, caixa)
+        lectures = [llegir(classes, f, c) for f, c in llocs]
+        dins = np.logical_and.reduce([d for _, d in lectures])
+        n = np.stack([sum((v == k).astype("uint8") for v, _ in lectures) for k in (1, 2, 3)])
+        v = np.where(n.sum(0) >= 3, n.argmax(0) + 1, 0).astype("uint8")
+        abans = aigua[tros]
+        comuns = dins & cobert[tros] & ((abans > 0) | (v > 0))
         if comuns.any():
-            print("  encaix entre mapes:", round(100 * float(((v > 0) == (aigua > 0))[comuns].mean()), 1), "% de coincidència")
-        aigua, cobert = np.maximum(aigua, v), cobert | dins
+            print("  encaix 1:%d amb els anteriors: %.0f %% de l'aigua coincideix" % (m.escala, 100 * float(((v > 0) & (abans > 0))[comuns].mean())))
+        aigua[tros] = np.where(dins, v, abans)
+        cobert[tros] |= dins
     im = Image.fromarray(np.where(aigua > 0, aigua, np.where(cobert, 4, 0)).astype("uint8"), "P")
     im.putpalette([0, 0, 0] + COLORS.flatten().tolist() + [0, 0, 0])
     im.save(fitxer, transparency=bytes([0, 255, 255, 255, 0]), optimize=True)
