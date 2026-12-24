@@ -1,8 +1,9 @@
 {
- "generat": "2026-12-23T23:16:55+00:00",
+ "generat": "2026-12-24T14:08:45+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)"
+  "Odeón Girona (Salt)",
+  "Cinema Montgrí"
  ],
  "films": [
   {
@@ -605,8 +606,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10771",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10771"
    },
-   "nota": 7.4,
-   "vots": 592,
+   "nota": 7.5,
+   "vots": 699,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -829,8 +830,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11143",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11143"
    },
-   "nota": 7.0,
-   "vots": 176,
+   "nota": 6.989,
+   "vots": 179,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -991,8 +992,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10728"
    },
-   "nota": 7.5,
-   "vots": 373,
+   "nota": 7.513,
+   "vots": 391,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1179,8 +1180,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11320",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11320"
    },
-   "nota": 7.0,
-   "vots": 126,
+   "nota": 7.027,
+   "vots": 130,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2374,8 +2375,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10902",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10902"
    },
-   "nota": 6.612,
-   "vots": 1121,
+   "nota": 6.605,
+   "vots": 1268,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2405,7 +2406,7 @@
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11236"
    },
    "nota": 7.0,
-   "vots": 173,
+   "vots": 174,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3009,8 +3010,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11086",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11086"
    },
-   "nota": 7.5,
-   "vots": 10,
+   "nota": 7.7,
+   "vots": 23,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3117,8 +3118,57 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10874",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10874"
    },
-   "nota": 7.584,
-   "vots": 793,
+   "nota": 7.6,
+   "vots": 803,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "wild horse nine",
+   "titol": "Wild Horse Nine",
+   "titolFont": "Wild Horse Nine",
+   "sinopsi": "Poc abans del cop d’estat d’en Pinochet, el 1973, en MJ (Steve Buscemi), superior dels agents de la CIA Chris (John Malkovich) i Lee (Sam Rockwell), els trasllada de Santiago a l’illa de Pasqua. Entre les emblemàtiques estàtues de l’illa, mentre els dos companys de llarga trajectòria s’enfronten al seu fosc passat i a les conspiracions del present, el vincle que Chris estableix amb dues estudiants rebels (Mariana di Girolamo i Ailín Salas) amenaça de fer prendre un rumb inesperat a l’estada de tots plegats en aquest paradís remot",
+   "durada": "",
+   "genere": "",
+   "edat": "",
+   "director": "Martin McDonagh",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6949-cinema-wild-horse-nine.html",
+   "sessions": [
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-25",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-26",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-26",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-27",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.91,
+   "vots": 443,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3208,8 +3258,8 @@
     }
    ],
    "entrades": {},
-   "nota": 6.492,
-   "vots": 129,
+   "nota": 6.489,
+   "vots": 132,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3243,57 +3293,8 @@
     }
    ],
    "entrades": {},
-   "nota": 7.026,
+   "nota": 7.0,
    "vots": 98,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "wild horse nine",
-   "titol": "Wild Horse Nine",
-   "titolFont": "Wild Horse Nine",
-   "sinopsi": "Poc abans del cop d’estat d’en Pinochet, el 1973, en MJ (Steve Buscemi), superior dels agents de la CIA Chris (John Malkovich) i Lee (Sam Rockwell), els trasllada de Santiago a l’illa de Pasqua. Entre les emblemàtiques estàtues de l’illa, mentre els dos companys de llarga trajectòria s’enfronten al seu fosc passat i a les conspiracions del present, el vincle que Chris estableix amb dues estudiants rebels (Mariana di Girolamo i Ailín Salas) amenaça de fer prendre un rumb inesperat a l’estada de tots plegats en aquest paradís remot",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Martin McDonagh",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6949-cinema-wild-horse-nine.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-25",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-26",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-26",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-27",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.9,
-   "vots": 441,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3357,8 +3358,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
    },
-   "nota": 7.755,
-   "vots": 408,
+   "nota": 7.765,
+   "vots": 420,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3450,8 +3451,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11363"
    },
-   "nota": 8.275,
-   "vots": 616,
+   "nota": 8.26,
+   "vots": 636,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3663,41 +3664,15 @@
     }
    ],
    "entrades": {},
-   "nota": 8.28,
-   "vots": 5262,
+   "nota": 8.279,
+   "vots": 5272,
    "plataformes": [
     "Filmin",
+    "fuboTV",
+    "FlixOlé",
     "rtve"
    ],
    "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
-  },
-  {
-   "key": "rose",
-   "titol": "Rose",
-   "titolFont": "Rose",
-   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
-   "durada": "94",
-   "genere": "Drama, Històric",
-   "edat": "",
-   "director": "Markus Schleinzer",
-   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
-   "web": "https://cinemamontgri.cat/rose/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "VOSC",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.735,
-   "vots": 85,
-   "plataformes": [],
-   "plataformesUrl": ""
   },
   {
    "key": "talento para matar",
@@ -3750,47 +3725,38 @@
     }
    ],
    "entrades": {},
-   "nota": 7.099,
-   "vots": 71,
+   "nota": 7.1,
+   "vots": 73,
    "plataformes": [],
    "plataformesUrl": ""
   },
   {
-   "key": "ray gunn",
-   "titol": "Ray Gunn",
-   "titolFont": "Ray Gunn",
-   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
-   "durada": "119",
-   "genere": "Animació, Ciència-ficció",
+   "key": "rose",
+   "titol": "Rose",
+   "titolFont": "Rose",
+   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
+   "durada": "94",
+   "genere": "Drama, Històric",
    "edat": "",
-   "director": "Brad Bird",
-   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
+   "director": "Markus Schleinzer",
+   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "web": "https://cinemamontgri.cat/ray-gunn/",
+   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
+   "web": "https://cinemamontgri.cat/rose/",
    "sessions": [
     {
      "cinema": "Cinema Montgrí",
-     "data": "2027-01-02",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-03",
-     "hora": "17:00",
-     "format": "",
+     "data": "2027-01-01",
+     "hora": "21:30",
+     "format": "VOSC",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.839,
-   "vots": 242,
-   "plataformes": [
-    "Netflix"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
+   "nota": 7.75,
+   "vots": 86,
+   "plataformes": [],
+   "plataformesUrl": ""
   },
   {
    "key": "el gat amb barret",
@@ -3829,10 +3795,47 @@
     }
    ],
    "entrades": {},
-   "nota": 6.9,
-   "vots": 75,
+   "nota": 6.974,
+   "vots": 78,
    "plataformes": [],
    "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
+  },
+  {
+   "key": "ray gunn",
+   "titol": "Ray Gunn",
+   "titolFont": "Ray Gunn",
+   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
+   "durada": "119",
+   "genere": "Animació, Ciència-ficció",
+   "edat": "",
+   "director": "Brad Bird",
+   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "web": "https://cinemamontgri.cat/ray-gunn/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-02",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-03",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.881,
+   "vots": 311,
+   "plataformes": [
+    "Netflix"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
   },
   {
    "key": "una guineu sota la lluna rosa",
@@ -3961,8 +3964,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 6.19,
-   "vots": 29,
+   "nota": 6.0,
+   "vots": 32,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4021,8 +4024,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 8.2,
-   "vots": 5,
+   "nota": 7.571,
+   "vots": 7,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4041,8 +4044,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 6.2,
-   "vots": 4,
+   "nota": 6.4,
+   "vots": 5,
    "plataformes": [],
    "plataformesUrl": ""
   },
