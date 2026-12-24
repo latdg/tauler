@@ -1,0 +1,12 @@
+name: Prova carburants
+on: { push: { branches: [prova-carburants] } }
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: |
+          for i in 1 2 3; do
+          for u in https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/17 https://geoportalgasolineras.es/geoportal/resources/files/preciosEESS_es.xls; do
+            echo "== $u"; curl -sL -m 45 -A "Mozilla/5.0 (LaTdG-redaccio; latdg@laguait.cat)" -o r -w '%{http_code} %{size_download} %{time_total}\n' "$u" || echo "error $?"; head -c 300 r | tr -d '\0' ; echo; rm -f r
+          done; done
