@@ -164,7 +164,11 @@ def piezometres():
 # -----------------------------------------------------------------------------
 # CARBURANTS (port de taulerCarburants_)
 # -----------------------------------------------------------------------------
-CARBURANTS_URL = ("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/"
+# 24.12.2026: el servei antic (sedeaplicaciones.minetur.gob.es) dona error 503 des del
+# 03.12.2026 i el nou no contesta als servidors de GitHub. Es llegeix el fitxer del
+# Geoportal de benzineres (mateix Ministeri, renovat cada hora); el servei nou, de reserva.
+CARBURANTS_XLS = "https://geoportalgasolineras.es/geoportal/resources/files/preciosEESS_es.xls"
+CARBURANTS_URL = ("https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/"
                   "PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/17")
 CARBURANTS_MUNICIPIS = re.compile(r"bisbal|corca|forallac|cruilles|ullastret")
 CARBURANTS_C66 = re.compile(r"celra|bordils|juia|sant marti vell|palafrugell|mont-ras|montras|regencos|begur|\bpera\b")
@@ -212,10 +216,35 @@ def text_bonic(s):
     return " ".join(sortida)
 
 
-def carburants():
-    r = requests.get(CARBURANTS_URL, headers=CAPCALERES, timeout=120)
+def carburants_geoportal():
+    """El fitxer del Geoportal, amb les mateixes claus que el servei del Ministeri."""
+    import xlrd
+    r = requests.get(CARBURANTS_XLS, headers=CAPCALERES, timeout=120)
     r.raise_for_status()
-    dades = r.json()
+    full = xlrd.open_workbook(file_contents=r.content).sheet_by_index(0)
+    cap = next(i for i in range(20) if str(full.cell_value(i, 0)).strip() == "Provincia")
+    data = next((str(full.cell_value(i, 1)) for i in range(cap) if str(full.cell_value(i, 0)).startswith("Fecha")), "")
+    claus = [re.sub(r"\s+", " ", str(v)).strip() for v in full.row_values(cap)]
+    claus = [{"Longitud": "Longitud (WGS84)"}.get(k, k) for k in claus]
+    llista = []
+    for i in range(cap + 1, full.nrows):
+        fila = full.row_values(i)
+        if norm(fila[0]) == "girona":
+            # El gasoil C (calefacció) no hi era: el servei del Ministeri no el donava.
+            llista.append({k: v for k, v in zip(claus, fila) if norm(k) != "precio gasoleo c"})
+    if not llista:
+        raise ValueError("el fitxer del Geoportal no porta cap benzinera de Girona")
+    return {"Fecha": data, "ListaEESSPrecio": llista}
+
+
+def carburants():
+    try:
+        dades = carburants_geoportal()
+    except Exception as e:
+        print(f"  carburants: el Geoportal no va ({e}); es prova el servei del Ministeri", file=sys.stderr)
+        r = requests.get(CARBURANTS_URL, headers=CAPCALERES, timeout=30)
+        r.raise_for_status()
+        dades = r.json()
     llista = dades.get("ListaEESSPrecio")
     if not isinstance(llista, list):
         raise ValueError("la resposta no porta la llista de benzineres")
@@ -2920,7 +2949,7 @@ FUNCIONS = {
 }
 UN_COP_AL_DIA = {"clima"}
 # 21.10.2026: cada quants minuts com a mínim es torna a consultar un bloc.
-CADA_MINUTS = {"pollen": 60, "recarrega": RECARREGA_DIES_REGISTRES * 24 * 60, "necrologiques": 60, "plujaAhir": 60}
+CADA_MINUTS = {"pollen": 60, "recarrega": RECARREGA_DIES_REGISTRES * 24 * 60, "necrologiques": 60, "plujaAhir": 60, "carburants": 30}
 
 
 def llegeix(cami, defecte):
