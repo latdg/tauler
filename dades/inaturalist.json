@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-25T11:38:21+00:00",
+ "actualitzat": "2026-12-26T11:04:59+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -15,7 +15,7 @@
     ],
     [
      "🦋 Insectes",
-     50
+     51
     ],
     [
      "🍄 Fongs",
@@ -28,10 +28,6 @@
     [
      "🐟 Peixos",
      4
-    ],
-    [
-     "🐾 Altres",
-     2
     ],
     [
      "🐸 Amfibis",
@@ -51,6 +47,10 @@
     ],
     [
      "🦊 Mamífers",
+     1
+    ],
+    [
+     "🐾 Altres",
      1
     ]
    ],
@@ -376,9 +376,9 @@
      "data": "2026-09-17",
      "url": "https://www.inaturalist.org/observations/421743785",
      "nom": "",
-     "cientific": "",
-     "rang": "",
-     "grup": "🐾 Altres",
+     "cientific": "Stratiomyidae",
+     "rang": "family",
+     "grup": "🦋 Insectes",
      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/777695964/small.jpg",
      "autor": "Ara",
      "lloc": "La Bisbal d'Empordà, Girona, Espanya",
