@@ -218,6 +218,8 @@ nav .nav-grup:first-child{margin-top:0}
 figure.camera{margin:4px 0 8px}
 figure.camera img{display:block;width:100%;height:auto;border:1px solid var(--linia);border-radius:8px;background:var(--linia)}
 figure.camera figcaption{color:var(--suau);font-size:.85rem;margin-top:4px}
+/* 26.12.2026: al mòbil, si només hi ha una càmera visible, ocupa tota l'amplada */
+@media (max-width:700px){.cameres:not(:has(.bloc-camera:not([hidden]) ~ .bloc-camera:not([hidden]))){grid-template-columns:minmax(0,1fr)}}
 @media (max-width:700px){.cameres{gap:8px}.cameres h3{font-size:.9rem}figure.camera figcaption{font-size:.75rem}}
 /* PEU «LA TdG» (el mateix de la pàgina de talls d'àudio) */
 .peu-tdg{max-width:1100px;margin:0 auto;padding:0 16px 16px}
