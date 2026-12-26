@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-25T15:56:02+00:00",
+ "generat": "2026-12-26T14:04:12+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,21 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-12-25T15:56:23+00:00",
+  "quan": "2026-12-26T14:04:32+00:00",
   "dies": [
-   {
-    "data": "2026-12-22",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 22/12/2026",
-    "farmacies": [
-     {
-      "farmacia": "ESTER COLL BRUNET",
-      "poblacio": "LA BISBAL D'EMPORDA",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "C/Josep Irla, 14",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-12-23",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 23/12/2026",
@@ -143,6 +130,19 @@
       "poblacio": "VULPELLAC",
       "horari": "09:00 - 09:00 (dia seg.)",
       "adreca": "C/Carme Carles, 16",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-01",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 01/01/2027",
+    "farmacies": [
+     {
+      "farmacia": "ESTER COLL BRUNET",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "C/Josep Irla, 14",
       "telefon": "674038640"
      }
     ]
