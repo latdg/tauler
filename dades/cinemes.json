@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-26T13:28:58+00:00",
+ "generat": "2026-12-26T22:06:23+00:00",
  "ambTmdb": true,
  "errors": [
   "Odeón Girona (Salt)"
@@ -580,13 +580,6 @@
      "data": "2026-12-26",
      "hora": "18:15",
      "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-26",
-     "hora": "19:00",
-     "format": "VOSE",
      "preu": ""
     },
     {
@@ -2719,20 +2712,6 @@
    "sessions": [
     {
      "cinema": "Cinema Montgrí",
-     "data": "2026-12-26",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-26",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
      "data": "2026-12-27",
      "hora": "17:00",
      "format": "CAT",
@@ -2788,30 +2767,58 @@
    "plataformesUrl": ""
   },
   {
-   "key": "los miserables",
-   "titol": "Els miserables",
-   "titolFont": "Los miserables",
-   "sinopsi": "Després de dinou anys a presó per robar pa, Jean Valjean intenta refer la seva vida sota una nova identitat i cuidar la petita Cosette, la filla òrfena de la",
-   "durada": "178",
-   "genere": "Drama, Històric",
+   "key": "el director",
+   "titol": "El director",
+   "titolFont": "El director",
+   "sinopsi": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
+   "durada": "",
+   "genere": "",
    "edat": "",
-   "director": "Fred Cavayé",
-   "actors": "Vincent Lindon, Tahar Rahim, Noémie Merlant, Camille Cottin, Benjamin Lavernhe, Vassili Schneider, Megan Northam, Marie Colomb",
+   "director": "Dani de la Orden",
+   "actors": "",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
-   "web": "https://cinemamontgri.cat/los-miserables/",
+   "poster": "https://image.tmdb.org/t/p/w342/6Imq5VnFMNJJ9F05yeELdTcluvm.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6952-cinema-el-director.html",
    "sessions": [
     {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-26",
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-27",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-28",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-28",
      "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2026-12-29",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-01",
+     "hora": "17:00",
      "format": "",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.0,
-   "vots": 98,
+   "nota": 6.2,
+   "vots": 2,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2829,20 +2836,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
    "web": "https://cultura.palafrugell.cat/ca/programacio/c/6949-cinema-wild-horse-nine.html",
    "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-26",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-26",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "TeMePé Palafrugell",
      "data": "2026-12-27",
@@ -2917,62 +2910,6 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11358"
    }
-  },
-  {
-   "key": "el director",
-   "titol": "El director",
-   "titolFont": "El director",
-   "sinopsi": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Dani de la Orden",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6Imq5VnFMNJJ9F05yeELdTcluvm.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6952-cinema-el-director.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-27",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-28",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-28",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-29",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-01",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 6.2,
-   "vots": 2,
-   "plataformes": [],
-   "plataformesUrl": ""
   },
   {
    "key": "el mal padre",
