@@ -1229,7 +1229,7 @@ def pollen():
 #   3. OpenStreetMap (punts que hi afegeixi qualsevol, també La TdG).
 # Si un registre falla, es torna a provar al cap d'un mes (22.12.2026).
 # -----------------------------------------------------------------------------
-RECARREGA_VERSIO = "21-nissan"
+RECARREGA_VERSIO = "22-forallac-etecnic"
 RECARREGA_MUNICIPIS = [
     {"nom": "La Bisbal d'Empordà", "codi": "170221", "ine": "17022",
      "termes": ["bisbal d'emporda", "bisbal de l'emporda", "bisbal de ampurdan", "bisbal d'ampurdan", "bisbal del ampurdan", "castell d'emporda"]},
@@ -1281,6 +1281,10 @@ RECARREGA_MANUALS = [
     # (41° 57' 27" N, 3° 3' 35" E). Un cop tancat, no s'hi pot accedir.
     {"m": "Forallac", "n": "Nissan Camps Motor (Vulpellac)", "la": 41.957500, "lo": 3.059722, "lliure": True, "horari": True,
      "t": "- Nissan Camps Motor (Vulpellac): 2 punts de recàrrega, de lliure accés només en horari comercial."},
+    # 28.12.2026: carregador d'Etecnic (ID-46859) amb dues sortides, posició mesurada in situ
+    # per La TdG (41° 57' 54" N, 3° 2' 41" E).
+    {"m": "Forallac", "n": "Carregador d'Etecnic (ID-46859)", "la": 41.965000, "lo": 3.044722, "lliure": True,
+     "t": "- Carregador d'Etecnic (ID-46859): 1 carregador amb 2 punts de recàrrega, de lliure accés."},
     # 09.11.2026: punts comprovats in situ per La TdG. Substitueixen els del registre
     # que queden a menys de 150 m.
     # «icaen»: True → s'hi afegeixen les dades tècniques del registre de l'ICAEN
