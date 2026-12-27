@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-27T13:40:37+00:00",
+ "generat": "2026-12-27T22:29:43+00:00",
  "ambTmdb": true,
  "errors": [
   "Odeón Girona (Salt)"
@@ -424,6 +424,20 @@
      "hora": "18:10",
      "format": "",
      "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-09",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-10",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
     }
    ],
    "entrades": {
@@ -481,13 +495,6 @@
      "cinema": "OCINE Girona",
      "data": "2026-12-27",
      "hora": "18:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-27",
-     "hora": "19:00",
      "format": "",
      "preu": ""
     },
@@ -2306,20 +2313,6 @@
    "sessions": [
     {
      "cinema": "Cinema Montgrí",
-     "data": "2026-12-27",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-27",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
      "data": "2026-12-28",
      "hora": "17:00",
      "format": "CAT",
@@ -2361,6 +2354,48 @@
    "plataformesUrl": ""
   },
   {
+   "key": "el mal padre",
+   "titol": "El mal pare",
+   "titolFont": "El mal padre",
+   "sinopsi": "Santiago Balmes, cèlebre escriptor i acadèmic, reuneix els seus tres fills abans de Nadal per a fer-los una petició: passar uns dies junts a la casa costanera",
+   "durada": "119",
+   "genere": "Drama, Comèdia",
+   "edat": "",
+   "director": "Roberto Bueso",
+   "actors": "Eduard Fernández, Adam Jezierski, Francesco Carril, Meritxell Calvo, Cristina Plazas",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+   "web": "https://cinemamontgri.cat/el-mal-padre/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-28",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-29",
+     "hora": "19:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-30",
+     "hora": "19:00",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 8.0,
+   "vots": 2,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "el director",
    "titol": "El director",
    "titolFont": "El director",
@@ -2374,13 +2409,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/6Imq5VnFMNJJ9F05yeELdTcluvm.jpg",
    "web": "https://cultura.palafrugell.cat/ca/programacio/c/6952-cinema-el-director.html",
    "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-27",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "TeMePé Palafrugell",
      "data": "2026-12-28",
@@ -2413,34 +2441,6 @@
    "entrades": {},
    "nota": 6.167,
    "vots": 3,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "wild horse nine",
-   "titol": "Wild Horse Nine",
-   "titolFont": "Wild Horse Nine",
-   "sinopsi": "Poc abans del cop d’estat d’en Pinochet, el 1973, en MJ (Steve Buscemi), superior dels agents de la CIA Chris (John Malkovich) i Lee (Sam Rockwell), els trasllada de Santiago a l’illa de Pasqua. Entre les emblemàtiques estàtues de l’illa, mentre els dos companys de llarga trajectòria s’enfronten al seu fosc passat i a les conspiracions del present, el vincle que Chris estableix amb dues estudiants rebels (Mariana di Girolamo i Ailín Salas) amenaça de fer prendre un rumb inesperat a l’estada de tots plegats en aquest paradís remot",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Martin McDonagh",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/ulvGcZer26aBaNG0s4IEJGyyLIq.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6949-cinema-wild-horse-nine.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-27",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.912,
-   "vots": 450,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2497,48 +2497,6 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11358"
    }
-  },
-  {
-   "key": "el mal padre",
-   "titol": "El mal pare",
-   "titolFont": "El mal padre",
-   "sinopsi": "Santiago Balmes, cèlebre escriptor i acadèmic, reuneix els seus tres fills abans de Nadal per a fer-los una petició: passar uns dies junts a la casa costanera",
-   "durada": "119",
-   "genere": "Drama, Comèdia",
-   "edat": "",
-   "director": "Roberto Bueso",
-   "actors": "Eduard Fernández, Adam Jezierski, Francesco Carril, Meritxell Calvo, Cristina Plazas",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-   "web": "https://cinemamontgri.cat/el-mal-padre/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-28",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-29",
-     "hora": "19:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-30",
-     "hora": "19:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.0,
-   "vots": 2,
-   "plataformes": [],
-   "plataformesUrl": ""
   },
   {
    "key": "bts world tour arirang in jakarta live viewing",
@@ -2631,15 +2589,15 @@
    "key": "talento para matar",
    "titol": "Talento para matar",
    "titolFont": "Talento para matar",
-   "sinopsi": "Un jove agent literari (Alden Ehrenreich) és enviat a Suïssa per a convèncer a la famosa escriptora Patricia Highsmith (Helen Mirren) que escrigui un últim lliurament de l'antologia de Ripley. La confrontació inicial entre l'autora i l'editor derivarà ràpidament en una relació cada vegada més estranya i retorçada.",
-   "durada": "",
-   "genere": "",
+   "sinopsi": "Un jove agent literari viatja a Suïssa amb un encàrrec difícil: convèncer Patricia Highsmith perquè escrigui una última novel·la de Tom Ripley. L’escriptora",
+   "durada": "106",
+   "genere": "Thriller, Drama",
    "edat": "",
    "director": "Anton Corbijn",
-   "actors": "",
+   "actors": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6954-cinema-talento-para-matar.html",
+   "web": "https://cinemamontgri.cat/talento-para-matar/",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -2672,6 +2630,41 @@
     {
      "cinema": "TeMePé Palafrugell",
      "data": "2027-01-03",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-08",
+     "hora": "21:30",
+     "format": "VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-09",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-09",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-10",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-11",
      "hora": "21:30",
      "format": "",
      "preu": ""
@@ -2813,6 +2806,118 @@
     }
    ],
    "entrades": {}
+  },
+  {
+   "key": "club kid",
+   "titol": "Club Kid",
+   "titolFont": "Club Kid",
+   "sinopsi": "En Peter fa anys que viu de nit. Organitza festes clandestines a Nova York i s’ha acostumat a no donar explicacions a ningú. Tot canvia quan una desconeguda",
+   "durada": "121",
+   "genere": "Comèdia, Drama",
+   "edat": "",
+   "director": "Jordan Firstman",
+   "actors": "Jordan Firstman, Reggie Absolom, Diego Calva, Cara Delevingne",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+   "web": "https://cinemamontgri.cat/club-kid/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-15",
+     "hora": "21:30",
+     "format": "VOSE",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.813,
+   "vots": 158,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "angry birds 3",
+   "titol": "Angry Birds 3: La pel·lícula",
+   "titolFont": "Angry Birds 3",
+   "sinopsi": "En Red, l’ocell més rondinaire de l’illa, s’enfronta al repte més gran de la seva vida: fer de pare de tres fills. La paciència no ha estat mai el seu fort i",
+   "durada": "97",
+   "genere": "Animació, Aventures, Comèdia",
+   "edat": "",
+   "director": "John Rice",
+   "actors": "Jason Sudeikis (veu original), Josh Gad (veu original), Emma Myers (veu original), Rachel Bloom (veu original), Danny McBride (veu original), Keke Palmer (veu original)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/d1yKLiyQTRKcmcJ8UANomAx159r.jpg",
+   "web": "https://cinemamontgri.cat/angry-birds-3/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-16",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-17",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 6.9,
+   "vots": 11,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "ink el escandalo es noticia",
+   "titol": "Ink. L'escàndol és notícia",
+   "titolFont": "Ink. El escándalo es noticia",
+   "sinopsi": "Londres, 1969. Rupert Murdoch compra The Sun, un diari en crisi, i en confia la direcció a Larry Lamb, un periodista d’origen obrer. L’objectiu és superar el",
+   "durada": "116",
+   "genere": "Drama, Thriller",
+   "edat": "",
+   "director": "Danny Boyle",
+   "actors": "Jack O’Connell, Guy Pearce, Claire Foy, Bertie Carvel",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "web": "https://cinemamontgri.cat/ink-el-escandalo-es-noticia/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-16",
+     "hora": "19:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-16",
+     "hora": "21:30",
+     "format": "VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-17",
+     "hora": "19:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-18",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 6.1,
+   "vots": 12,
+   "plataformes": [],
+   "plataformesUrl": ""
   },
   {
    "key": "manel fortia frei quartet feat alba careta",
@@ -3006,26 +3111,6 @@
    "entrades": {},
    "nota": 7.667,
    "vots": 27,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "angry birds 3 la pelicula",
-   "titol": "Angry Birds 3: La pel·lícula",
-   "titolFont": "Angry birds 3: La película",
-   "sinopsi": "Un Angry Bird s'enfrontarà al major repte de la seva vida, la paternitat… i, de pas, salvarà el món.",
-   "durada": "97",
-   "genere": "Animació",
-   "edat": "Apta",
-   "director": "John Rice",
-   "actors": "",
-   "estrena": "2027-01-01",
-   "poster": "https://image.tmdb.org/t/p/w342/d1yKLiyQTRKcmcJ8UANomAx159r.jpg",
-   "web": "",
-   "sessions": [],
-   "entrades": {},
-   "nota": 7.1,
-   "vots": 10,
    "plataformes": [],
    "plataformesUrl": ""
   },
