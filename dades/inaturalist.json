@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-27T11:15:04+00:00",
+ "actualitzat": "2026-12-28T13:21:16+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -2021,7 +2021,7 @@
   },
   "17901": {
    "nom": "Cruïlles, Monells i Sant Sadurní de l'Heura",
-   "observacions": 241,
+   "observacions": 240,
    "especies": 178,
    "observadors": 30,
    "grups": [
@@ -2043,7 +2043,7 @@
     ],
     [
      "🐸 Amfibis",
-     9
+     8
     ],
     [
      "🐦 Ocells",
@@ -2088,12 +2088,6 @@
      "n": 4
     },
     {
-     "cientific": "Salamandra salamandra",
-     "nom": "Salamandra",
-     "grup": "🐸 Amfibis",
-     "n": 3
-    },
-    {
      "cientific": "Euphydryas aurinia",
      "nom": "Brocat variable",
      "grup": "🦋 Insectes",
@@ -2115,6 +2109,12 @@
      "cientific": "Clematis flammula",
      "nom": "Vidiella",
      "grup": "🌿 Plantes",
+     "n": 2
+    },
+    {
+     "cientific": "Salamandra salamandra",
+     "nom": "Salamandra",
+     "grup": "🐸 Amfibis",
      "n": 2
     },
     {
@@ -2266,21 +2266,6 @@
      "autor": "Emili García-Berthou",
      "lloc": "Girona, ES-CT, ES",
      "qualitat": "needs_id",
-     "amenacada": true,
-     "introduida": false
-    },
-    {
-     "id": 333418720,
-     "data": "2025-12-27",
-     "url": "https://www.inaturalist.org/observations/333418720",
-     "nom": "Salamandra",
-     "cientific": "Salamandra salamandra",
-     "rang": "species",
-     "grup": "🐸 Amfibis",
-     "foto": "https://static.inaturalist.org/photos/605315613/small.jpg",
-     "autor": "Laura Justicia",
-     "lloc": "Monells (Dir. la Bisbal), 17121 Monells, Girona, España",
-     "qualitat": "research",
      "amenacada": true,
      "introduida": false
     }
