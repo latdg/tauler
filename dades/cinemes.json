@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-29T02:00:45+00:00",
+ "generat": "2026-12-29T15:15:02+00:00",
  "ambTmdb": true,
  "errors": [
   "Odeón Girona (Salt)"
@@ -241,6 +241,55 @@
      "data": "2026-12-31",
      "hora": "18:10",
      "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-01",
+     "hora": "16:15",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-02",
+     "hora": "16:15",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-03",
+     "hora": "16:15",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-04",
+     "hora": "16:15",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-05",
+     "hora": "16:15",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-06",
+     "hora": "16:15",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-07",
+     "hora": "16:15",
+     "format": "Atmos",
      "preu": ""
     },
     {
@@ -495,50 +544,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "desposados",
-   "titol": "Casats",
-   "titolFont": "Desposados",
-   "sinopsi": "Compte la història de quatre matrimonis en diferents etapes de la seva relació. Quan l'Església descobreix que un impostor ha estat suplantant al sacerdot d'una parròquia durant nou anys, els enllaços celebrats per ell queden anul·lats. Les parelles afectades deuran, llavors, enfrontar-se a una pregunta crucial: Volen tornar a casar-se amb la mateixa persona... o aprofitar l'ocasió per a començar de nou?",
-   "durada": "83",
-   "genere": "Comèdia",
-   "edat": "16 anys",
-   "director": "Vicente Villanueva",
-   "actors": "Pablo Chiapella, Patricia Conde, Salva Reina, Silvia Alonso",
-   "estrena": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-29",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-31",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11194"
-   },
-   "nota": 5.333,
-   "vots": 3,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "ahora los suegros son ellos",
    "titol": "Ara els sogres són ells",
    "titolFont": "Ahora los suegros son ellos",
@@ -715,122 +720,6 @@
    },
    "nota": 7.6,
    "vots": 832,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "fatherland",
-   "titol": "Fatherland",
-   "titolFont": "Fatherland",
-   "sinopsi": "FATHERLAND se centra en la relació entre l'escriptor guanyador del Premi Nobel Thomas Mann i la seva filla Erika, actriu, escriptora i pilot de rallies. En l'estiu de 1949 en plena Guerra Freda, pare i filla emprenen un viatge emocional i desafiador en un Buick negre a través d'una Alemanya en ruïnes, des de la Frankfurt dominada pels Estats Units fins a la Weimar controlada per la Unió Soviètica. Després de setze anys d'exili als Estats Units, Thomas Mann ha d'enfrontar-se no sols a una pàtria dividida, sinó també a una profunda fractura dins de la seva pròpia família.",
-   "durada": "82",
-   "genere": "Drama",
-   "edat": "12 anys",
-   "director": "Pawel Pawlikowski",
-   "actors": "Hanns Zischler, Sandra Hüller, August Diehl",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/3VUHs17dJF9gV3YL8W69odXlL6r.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-29",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-31",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-04",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-04",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-06",
-     "hora": "17:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-06",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11320"
-   },
-   "nota": 7.1,
-   "vots": 150,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "la bola negra",
-   "titol": "La Bola Negra",
-   "titolFont": "La Bola Negra",
-   "sinopsi": "Les vides interconnectades de tres homes en tres èpoques diferents. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l'herència; i una de les darreres obres, inacabada, de Federico García Lorca.",
-   "durada": "155",
-   "genere": "Drama",
-   "edat": "16 anys",
-   "director": "Javier Calvo i Javier Ambrossi",
-   "actors": "Guitarricadelafuente, Carlos González, Miguel Bernardeau, Penélope Cruz",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-29",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-31",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
-   },
-   "nota": 7.8,
-   "vots": 445,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1236,6 +1125,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-01",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-01",
      "hora": "19:00",
@@ -1250,6 +1146,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-01",
+     "hora": "21:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-01",
      "hora": "22:30",
@@ -1271,6 +1174,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-02",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-02",
      "hora": "19:00",
@@ -1285,6 +1195,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-02",
+     "hora": "21:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-02",
      "hora": "22:30",
@@ -1306,6 +1223,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-03",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-03",
      "hora": "19:00",
@@ -1320,6 +1244,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-03",
+     "hora": "21:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-03",
      "hora": "22:30",
@@ -1341,6 +1272,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-04",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-04",
      "hora": "19:00",
@@ -1352,6 +1290,13 @@
      "data": "2027-01-04",
      "hora": "20:15",
      "format": "Atmos Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-04",
+     "hora": "21:45",
+     "format": "Atmos",
      "preu": ""
     },
     {
@@ -1376,6 +1321,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-05",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-05",
      "hora": "19:00",
@@ -1387,6 +1339,13 @@
      "data": "2027-01-05",
      "hora": "20:15",
      "format": "Atmos Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-05",
+     "hora": "21:45",
+     "format": "Atmos",
      "preu": ""
     },
     {
@@ -1411,6 +1370,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-06",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-06",
      "hora": "19:00",
@@ -1422,6 +1388,13 @@
      "data": "2027-01-06",
      "hora": "20:15",
      "format": "Atmos Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-06",
+     "hora": "21:45",
+     "format": "Atmos",
      "preu": ""
     },
     {
@@ -1446,6 +1419,13 @@
      "preu": ""
     },
     {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-07",
+     "hora": "18:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-07",
      "hora": "19:00",
@@ -1457,6 +1437,13 @@
      "data": "2027-01-07",
      "hora": "20:15",
      "format": "Atmos Versió VOSE",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-07",
+     "hora": "21:45",
+     "format": "Atmos",
      "preu": ""
     },
     {
@@ -1473,64 +1460,6 @@
    },
    "nota": 6.556,
    "vots": 1531,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "charlie el superperro",
-   "titol": "Charlie, el supergós",
-   "titolFont": "Charlie el superperro",
-   "sinopsi": "Charlie és un gos molt especial: curiós, optimista i amb una sensibilitat única per a entendre als qui li envolten. Encara que a simple vista sembla un cadell normal, Charlie té un do extraordinari que li permet viure aventures increïbles i canviar la vida dels altres.\n\nQuan un esdeveniment inesperat altera la tranquil·litat del seu món, Charlie s'embarcarà en una emocionant aventura que el portarà a descobrir el veritable significat de l'amistat, el valor i la confiança en un mateix. En el camí coneixerà nous amics, superarà les seves pors i demostrarà que no fa falta ser gran per a aconseguir coses.",
-   "durada": "91",
-   "genere": "Familiar",
-   "edat": "Apta",
-   "director": "Shea Wageman",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/qJs4m4HB88kNIpbh4cSq9yr8uf6.jpg",
-   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-29",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-31",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-23",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-24",
-     "hora": "17:00",
-     "format": "CAT",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11289"
-   },
-   "nota": 6.4,
-   "vots": 34,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1647,6 +1576,257 @@
    "plataformesUrl": ""
   },
   {
+   "key": "desposados",
+   "titol": "Casats",
+   "titolFont": "Desposados",
+   "sinopsi": "Compte la història de quatre matrimonis en diferents etapes de la seva relació. Quan l'Església descobreix que un impostor ha estat suplantant al sacerdot d'una parròquia durant nou anys, els enllaços celebrats per ell queden anul·lats. Les parelles afectades deuran, llavors, enfrontar-se a una pregunta crucial: Volen tornar a casar-se amb la mateixa persona... o aprofitar l'ocasió per a començar de nou?",
+   "durada": "83",
+   "genere": "Comèdia",
+   "edat": "16 anys",
+   "director": "Vicente Villanueva",
+   "actors": "Pablo Chiapella, Patricia Conde, Salva Reina, Silvia Alonso",
+   "estrena": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-29",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-30",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-31",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11194"
+   },
+   "nota": 5.333,
+   "vots": 3,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "fatherland",
+   "titol": "Fatherland",
+   "titolFont": "Fatherland",
+   "sinopsi": "FATHERLAND se centra en la relació entre l'escriptor guanyador del Premi Nobel Thomas Mann i la seva filla Erika, actriu, escriptora i pilot de rallies. En l'estiu de 1949 en plena Guerra Freda, pare i filla emprenen un viatge emocional i desafiador en un Buick negre a través d'una Alemanya en ruïnes, des de la Frankfurt dominada pels Estats Units fins a la Weimar controlada per la Unió Soviètica. Després de setze anys d'exili als Estats Units, Thomas Mann ha d'enfrontar-se no sols a una pàtria dividida, sinó també a una profunda fractura dins de la seva pròpia família.",
+   "durada": "82",
+   "genere": "Drama",
+   "edat": "12 anys",
+   "director": "Pawel Pawlikowski",
+   "actors": "Hanns Zischler, Sandra Hüller, August Diehl",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/3VUHs17dJF9gV3YL8W69odXlL6r.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-29",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-30",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-31",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "21:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-06",
+     "hora": "17:30",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-06",
+     "hora": "19:15",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11320"
+   },
+   "nota": 7.1,
+   "vots": 150,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "la bola negra",
+   "titol": "La Bola Negra",
+   "titolFont": "La Bola Negra",
+   "sinopsi": "Les vides interconnectades de tres homes en tres èpoques diferents. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l'herència; i una de les darreres obres, inacabada, de Federico García Lorca.",
+   "durada": "155",
+   "genere": "Drama",
+   "edat": "16 anys",
+   "director": "Javier Calvo i Javier Ambrossi",
+   "actors": "Guitarricadelafuente, Carlos González, Miguel Bernardeau, Penélope Cruz",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-29",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-30",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2026-12-31",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
+   },
+   "nota": 7.8,
+   "vots": 445,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "charlie el superperro",
+   "titol": "Charlie, el supergós",
+   "titolFont": "Charlie el superperro",
+   "sinopsi": "Charlie és un gos molt especial: curiós, optimista i amb una sensibilitat única per a entendre als qui li envolten. Encara que a simple vista sembla un cadell normal, Charlie té un do extraordinari que li permet viure aventures increïbles i canviar la vida dels altres.\n\nQuan un esdeveniment inesperat altera la tranquil·litat del seu món, Charlie s'embarcarà en una emocionant aventura que el portarà a descobrir el veritable significat de l'amistat, el valor i la confiança en un mateix. En el camí coneixerà nous amics, superarà les seves pors i demostrarà que no fa falta ser gran per a aconseguir coses.",
+   "durada": "91",
+   "genere": "Familiar",
+   "edat": "Apta",
+   "director": "Shea Wageman",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/qJs4m4HB88kNIpbh4cSq9yr8uf6.jpg",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-29",
+     "hora": "16:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-30",
+     "hora": "16:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2026-12-31",
+     "hora": "15:45",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-23",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-24",
+     "hora": "17:00",
+     "format": "CAT",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11289"
+   },
+   "nota": 6.4,
+   "vots": 34,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "que bello es vivir",
+   "titol": "Que bonic que és viure",
+   "titolFont": "¡Qué bello es vivir! (1946)",
+   "sinopsi": "La nit de Nadal, un problema a l’entitat de crèdit familiar porta George Bailey a pensar que ha fallat a tothom. A Bedford Falls, però, moltes persones li",
+   "durada": "130",
+   "genere": "Drama, Fantàstic",
+   "edat": "",
+   "director": "Frank Capra",
+   "actors": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/v10JOzUUJBvq9exvDSfDjDTISOt.jpg",
+   "web": "https://cinemamontgri.cat/que-bello-es-vivir-1946/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2026-12-30",
+     "hora": "21:30",
+     "format": "VOSE",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 8.3,
+   "vots": 5289,
+   "plataformes": [
+    "Filmin",
+    "fuboTV",
+    "FlixOlé",
+    "rtve"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
+  },
+  {
    "key": "detectiu conan el cas especial num 30",
    "titol": "Detectiu Conan el cas especial núm 30",
    "titolFont": "Detectiu Conan el cas especial núm 30",
@@ -1687,65 +1867,6 @@
    }
   },
   {
-   "key": "bts world tour arirang in jakarta live viewing",
-   "titol": "Bts world tour 'arirang' in jakarta: Live viewing",
-   "titolFont": "Bts world tour 'arirang' in jakarta: Live viewing",
-   "sinopsi": "",
-   "durada": "195",
-   "genere": "Concert",
-   "edat": "Pendent de qualificació",
-   "director": "",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://cdn.odeonmulticines.com/show-posters/es/ps_12230_anticipada.jpg?width=500",
-   "web": "https://odeonmulticines.com/odeon-girona",
-   "sessions": [
-    {
-     "cinema": "Odeón Girona (Salt)",
-     "data": "2026-12-29",
-     "hora": "12:45",
-     "format": "VO",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "Odeón Girona (Salt)": "https://odeonmulticines.com/odeon-girona"
-   }
-  },
-  {
-   "key": "que bello es vivir",
-   "titol": "Que bonic que és viure",
-   "titolFont": "¡Qué bello es vivir! (1946)",
-   "sinopsi": "La nit de Nadal, un problema a l’entitat de crèdit familiar porta George Bailey a pensar que ha fallat a tothom. A Bedford Falls, però, moltes persones li",
-   "durada": "130",
-   "genere": "Drama, Fantàstic",
-   "edat": "",
-   "director": "Frank Capra",
-   "actors": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/v10JOzUUJBvq9exvDSfDjDTISOt.jpg",
-   "web": "https://cinemamontgri.cat/que-bello-es-vivir-1946/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-30",
-     "hora": "21:30",
-     "format": "VOSE",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.3,
-   "vots": 5289,
-   "plataformes": [
-    "Filmin",
-    "fuboTV",
-    "FlixOlé",
-    "rtve"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
-  },
-  {
    "key": "angry birds 3 la pelicula",
    "titol": "Angry Birds 3: La pel·lícula",
    "titolFont": "Angry birds 3: La película",
@@ -1771,6 +1892,13 @@
      "data": "2027-01-01",
      "hora": "16:00",
      "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-01",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     },
     {
