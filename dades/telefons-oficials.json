@@ -1,16 +1,28 @@
 {
- "generat": "2026-12-22T13:56:00+00:00",
+ "generat": "2026-12-29T14:57:50+00:00",
  "entrades": [
   {
-   "mun": "17057",
+   "mun": "17022",
    "cat": "ajuntament",
-   "nom": "Ajuntament de Corçà",
+   "nom": "Ajuntament de la Bisbal d'Empordà",
    "tels": [
-    "972630051"
+    "972640975"
    ],
-   "correu": "ajuntament@corca.cat",
-   "web": "http://www.corca.cat",
-   "adreca": "Pl. de la Vila, 1 Corçà",
+   "correu": "ajuntament@labisbal.cat",
+   "web": "http://www.labisbal.cat",
+   "adreca": "Pl. Castell, s/n La Bisbal d'Empordà",
+   "font": "Municat (Generalitat de Catalunya)"
+  },
+  {
+   "mun": "17205",
+   "cat": "ajuntament",
+   "nom": "Ajuntament d'Ullastret",
+   "tels": [
+    "972757767"
+   ],
+   "correu": "ajuntament@ullastret.cat",
+   "web": "http://www.ullastret.cat",
+   "adreca": "Pl. Garbina, 1 Ullastret",
    "font": "Municat (Generalitat de Catalunya)"
   },
   {
@@ -38,27 +50,15 @@
    "font": "Municat (Generalitat de Catalunya)"
   },
   {
-   "mun": "17022",
+   "mun": "17057",
    "cat": "ajuntament",
-   "nom": "Ajuntament de la Bisbal d'Empordà",
+   "nom": "Ajuntament de Corçà",
    "tels": [
-    "972640975"
+    "972630051"
    ],
-   "correu": "ajuntament@labisbal.cat",
-   "web": "http://www.labisbal.cat",
-   "adreca": "Pl. Castell, s/n La Bisbal d'Empordà",
-   "font": "Municat (Generalitat de Catalunya)"
-  },
-  {
-   "mun": "17205",
-   "cat": "ajuntament",
-   "nom": "Ajuntament d'Ullastret",
-   "tels": [
-    "972757767"
-   ],
-   "correu": "ajuntament@ullastret.cat",
-   "web": "http://www.ullastret.cat",
-   "adreca": "Pl. Garbina, 1 Ullastret",
+   "correu": "ajuntament@corca.cat",
+   "web": "http://www.corca.cat",
+   "adreca": "Pl. de la Vila, 1 Corçà",
    "font": "Municat (Generalitat de Catalunya)"
   },
   {
