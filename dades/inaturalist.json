@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-28T13:21:16+00:00",
+ "actualitzat": "2026-12-29T12:46:12+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -2875,9 +2875,9 @@
   },
   "17205": {
    "nom": "Ullastret",
-   "observacions": 53,
-   "especies": 41,
-   "observadors": 17,
+   "observacions": 54,
+   "especies": 42,
+   "observadors": 18,
    "grups": [
     [
      "🌿 Plantes",
@@ -2886,6 +2886,10 @@
     [
      "🦋 Insectes",
      9
+    ],
+    [
+     "🐦 Ocells",
+     1
     ],
     [
      "🐟 Peixos",
@@ -2938,6 +2942,12 @@
      "n": 2
     },
     {
+     "cientific": "Puffinus yelkouan",
+     "nom": "Baldriga mediterrània",
+     "grup": "🐦 Ocells",
+     "n": 1
+    },
+    {
      "cientific": "Bellis sylvestris",
      "nom": "margalida",
      "grup": "🌿 Plantes",
@@ -2966,15 +2976,24 @@
      "nom": "Rosella",
      "grup": "🌿 Plantes",
      "n": 1
-    },
-    {
-     "cientific": "Silybum marianum",
-     "nom": "Card marià",
-     "grup": "🌿 Plantes",
-     "n": 1
     }
    ],
    "destacades": [
+    {
+     "id": 422315532,
+     "data": "2026-12-28",
+     "url": "https://www.inaturalist.org/observations/422315532",
+     "nom": "Baldriga mediterrània",
+     "cientific": "Puffinus yelkouan",
+     "rang": "species",
+     "grup": "🐦 Ocells",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778866047/small.jpg",
+     "autor": "Pere Tubert Juhé",
+     "lloc": "Spain",
+     "qualitat": "research",
+     "amenacada": true,
+     "introduida": false
+    },
     {
      "id": 403785974,
      "data": "2026-09-26",
@@ -3007,6 +3026,21 @@
     }
    ],
    "recents": [
+    {
+     "id": 422315532,
+     "data": "2026-12-28",
+     "url": "https://www.inaturalist.org/observations/422315532",
+     "nom": "Baldriga mediterrània",
+     "cientific": "Puffinus yelkouan",
+     "rang": "species",
+     "grup": "🐦 Ocells",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778866047/small.jpg",
+     "autor": "Pere Tubert Juhé",
+     "lloc": "Spain",
+     "qualitat": "research",
+     "amenacada": true,
+     "introduida": false
+    },
     {
      "id": 418899014,
      "data": "2026-10-31",
@@ -3591,21 +3625,6 @@
      "qualitat": "research",
      "amenacada": false,
      "introduida": false
-    },
-    {
-     "id": 344246596,
-     "data": "2026-03-20",
-     "url": "https://www.inaturalist.org/observations/344246596",
-     "nom": "",
-     "cientific": "Anemone coronaria",
-     "rang": "species",
-     "grup": "🌿 Plantes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/627206595/small.jpg",
-     "autor": "manelor",
-     "lloc": "Girona, Espanya",
-     "qualitat": "research",
-     "amenacada": false,
-     "introduida": true
     }
    ]
   }
