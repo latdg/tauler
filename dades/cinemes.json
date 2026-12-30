@@ -1,8 +1,9 @@
 {
- "generat": "2026-12-30T14:33:34+00:00",
+ "generat": "2026-12-30T23:49:21+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)"
+  "Odeón Girona (Salt)",
+  "Cinema Montgrí"
  ],
  "films": [
   {
@@ -19,97 +20,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "15:50",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "16:30",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "17:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "17:30",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "18:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "20:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "21:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "21:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "22:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "22:30",
-     "format": "Atmos",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-31",
@@ -794,8 +704,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11086",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11086"
    },
-   "nota": 6.835,
-   "vots": 121,
+   "nota": 6.919,
+   "vots": 136,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -813,90 +723,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/qvbjgZjq4DPNHX2LGaXO6wGrchm.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "16:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "17:00",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "17:45",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "18:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "19:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "20:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "21:15",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "22:00",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "22:15",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-31",
@@ -1371,8 +1197,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10771",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10771"
    },
-   "nota": 7.424,
-   "vots": 983,
+   "nota": 7.408,
+   "vots": 1048,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1390,13 +1216,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
    "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-31",
@@ -1429,20 +1248,6 @@
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "22:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-31",
      "hora": "16:00",
      "format": "",
@@ -1450,11 +1255,10 @@
     }
    ],
    "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11143",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11143"
    },
-   "nota": 6.869,
-   "vots": 203,
+   "nota": 6.8,
+   "vots": 230,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1472,20 +1276,6 @@
    "poster": "",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "18:10",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-31",
@@ -1571,20 +1361,6 @@
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "16:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "22:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-31",
      "hora": "16:15",
      "format": "",
@@ -1592,11 +1368,10 @@
     }
    ],
    "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10874",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10874"
    },
-   "nota": 7.584,
-   "vots": 918,
+   "nota": 7.573,
+   "vots": 967,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1614,13 +1389,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/3VUHs17dJF9gV3YL8W69odXlL6r.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-31",
@@ -1660,8 +1428,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11320"
    },
-   "nota": 7.125,
-   "vots": 156,
+   "nota": 7.183,
+   "vots": 161,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1679,13 +1447,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-31",
@@ -1746,8 +1507,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
    },
-   "nota": 7.796,
-   "vots": 452,
+   "nota": 7.8,
+   "vots": 457,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1765,13 +1526,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/rIrr6Elak31uAw1UlxVC5iiY9jn.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "16:20",
-     "format": "Premium",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-31",
@@ -1860,8 +1614,8 @@
    "entrades": {
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11363"
    },
-   "nota": 8.243,
-   "vots": 688,
+   "nota": 8.248,
+   "vots": 697,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -1879,139 +1633,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "16:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "17:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "17:45",
-     "format": "Premium Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "18:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "18:30",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "18:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "19:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "19:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "20:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "20:15",
-     "format": "Atmos Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "20:20",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "20:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "21:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "21:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "22:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "22:30",
-     "format": "Atmos",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-31",
@@ -2675,8 +2296,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10902",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10902"
    },
-   "nota": 6.517,
-   "vots": 1634,
+   "nota": 6.5,
+   "vots": 1688,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -2694,13 +2315,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/qJs4m4HB88kNIpbh4cSq9yr8uf6.jpg",
    "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2026-12-31",
@@ -2732,95 +2346,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "el mal padre",
-   "titol": "El mal pare",
-   "titolFont": "El mal padre",
-   "sinopsi": "Santiago Balmes, cèlebre escriptor i acadèmic, reuneix els seus tres fills abans de Nadal per a fer-los una petició: passar uns dies junts a la casa costanera",
-   "durada": "119",
-   "genere": "Drama, Comèdia",
-   "edat": "",
-   "director": "Roberto Bueso",
-   "actors": "Eduard Fernández, Adam Jezierski, Francesco Carril, Meritxell Calvo, Cristina Plazas",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
-   "web": "https://cinemamontgri.cat/el-mal-padre/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-30",
-     "hora": "19:00",
-     "format": "CAST",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.0,
-   "vots": 2,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "que bello es vivir",
-   "titol": "Que bonic que és viure",
-   "titolFont": "¡Qué bello es vivir! (1946)",
-   "sinopsi": "La nit de Nadal, un problema a l’entitat de crèdit familiar porta George Bailey a pensar que ha fallat a tothom. A Bedford Falls, però, moltes persones li",
-   "durada": "130",
-   "genere": "Drama, Fantàstic",
-   "edat": "",
-   "director": "Frank Capra",
-   "actors": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/v10JOzUUJBvq9exvDSfDjDTISOt.jpg",
-   "web": "https://cinemamontgri.cat/que-bello-es-vivir-1946/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2026-12-30",
-     "hora": "21:30",
-     "format": "VOSE",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 8.277,
-   "vots": 5296,
-   "plataformes": [
-    "Filmin",
-    "fuboTV",
-    "FlixOlé",
-    "rtve"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/1585-it-s-a-wonderful-life/watch?locale=ES"
-  },
-  {
-   "key": "encanteri benvinguts a hexe",
-   "titol": "Encanteri. Benvinguts a Hexe",
-   "titolFont": "Encanteri: benvinguts a Hexe",
-   "sinopsi": "Una adolescent impulsiva i poc convencional anomenada Billie descobreix habilitats màgiques secretes que, un cop alliberades, la impulsen a un viatge ple d'espectacles fora dels suburbis i cap a un immens regne de bruixes anomenat Hexe. Obligades a formar equip amb la seva cautelosa mare, l'Alice, descobreixen misteris familiars que podrien canviar el món de les bruixes per sempre.",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Jason Hand",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/owWB0nhjfw66T1nIl3FBS4L3h8s.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6950-cinema-el-mal-padre.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2026-12-30",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 6.5,
-   "vots": 142,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "detectiu conan el cas especial num 30",
    "titol": "Detectiu Conan el cas especial núm 30",
    "titolFont": "Detectiu Conan el cas especial núm 30",
@@ -2834,13 +2359,6 @@
    "poster": "",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2026-12-30",
-     "hora": "16:00",
-     "format": "Versió Català",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2026-12-31",
@@ -3271,8 +2789,8 @@
     "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11270",
     "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/11270"
    },
-   "nota": 6.906,
-   "vots": 16,
+   "nota": 6.9,
+   "vots": 17,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -3283,7 +2801,7 @@
    "sinopsi": "Montse i Berto, uns pares desesperats que han provat tots els mètodes educatius al seu abast amb els seus quatre fills malcriats, decideixen contractar els serveis de la temible i misteriosa Tinenta Martínez, una mescla entre Mary Poppins i La Tinenta O´Neil el peculiar mètode de la qual ha aconseguit redreçar fins als casos més difícils. El seu lema: \"No hi ha nens dolents, tan sols nens que no s'han creuat en el meu camí\". Sense els luxes als quals estan acostumats, als germans no els quedarà més remei que fer alguna cosa que no han fet mai: treballar en equip.",
    "durada": "93",
    "genere": "Comèdia",
-   "edat": "",
+   "edat": "7 anys",
    "director": "Curro Velázquez",
    "actors": "Pablo Cabello, Alexandra Jiménez, Eduardo Rodríguez, Luna Fulgencio",
    "estrena": "2027-01-01",
@@ -3743,7 +3261,7 @@
    "sinopsi": "Les tres generacions de la família d'Ana (personatge de Perfectes Desconeguts) es reuneixen en un xalet d'una illa canària. Poc després d'arribar, queden aïllats per l'erupció d'un volcà. Mentre la lava s'acosta lentament i esperen el rescat i els nervis estan a flor de pell, els seus millors desitjos surten a la llum, però també els seus pitjors secrets i ressentiments. El volcà ha explotat dins i fora de la casa. I el pitjor és que, si sobreviuen, continuaran sent irremeiablement una família.",
    "durada": "112",
    "genere": "Comèdia",
-   "edat": "",
+   "edat": "16 anys",
    "director": "Javier Fesser",
    "actors": "Miguel Rellán, Elena Irureta, Ernesto Alterio, Juana Acosta",
    "estrena": "",
@@ -4160,30 +3678,30 @@
    "plataformesUrl": ""
   },
   {
-   "key": "rose",
-   "titol": "Rose",
-   "titolFont": "Rose",
-   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
-   "durada": "94",
-   "genere": "Drama, Històric",
+   "key": "el director",
+   "titol": "El director",
+   "titolFont": "El director",
+   "sinopsi": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
+   "durada": "",
+   "genere": "",
    "edat": "",
-   "director": "Markus Schleinzer",
-   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
+   "director": "Dani de la Orden",
+   "actors": "",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
-   "web": "https://cinemamontgri.cat/rose/",
+   "poster": "https://image.tmdb.org/t/p/w342/6Imq5VnFMNJJ9F05yeELdTcluvm.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6952-cinema-el-director.html",
    "sessions": [
     {
-     "cinema": "Cinema Montgrí",
+     "cinema": "TeMePé Palafrugell",
      "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "VOSC",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.789,
-   "vots": 90,
+   "nota": 6.167,
+   "vots": 3,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4199,7 +3717,7 @@
    "actors": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
-   "web": "https://cinemamontgri.cat/talento-para-matar/",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6954-cinema-talento-para-matar.html",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -4274,74 +3792,37 @@
    ],
    "entrades": {},
    "nota": 7.0,
-   "vots": 80,
+   "vots": 84,
    "plataformes": [],
    "plataformesUrl": ""
   },
   {
-   "key": "el director",
-   "titol": "El director",
-   "titolFont": "El director",
-   "sinopsi": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
-   "durada": "",
-   "genere": "",
+   "key": "rose",
+   "titol": "Rose",
+   "titolFont": "Rose",
+   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
+   "durada": "94",
+   "genere": "Drama, Històric",
    "edat": "",
-   "director": "Dani de la Orden",
-   "actors": "",
+   "director": "Markus Schleinzer",
+   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6Imq5VnFMNJJ9F05yeELdTcluvm.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6952-cinema-el-director.html",
+   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
+   "web": "https://cinemamontgri.cat/rose/",
    "sessions": [
     {
-     "cinema": "TeMePé Palafrugell",
+     "cinema": "Cinema Montgrí",
      "data": "2027-01-01",
-     "hora": "17:00",
-     "format": "",
+     "hora": "21:30",
+     "format": "VOSC",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 6.167,
-   "vots": 3,
+   "nota": 7.8,
+   "vots": 91,
    "plataformes": [],
    "plataformesUrl": ""
-  },
-  {
-   "key": "ray gunn",
-   "titol": "Ray Gunn",
-   "titolFont": "Ray Gunn",
-   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
-   "durada": "119",
-   "genere": "Animació, Ciència-ficció",
-   "edat": "",
-   "director": "Brad Bird",
-   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "web": "https://cinemamontgri.cat/ray-gunn/",
-   "sessions": [
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-02",
-     "hora": "17:00",
-     "format": "CAST",
-     "preu": ""
-    },
-    {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-03",
-     "hora": "17:00",
-     "format": "CAST",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.857,
-   "vots": 521,
-   "plataformes": [
-    "Netflix"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
   },
   {
    "key": "el gat amb barret",
@@ -4380,10 +3861,47 @@
     }
    ],
    "entrades": {},
-   "nota": 6.952,
-   "vots": 93,
+   "nota": 7.1,
+   "vots": 100,
    "plataformes": [],
    "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
+  },
+  {
+   "key": "ray gunn",
+   "titol": "Ray Gunn",
+   "titolFont": "Ray Gunn",
+   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
+   "durada": "119",
+   "genere": "Animació, Ciència-ficció",
+   "edat": "",
+   "director": "Brad Bird",
+   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "web": "https://cinemamontgri.cat/ray-gunn/",
+   "sessions": [
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-02",
+     "hora": "17:00",
+     "format": "CAST",
+     "preu": ""
+    },
+    {
+     "cinema": "Cinema Montgrí",
+     "data": "2027-01-03",
+     "hora": "17:00",
+     "format": "CAST",
+     "preu": ""
+    }
+   ],
+   "entrades": {},
+   "nota": 7.856,
+   "vots": 545,
+   "plataformes": [
+    "Netflix"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
   },
   {
    "key": "una guineu sota la lluna rosa",
@@ -4502,8 +4020,8 @@
     }
    ],
    "entrades": {},
-   "nota": 7.009,
-   "vots": 57,
+   "nota": 7.025,
+   "vots": 59,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4609,8 +4127,8 @@
     }
    ],
    "entrades": {},
-   "nota": 7.268,
-   "vots": 282,
+   "nota": 7.277,
+   "vots": 287,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4705,8 +4223,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 5.957,
-   "vots": 35,
+   "nota": 6.041,
+   "vots": 37,
    "plataformes": [],
    "plataformesUrl": ""
   },
@@ -4765,8 +4283,8 @@
    "web": "",
    "sessions": [],
    "entrades": {},
-   "nota": 7.615,
-   "vots": 48,
+   "nota": 7.667,
+   "vots": 57,
    "plataformes": [],
    "plataformesUrl": ""
   }
