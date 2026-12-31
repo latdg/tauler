@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from html import unescape
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 from zoneinfo import ZoneInfo
 
 import requests
@@ -51,6 +51,9 @@ DIES_CAT = ["dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte",
 # Els noms de les plataformes, com a la tele: una sola «Netflix» encara que TMDB en doni diverses variants.
 PLATAFORMES = {8: "Netflix", 1796: "Netflix", 175: "Netflix", 119: "Prime Video", 2100: "Prime Video", 337: "Disney+",
                1899: "Max", 384: "Max", 350: "Apple TV+", 2: "Apple TV+"}
+
+# Errates dels títols d'OCINE (per clau): sense corregir-les, TMDB no troba la pel·lícula ni el cartell.
+ERRATES = {"yos soy rocky": "Yo soy Rocky"}
 
 ODEON_DIA = re.compile(r'<div class="day-(\d{4}-\d{2}-\d{2})')
 ODEON_HORA = re.compile(r'data-time="(\d{2})(\d{2})"')
@@ -156,7 +159,7 @@ def film(films, titol):
     k = clau(titol)
     if k not in films:
         films[k] = {"key": k, "titol": titol.strip(), "sinopsi": "", "durada": "", "genere": "", "edat": "", "director": "",
-                    "actors": "", "estrena": "", "posterUrl": "", "posterJpeg": None, "posterDesat": "", "web": "", "entrades": {},
+                    "actors": "", "estrena": "", "posterUrl": "", "posterJpeg": None, "posterOcine": "", "posterDesat": "", "web": "", "entrades": {},
                     "qualitat": 0, "titolCa": "", "titolMontgri": "", "sinopsiEs": False, "genereEs": False, "edatEs": False, "sessions": [], "tmdb": None}
     return films[k]
 
@@ -190,10 +193,18 @@ def sessio(cinema, data, hora, format_="", preu=""):
 
 # ---------------------------------------------------------------- OCINE
 
-def ocine_dades(f, p):
+def titol_ocine(p):
+    t = cadena(p, "titol")
+    return ERRATES.get(clau(t), t)
+
+
+def ocine_dades(f, p, base):
     actors = ", ".join(a for a in (cadena(p, k) for k in ("actor1", "actriu1", "actor2", "actriu2")) if a)
-    completa(f, 2, cadena(p, "titol"), cadena(p, "sinopsis").replace("\r", ""), cadena(p, "durada"), cadena(p, "genereComercial"),
+    completa(f, 2, titol_ocine(p), cadena(p, "sinopsis").replace("\r", ""), cadena(p, "durada"), cadena(p, "genereComercial"),
              cadena(p, "classificacio"), cadena(p, "director"), actors, cadena(p, "dataEstrena"))
+    # Des del desembre del 2026 l'API dona l'adreça del pòster (/api/v1/pelicula/…/poster); abans, el JPEG a dins
+    if cadena(p, "posterUrl") and not f["posterOcine"]:
+        f["posterOcine"] = urljoin(base, cadena(p, "posterUrl"))
     b64 = cadena(p, "poster")
     if f["posterJpeg"] is None and len(b64) > 1000:
         try:
@@ -224,8 +235,8 @@ def ocine(base, nom, films):
             fitxa = json.loads(baixa(f"{base}/api/v1/pelicula/{p['id']}?lang=ca", maxim=2 * 1024 * 1024))
         except Exception:
             fitxa = p
-        f = film(films, cadena(fitxa, "titol") or cadena(p, "titol"))
-        ocine_dades(f, fitxa)
+        f = film(films, titol_ocine(fitxa) or titol_ocine(p))
+        ocine_dades(f, fitxa, base)
         f["web"] = f["web"] or base + "/?idioma=ca"
         # On es compren les entrades d'aquesta pel·lícula en aquest cinema (la fitxa de la seva botiga)
         f["entrades"][nom] = f"{base}/#/DetallPelicula/{p['id']}"
@@ -235,7 +246,7 @@ def ocine(base, nom, films):
     # Estrenes properes: encara sense sessions, només la data
     for p in d.get("estrenes") or []:
         if cadena(p, "titol"):
-            ocine_dades(film(films, cadena(p, "titol")), p)
+            ocine_dades(film(films, titol_ocine(p)), p, base)
 
 
 # ---------------------------------------------------------------- Odeon
@@ -466,12 +477,33 @@ def tmdb_mateix_director(token, f, d):
         noms = [c.get("name") or ""]
         if not re.search(r"[A-Za-z]", noms[0]):
             try:
-                noms += tmdb_get(token, f"/person/{c.get('id')}").get("also_known_as") or []
+                persona = tmdb_get(token, f"/person/{c.get('id')}", language="en-US")
+                noms += [persona.get("name") or ""] + (persona.get("also_known_as") or [])
             except Exception:
                 pass   # sense els altres noms, no coincideix
         if any(mateixa_persona(a, b) for a in font for b in noms):
             return True
     return False
+
+
+def tmdb_per_director(token, f, any_ref):
+    """
+    Quan el títol no es troba (TMDB el té en un altre idioma): la pel·lícula del mateix director, del mateix any (amb un
+    de marge) i de la mateixa durada (amb 5 minuts de marge). None si no n'hi ha exactament una.
+    """
+    if not f["durada"]:
+        return None
+    trobades = {}
+    for nom in persones(f["director"]):
+        for p in (tmdb_get(token, "/search/person", query=nom).get("results") or [])[:3]:
+            for o in tmdb_get(token, f"/person/{p['id']}/movie_credits").get("crew") or []:
+                any_o = int((o.get("release_date") or "0")[:4] or 0)
+                if o.get("job") != "Director" or abs(any_o - any_ref) > 1 or o["id"] in trobades:
+                    continue
+                d = tmdb_fitxa(token, o["id"])
+                if d.get("runtime") and abs(d["runtime"] - int(f["durada"])) <= 5 and tmdb_mateix_director(token, f, d):
+                    trobades[o["id"]] = d
+    return next(iter(trobades.values())) if len(trobades) == 1 else None
 
 
 def tmdb_tria(token, f):
@@ -498,11 +530,16 @@ def tmdb_tria(token, f):
         if f["director"] and directors:
             if tmdb_mateix_director(token, f, d):
                 return d, "director"
-            rebutjades.append((any_de(c), directors[:2]))
-            continue
+            # Un director que TMDB només té en un altre alfabet no es pot comparar: no descarta la pel·lícula
+            if all(re.search(r"[A-Za-z]", n) for n in directors):
+                rebutjades.append((any_de(c), directors[:2]))
+                continue
         if reserva is None and igual(c) and (reestrena or (any_de(c) and abs(any_de(c) - any_ref) <= 1)):
             reserva = d
     if not reserva:
+        d = tmdb_per_director(token, f, any_ref)
+        if d:
+            return d, "director"
         print("TMDB sense parella:", f["titol"], "| font:", f["director"] or "-", "| rebutjades:", rebutjades)
     return reserva, "any"
 
@@ -556,7 +593,7 @@ def tmdb_enriqueix(films):
     nou, ara = {}, datetime.now(timezone.utc).timestamp()
     for f in films:
         r = desat.get(f["key"])
-        if not r or r.get("v") != 6 or ara - r.get("t", 0) > VIGENCIA_TMDB:
+        if not r or r.get("v") != 6 or not r.get("id") or ara - r.get("t", 0) > VIGENCIA_TMDB:
             try:
                 r = {**tmdb_consulta(token, f), "t": ara}
             except Exception as e:
@@ -777,6 +814,11 @@ def main():
     for f in tots:
         for x in f["sessions"]:
             x["format"] = re.sub(r"(?i)\batmos\b", "Atmos", x["format"])   # OCINE ho escriu en majúscules
+        if f["posterOcine"] and not (f["posterJpeg"] or f["posterDesat"] or segur(f["posterUrl"])):
+            try:
+                f["posterJpeg"] = baixa_bytes(f["posterOcine"])
+            except Exception as e:
+                print("Pòster d'OCINE:", f["titol"], e)
         poster = (desa_poster(f) if f["posterJpeg"] else f["posterDesat"]) or segur(f["posterUrl"])
         fila = {k: f[k] for k in ("key", "titol", "titolFont", "sinopsi", "durada", "genere", "edat", "director", "actors", "estrena")}
         if fila["actors"].lower() == fila["genere"].lower():
@@ -796,6 +838,7 @@ def main():
 
     SORTIDA.write_text(json.dumps({"generat": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ambTmdb": amb_tmdb, "errors": errors, "films": llista},
                                   ensure_ascii=False, indent=1), encoding="utf-8")
+    print("Sense cartell:", [x["titol"] for x in llista if not x["poster"]] or "cap")
     print(len(llista), "pel·lícules;", "fonts que han fallat:", errors or "cap")
 
 
