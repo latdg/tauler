@@ -1229,7 +1229,7 @@ def pollen():
 #   3. OpenStreetMap (punts que hi afegeixi qualsevol, també La TdG).
 # Si un registre falla, es torna a provar al cap d'un mes (22.12.2026).
 # -----------------------------------------------------------------------------
-RECARREGA_VERSIO = "23-forallac-sicilia"
+RECARREGA_VERSIO = "24-casa-westfalia"
 RECARREGA_MUNICIPIS = [
     {"nom": "La Bisbal d'Empordà", "codi": "170221", "ine": "17022",
      "termes": ["bisbal d'emporda", "bisbal de l'emporda", "bisbal de ampurdan", "bisbal d'ampurdan", "bisbal del ampurdan", "castell d'emporda"]},
@@ -1285,6 +1285,10 @@ RECARREGA_MANUALS = [
     # per La TdG (41° 57' 54" N, 3° 2' 41" E).
     {"m": "Forallac", "n": "C. Sicília (al costat de la pista d'skate)", "la": 41.965000, "lo": 3.044722, "lliure": True,
      "t": "- C. Sicília (al costat de la pista d'skate): 1 carregador amb 2 punts de recàrrega, de lliure accés."},
+    # 31.12.2026: carregador amb dues sortides al recinte de Casa Westfalia, posició mesurada
+    # in situ per La TdG (41° 57' 18" N, 3° 3' 58" E). Accés pendent de confirmar: de moment, privat.
+    {"m": "Forallac", "n": "Casa Westfalia (Vulpellac)", "la": 41.955000, "lo": 3.066111, "lliure": False,
+     "t": "- Casa Westfalia (Vulpellac): 1 carregador amb 2 punts de recàrrega, al recinte de l'empresa."},
     # 09.11.2026: punts comprovats in situ per La TdG. Substitueixen els del registre
     # que queden a menys de 150 m.
     # «icaen»: True → s'hi afegeixen les dades tècniques del registre de l'ICAEN
