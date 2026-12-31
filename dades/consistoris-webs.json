@@ -1,20 +1,20 @@
 {
- "generat": "2026-12-29T13:58:30+00:00",
+ "generat": "2026-12-31T13:36:14+00:00",
  "municipis": {
   "17022": {
    "url": "https://labisbal.cat/ajuntament/regidors/",
    "ok": false,
-   "error": "520 Server Error: <none> for url: https://latdg-lector.ignasicorney.workers.dev/?url=https%3A%2F%2Flabisbal.cat%2Fajuntament%2Fregidors%2F"
+   "error": "la pàgina és gairebé buida"
   },
   "17902": {
    "url": "https://forallac.cat/organigrama/",
    "ok": false,
-   "error": "520 Server Error: <none> for url: https://latdg-lector.ignasicorney.workers.dev/?url=https%3A%2F%2Fforallac.cat%2Forganigrama%2F"
+   "error": "la pàgina és gairebé buida"
   },
   "17057": {
    "url": "https://corca.cat/ajuntament/consistori-municipal/",
    "ok": true,
-   "llegit": "2026-12-29T13:58:27+00:00",
+   "llegit": "2026-12-31T13:36:13+00:00",
    "correus": [
     "alcaldia@corca.cat",
     "jbofill@corca.cat",
@@ -245,7 +245,7 @@
   "17901": {
    "url": "https://www.cmss.cat/ca/ajuntament/el-ple/",
    "ok": true,
-   "llegit": "2026-12-29T13:58:28+00:00",
+   "llegit": "2026-12-31T13:36:14+00:00",
    "correus": [
     "alcaldia@cmss.cat",
     "turisme@cmss.cat",
@@ -547,7 +547,7 @@
   "17205": {
    "url": "https://ullastret.cat/882-2/grups-municipals/",
    "ok": true,
-   "llegit": "2026-12-29T13:58:30+00:00",
+   "llegit": "2026-12-31T13:36:14+00:00",
    "correus": [],
    "noms": [
     {
