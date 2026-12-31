@@ -1,5 +1,5 @@
 {
- "actualitzat": "2026-12-30T11:59:23+00:00",
+ "actualitzat": "2026-12-31T12:28:30+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
@@ -825,21 +825,21 @@
   },
   "17902": {
    "nom": "Forallac",
-   "observacions": 196,
-   "especies": 124,
-   "observadors": 36,
+   "observacions": 198,
+   "especies": 125,
+   "observadors": 37,
    "grups": [
     [
      "🌿 Plantes",
      150
     ],
     [
-     "🦋 Insectes",
+     "🐦 Ocells",
      17
     ],
     [
-     "🐦 Ocells",
-     15
+     "🦋 Insectes",
+     17
     ],
     [
      "🍄 Fongs",
@@ -1007,6 +1007,36 @@
     }
    ],
    "recents": [
+    {
+     "id": 422612841,
+     "data": "2026-12-30",
+     "url": "https://www.inaturalist.org/observations/422612841",
+     "nom": "Estornell vulgar",
+     "cientific": "Sturnus vulgaris",
+     "rang": "species",
+     "grup": "🐦 Ocells",
+     "foto": "https://static.inaturalist.org/photos/779467178/small.jpg",
+     "autor": "jancat",
+     "lloc": "Iglesia De San Esteban De Peratallada, Vulpellac, Fonteta i Peratallada, Girona,",
+     "qualitat": "research",
+     "amenacada": false,
+     "introduida": false
+    },
+    {
+     "id": 422612737,
+     "data": "2026-12-30",
+     "url": "https://www.inaturalist.org/observations/422612737",
+     "nom": "",
+     "cientific": "Sturnus",
+     "rang": "genus",
+     "grup": "🐦 Ocells",
+     "foto": "https://static.inaturalist.org/photos/779466970/small.jpg",
+     "autor": "jancat",
+     "lloc": "Plaça del Castell, Vulpellac, Fonteta i Peratallada, Girona, ES",
+     "qualitat": "needs_id",
+     "amenacada": false,
+     "introduida": false
+    },
     {
      "id": 418387100,
      "data": "2026-12-03",
@@ -1573,36 +1603,6 @@
      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/712670557/small.jpg",
      "autor": "ACC S",
      "lloc": "Carrer de Santa Basilisa, Vulpellac, Fonteta i Peratallada, Girona, ES",
-     "qualitat": "needs_id",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 389090898,
-     "data": "2026-08-07",
-     "url": "https://www.inaturalist.org/observations/389090898",
-     "nom": "Blet blanc",
-     "cientific": "Chenopodium album",
-     "rang": "species",
-     "grup": "🌿 Plantes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/712670141/small.jpg",
-     "autor": "ACC S",
-     "lloc": "Carrer de Santa Basilisa, Vulpellac, Fonteta i Peratallada, Girona, ES",
-     "qualitat": "research",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 389090770,
-     "data": "2026-08-07",
-     "url": "https://www.inaturalist.org/observations/389090770",
-     "nom": "Crèspol",
-     "cientific": "Diplotaxis tenuifolia",
-     "rang": "species",
-     "grup": "🌿 Plantes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/712669970/small.jpg",
-     "autor": "ACC S",
-     "lloc": "Sant Julia, Vulpellac, Fonteta i Peratallada, Girona, ES",
      "qualitat": "needs_id",
      "amenacada": false,
      "introduida": false
