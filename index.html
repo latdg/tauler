@@ -290,6 +290,8 @@ figure.camera figcaption{color:var(--suau);font-size:.85rem;margin-top:4px}
 .fono-llista{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:8px}
 .fono-fitxa{background:var(--fons);border:1px solid var(--linia);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;min-width:0}
 .fono-fitxa .fono-cap{display:flex;flex-wrap:wrap;gap:4px 10px;color:var(--suau);font-size:.8rem}
+.fono-fitxa.sona{box-shadow:0 0 0 2px var(--accent)} /* 01.01.2027: com a la Fonoteca */
+.fono-fitxa .fono-cap span:first-child{font-weight:700;color:var(--accent)}
 .fono-fitxa h3{margin:4px 0 2px;font-size:1rem;line-height:1.3}
 .fono-fitxa h3 a{color:var(--text);text-decoration:none}.fono-fitxa h3 a:hover{color:var(--accent)}
 .fono-historic{margin:12px 0 0;font-size:.95rem}
@@ -2847,7 +2849,12 @@ async function carregaFonoteca() {
   }).join("") + "</div>";
   window.ReproductorTdG?.munta(cos); // 01.01.2027: reproductor amb forma d'ona (fonoteca/reproductor.js)
   // Un sol àudio alhora dins del bloc.
-  cos.addEventListener("play", e => cos.querySelectorAll("audio").forEach(x => { if (x !== e.target) x.pause(); }), true);
+  cos.addEventListener("play", e => {
+    cos.querySelectorAll("audio").forEach(x => { if (x !== e.target) x.pause(); });
+    cos.querySelectorAll(".fono-fitxa.sona").forEach(x => x.classList.remove("sona"));
+    e.target.closest(".fono-fitxa")?.classList.add("sona");
+  }, true);
+  cos.addEventListener("ended", e => e.target.closest(".fono-fitxa")?.classList.remove("sona"), true);
 }
 
 // 01.11.2026: SERVEIS D'AUTOBÚS. Llegeix les dades del mapa de busos (repo latdg/busos,
