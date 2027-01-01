@@ -11,6 +11,11 @@
 
    La forma d'ona ve calculada a l'inventari (latdg/media, fonoteca.py):
    un caràcter per barra, de 0 (silenci) a z (fort).
+
+   Mentre sona, l'ona es mou amb la veu: el volum de cada instant (20 per segon)
+   ve també calculat, en un fitxer <id>.ona.txt que només es baixa en prémer el
+   botó. No s'analitza el so en directe, perquè en alguns mòbils l'àudio es
+   podria tallar en bloquejar la pantalla.
    ============================================================================= */
 (function () {
   const VELOCITATS = [1, 1.25, 1.5, 2];
@@ -35,7 +40,9 @@
 .rep-peu{display:flex;align-items:center;gap:10px;font-size:.78rem;color:var(--suau);font-variant-numeric:tabular-nums;margin-top:2px}
 .rep .rep-vel{margin-left:auto;min-width:48px;min-height:26px;border:1px solid var(--linia);border-radius:999px;background:none;color:var(--text);font-size:.78rem;padding:1px 8px}
 .rep-vol{display:none;align-items:center;gap:4px}
-.rep-vol input{width:64px;accent-color:var(--accent);margin:0;padding:0}
+.rep-temps{white-space:nowrap}
+.rep-vol{min-width:0}
+.rep-vol input{width:64px;min-width:0;flex:0 1 64px;accent-color:var(--accent);margin:0;padding:0}
 @media (hover:hover) and (pointer:fine){.rep-vol{display:flex}.rep-vol + .rep-vel{margin-left:0}.rep-vol{margin-left:auto}}
 .rep-barres{display:inline-flex;align-items:flex-end;gap:2px;height:.85em;margin-right:7px}
 .rep-barres i{width:3px;height:100%;background:var(--accent);border-radius:1px;transform-origin:bottom;animation:rep-salta .9s ease-in-out infinite alternate}
@@ -50,6 +57,7 @@
     const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0");
     return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`;
   };
+  const QUIET = window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches;
   const mida = "ResizeObserver" in window
     ? new ResizeObserver(es => es.forEach(e => e.target._dibuixa && e.target._dibuixa())) : null;
 
@@ -78,7 +86,7 @@
     const boto = rep.querySelector(".rep-boto"), tela = rep.querySelector("canvas"), caixa = rep.querySelector(".rep-ona");
     const barra = caixa.querySelector("input"), text = rep.querySelector(".rep-temps");
     const vel = rep.querySelector(".rep-vel"), vol = rep.querySelector(".rep-vol input");
-    let pendent = null, arrossega = false, quadre = 0, barres = null;
+    let pendent = null, arrossega = false, quadre = 0, moviment = null, demanat = false, forca = 0;
 
     const total = () => isFinite(audio.duration) && audio.duration > 0 ? audio.duration : +audio.dataset.durada || 0;
     const ara = () => pendent !== null ? pendent : audio.currentTime;
@@ -94,17 +102,32 @@
       c.clearRect(0, 0, w, h);
       const n = Math.min(nivells.length, Math.floor(w / 4)), pas = w / n;
       const fins = total() ? ara() / total() * w : 0;
+      // El so surt del punt que sona i s'escampa cap als costats, com una onada.
+      const t = audio.currentTime;
+      const volum = s => {
+        const k = s * 20, j = Math.floor(k);
+        const a = parseInt(moviment[j] || "0", 36), b = parseInt(moviment[j + 1] || "0", 36);
+        return (a + (b - a) * (k - j)) / 35;
+      };
+      const mou = i => {
+        if (!moviment || forca < .01) return 1;
+        const lluny = Math.abs(i * pas - fins) / 4;
+        return 1 - forca + forca * (.3 + 1.1 * volum(Math.max(0, t - lluny * .03)));
+      };
       const pinta = color => {
         c.fillStyle = color;
         for (let i = 0; i < n; i++) {
           const a = Math.floor(i * nivells.length / n), b = Math.max(a + 1, Math.floor((i + 1) * nivells.length / n));
-          const alt = Math.max(2, Math.max(...nivells.slice(a, b)) * h);
+          const alt = Math.max(2, Math.min(1, Math.max(...nivells.slice(a, b)) * mou(i)) * h);
           c.fillRect(i * pas, (h - alt) / 2, pas - 1.5, alt);
         }
       };
-      pinta("#bdb9b0");
+      // Mentre sona, tota l'ona és vermella: clara la part que falta, intensa l'escoltada.
+      const vermell = css.getPropertyValue("--accent").trim() || "#b4462c";
+      if (audio.paused || audio.ended) pinta("#bdb9b0");
+      else { c.globalAlpha = .38; pinta(vermell); c.globalAlpha = 1; }
       c.save(); c.beginPath(); c.rect(0, 0, fins, h); c.clip();
-      pinta(css.getPropertyValue("--accent").trim() || "#b4462c");
+      pinta(vermell);
       c.restore();
     }
     function refresca() {
@@ -115,11 +138,24 @@
       text.textContent = `${temps(t)} / ${temps(d)}`;
       dibuixa();
     }
-    function bucle() { refresca(); quadre = audio.paused ? 0 : requestAnimationFrame(bucle); }
+    function bucle() {
+      const sona = !audio.paused && !audio.ended;
+      forca += ((sona && moviment ? 1 : 0) - forca) * .12; // entra i surt suaument
+      if (!sona && forca < .01) forca = 0;
+      refresca();
+      quadre = sona || forca ? requestAnimationFrame(bucle) : 0;
+    }
+    function baixaMoviment() {
+      if (demanat || QUIET) return;
+      demanat = true;
+      fetch(audio.src.replace(/\.mp3$/i, ".ona.txt")).then(r => r.ok ? r.text() : "")
+        .then(x => { if (/^[0-9a-z]+$/.test(x)) moviment = x; }).catch(() => { demanat = false; });
+    }
     function estat() {
       const sona = !audio.paused && !audio.ended;
       boto.innerHTML = sona ? PAUSA : REPRODUEIX;
       boto.setAttribute("aria-label", (sona ? "Pausa: " : "Escolta: ") + nom);
+      if (sona) baixaMoviment();
       if (sona && !quadre) quadre = requestAnimationFrame(bucle);
       if (!sona) rep.classList.remove("carrega");
       if (titol) {
