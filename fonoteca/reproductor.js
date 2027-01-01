@@ -15,7 +15,9 @@
    Mentre sona, l'ona es mou amb la veu: el volum de cada instant (20 per segon)
    ve també calculat, en un fitxer <id>.ona.txt que només es baixa en prémer el
    botó. No s'analitza el so en directe, perquè en alguns mòbils l'àudio es
-   podria tallar en bloquejar la pantalla.
+   podria tallar en bloquejar la pantalla. L'ona es mou a tots els aparells,
+   també si tenen desactivats els efectes d'animació (decisió de l'Ignasi,
+   01.01.2027): només ho fa mentre sona, i s'atura amb la pausa.
    ============================================================================= */
 (function () {
   const VELOCITATS = [1, 1.25, 1.5, 2];
@@ -48,8 +50,7 @@
 .rep-barres i{width:3px;height:100%;background:var(--accent);border-radius:1px;transform-origin:bottom;animation:rep-salta .9s ease-in-out infinite alternate}
 .rep-barres i:nth-child(2){animation-duration:.6s;animation-delay:-.3s}
 .rep-barres i:nth-child(3){animation-duration:.75s;animation-delay:-.5s}
-@keyframes rep-salta{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
-@media (prefers-reduced-motion:reduce){.rep-barres i,.rep.carrega .rep-boto{animation:none}.rep-barres i:nth-child(2){height:60%}}`;
+@keyframes rep-salta{from{transform:scaleY(.25)}to{transform:scaleY(1)}}`;
   document.head.appendChild(estil);
 
   const temps = s => {
@@ -57,7 +58,6 @@
     const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0");
     return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`;
   };
-  const QUIET = window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches;
   const mida = "ResizeObserver" in window
     ? new ResizeObserver(es => es.forEach(e => e.target._dibuixa && e.target._dibuixa())) : null;
 
@@ -146,7 +146,7 @@
       quadre = sona || forca ? requestAnimationFrame(bucle) : 0;
     }
     function baixaMoviment() {
-      if (demanat || QUIET) return;
+      if (demanat) return;
       demanat = true;
       fetch(audio.src.replace(/\.mp3$/i, ".ona.txt")).then(r => r.ok ? r.text() : "")
         .then(x => { if (/^[0-9a-z]+$/.test(x)) moviment = x; }).catch(() => { demanat = false; });
