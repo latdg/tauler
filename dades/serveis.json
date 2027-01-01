@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-31T16:40:55+00:00",
+ "generat": "2027-01-01T15:43:18+00:00",
  "municipis": {
   "17022": "la Bisbal d'Empordà",
   "17057": "Corçà",
@@ -8,21 +8,8 @@
   "17205": "Ullastret"
  },
  "farmacies": {
-  "quan": "2026-12-31T16:41:16+00:00",
+  "quan": "2027-01-01T15:43:39+00:00",
   "dies": [
-   {
-    "data": "2026-12-28",
-    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 28/12/2026",
-    "farmacies": [
-     {
-      "farmacia": "J. GISPERT DOMÈNECH",
-      "poblacio": "VULPELLAC",
-      "horari": "09:00 - 09:00 (dia seg.)",
-      "adreca": "C/Carme Carles, 16",
-      "telefon": "674038640"
-     }
-    ]
-   },
    {
     "data": "2026-12-29",
     "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 29/12/2026",
@@ -136,6 +123,19 @@
       "poblacio": "VULPELLAC",
       "horari": "09:00 - 09:00 (dia seg.)",
       "adreca": "C/Carme Carles, 16",
+      "telefon": "674038640"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-07",
+    "titol": "FARMÀCIES DE GUÀRDIA A LA BISBAL D'EMPORDÀ DEL DIA 07/01/2027",
+    "farmacies": [
+     {
+      "farmacia": "C. CECILIA NEDEA",
+      "poblacio": "LA BISBAL D'EMPORDA",
+      "horari": "09:00 - 09:00 (dia seg.)",
+      "adreca": "C/Jaume II, 14",
       "telefon": "674038640"
      }
     ]
