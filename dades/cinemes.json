@@ -1,8 +1,9 @@
 {
- "generat": "2027-01-01T15:11:14+00:00",
+ "generat": "2027-01-01T23:53:48+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)"
+  "Odeón Girona (Salt)",
+  "Cinema Montgrí"
  ],
  "films": [
   {
@@ -19,55 +20,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/d1yKLiyQTRKcmcJ8UANomAx159r.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "15:50",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "16:00",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "18:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "19:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "20:15",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-02",
@@ -395,48 +347,6 @@
    "sessions": [
     {
      "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "16:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "17:10",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "21:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "21:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "22:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
      "data": "2027-01-02",
      "hora": "16:30",
      "format": "",
@@ -704,97 +614,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "15:50",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "16:15",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "17:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "17:50",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "18:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "19:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "20:10",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "4D",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "22:30",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "22:40",
-     "format": "Atmos",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2027-01-02",
@@ -1367,69 +1186,6 @@
    "sessions": [
     {
      "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "16:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "17:00",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "18:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "18:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "19:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "21:15",
-     "format": "Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "22:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "22:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-02",
      "hora": "15:45",
      "format": "",
@@ -1817,6 +1573,136 @@
    "plataformesUrl": ""
   },
   {
+   "key": "hechizo bienvenidos a hexe",
+   "titol": "Encanteri. Benvinguts a Hexe",
+   "titolFont": "Hechizo: Bienvenidos a Hexe",
+   "sinopsi": "Compte el despertar adolescent de Billie, una noia impulsiva i poc convencional que descobreix que té poders màgics que, una vegada deslligats, la llancen a un viatge ple d'espectaculars aventures que la porta més enllà dels suburbis fins a l'immens regne de les bruixes, anomenat Hexe. Obligada a formar equip amb la seva previnguda mare, Alice, juntes descobreixen secrets familiars que podrien canviar el món de les bruixes per sempre.",
+   "durada": "103",
+   "genere": "Animació",
+   "edat": "7 anys",
+   "director": "Fawn Veerasunthorn i Jason Hand",
+   "actors": "",
+   "estrena": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/owWB0nhjfw66T1nIl3FBS4L3h8s.jpg",
+   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2027-01-02",
+     "hora": "15:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2027-01-03",
+     "hora": "15:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2027-01-04",
+     "hora": "15:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2027-01-05",
+     "hora": "15:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2027-01-06",
+     "hora": "15:45",
+     "format": "Atmos",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Platja d'Aro",
+     "data": "2027-01-07",
+     "hora": "15:45",
+     "format": "Atmos",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10900"
+   },
+   "nota": 6.507,
+   "vots": 153,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
+   "key": "detectiu conan el cas especial num 30",
+   "titol": "El detectiu Conan. El cas especial número 30",
+   "titolFont": "Detectiu Conan el cas especial núm 30",
+   "sinopsi": "Mentre el públic s'entusiasma amb l'emissió del nou bitllet de 10.000 iens amb el disseny de la «Torre Toto», Conan i la Lliga de Detectius Juvenils, juntament amb el Professor Agasa, Ran i Sonoko, visiten la fàbrica de Nagano de l'Oficina d'Impressió de Bitllets del Japó. Mentrestant, en el Departament de Policia Metropolitana, es reuneixen el Superintendent Kuroda, Megure, Sato, Takagi i altres membres de la Primera Divisió de Recerca. Una tècnica de taxació de documents determina que el bitllet de 10.000 iens trobat en un cas d'assassinat investigat per Sato i Takagi és fals, i s'estableix una seu per a la recerca.\nEnmig de la confusió pública causada per la notícia sense precedents de la circulació de bitllets nous falsificats, Conan i Heiji es dirigeixen a la fàbrica d'Osaka on es creu que es van imprimir els bitllets falsos. Mentrestant, també s'inicien recerques en fàbriques de bitllets fora d'Osaka. Una crisi nacional derivada de la falsificació de bitllets nous és abordada per l'elenc estel·lar més gran en la història de Conan!",
+   "durada": "93",
+   "genere": "Aventures",
+   "edat": "7 anys",
+   "director": "Nobuharu Kamanaka",
+   "actors": "",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/ndgHFEVogh5LVElabpol9XTa3cC.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-02",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-03",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-04",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-05",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-06",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-07",
+     "hora": "15:45",
+     "format": "Versió Català",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11358"
+   },
+   "nota": 6.0,
+   "vots": 6,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "ink el escandalo es noticia",
    "titol": "Ink. L'escàndol és notícia",
    "titolFont": "Ink. El escándalo es notícia",
@@ -1830,20 +1716,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "20:15",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "22:30",
-     "format": "Premium",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2027-01-02",
@@ -1966,6 +1838,71 @@
    "plataformesUrl": ""
   },
   {
+   "key": "la bola negra",
+   "titol": "La Bola Negra",
+   "titolFont": "La Bola Negra",
+   "sinopsi": "Les vides interconnectades de tres homes en tres èpoques diferents. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l'herència; i una de les darreres obres, inacabada, de Federico García Lorca.",
+   "durada": "155",
+   "genere": "Drama",
+   "edat": "16 anys",
+   "director": "Javier Calvo i Javier Ambrossi",
+   "actors": "Guitarricadelafuente, Carlos González, Miguel Bernardeau, Penélope Cruz",
+   "estrena": "",
+   "poster": "https://image.tmdb.org/t/p/w342/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+   "web": "https://tickets.ocinegirona.es/?idioma=ca",
+   "sessions": [
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-02",
+     "hora": "15:45",
+     "format": "Premium",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-03",
+     "hora": "15:45",
+     "format": "Premium",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-04",
+     "hora": "15:45",
+     "format": "Premium",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-05",
+     "hora": "15:45",
+     "format": "Premium",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-06",
+     "hora": "15:45",
+     "format": "Premium",
+     "preu": ""
+    },
+    {
+     "cinema": "OCINE Girona",
+     "data": "2027-01-07",
+     "hora": "15:45",
+     "format": "Premium",
+     "preu": ""
+    }
+   ],
+   "entrades": {
+    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
+   },
+   "nota": 7.8,
+   "vots": 467,
+   "plataformes": [],
+   "plataformesUrl": ""
+  },
+  {
    "key": "perfectos conocidos",
    "titol": "Perfectes coneguts",
    "titolFont": "Perfectos conocidos",
@@ -1979,62 +1916,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/hSjidwka95sEJrNGU3MzaSAOMAc.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "17:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "18:00",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "20:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "22:15",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "22:15",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Girona",
      "data": "2027-01-02",
@@ -2403,13 +2284,6 @@
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
     {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "21:15",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
      "cinema": "Cinema Montgrí",
      "data": "2027-01-02",
      "hora": "19:00",
@@ -2502,97 +2376,6 @@
    "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
    "web": "https://tickets.ocinegirona.es/?idioma=ca",
    "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "16:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "17:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "18:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "18:15",
-     "format": "3D 4D Infinity Vision",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "18:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "19:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "20:00",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "20:15",
-     "format": "Atmos Versió VOSE",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "21:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "21:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "21:45",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "22:30",
-     "format": "Atmos",
-     "preu": ""
-    },
     {
      "cinema": "OCINE Platja d'Aro",
      "data": "2027-01-02",
@@ -3136,32 +2919,46 @@
    "plataformesUrl": ""
   },
   {
-   "key": "rose",
-   "titol": "Rose",
-   "titolFont": "Rose",
-   "sinopsi": "Al segle XVII, un soldat arriba a un poble i reclama una granja que diu haver heretat. Es guanya un lloc entre els veïns per la seva tenacitat. Però darrere",
-   "durada": "94",
-   "genere": "Drama, Històric",
+   "key": "el gat amb barret",
+   "titol": "El gat amb barret",
+   "titolFont": "El gat amb barret",
+   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
+   "durada": "",
+   "genere": "",
    "edat": "",
-   "director": "Markus Schleinzer",
-   "actors": "Sandra Hüller, Caro Braun, Godehard Giese, Robert Gwisdek, Marisa Growaldt",
+   "director": "Erica Rivinoja i Alessandro Carloni",
+   "actors": "",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6UNCTUXc08FRt4HUtHg7cFkM1xt.jpg",
-   "web": "https://cinemamontgri.cat/rose/",
+   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
    "sessions": [
     {
-     "cinema": "Cinema Montgrí",
-     "data": "2027-01-01",
-     "hora": "21:30",
-     "format": "VOSC",
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-02",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-03",
+     "hora": "17:00",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.772,
-   "vots": 92,
+   "nota": 7.095,
+   "vots": 105,
    "plataformes": [],
-   "plataformesUrl": ""
+   "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
   },
   {
    "key": "talento para matar",
@@ -3175,15 +2972,8 @@
    "actors": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
-   "web": "https://cinemamontgri.cat/talento-para-matar/",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6954-cinema-talento-para-matar.html",
    "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-01",
-     "hora": "19:15",
-     "format": "",
-     "preu": ""
-    },
     {
      "cinema": "TeMePé Palafrugell",
      "data": "2027-01-02",
@@ -3255,250 +3045,6 @@
    "plataformesUrl": ""
   },
   {
-   "key": "el director",
-   "titol": "El director",
-   "titolFont": "El director",
-   "sinopsi": "Després de més de dues dècades treballant com a corresponsal de guerra, David Jiménez és nomenat director d'un dels principals diaris del país. La defensa d'un periodisme independent i rigorós xoca ràpidament amb els interessos de l'empresa editora i amb en Cardenal, l'home encarregat de protegir-los. Mentre les seves investigacions tornen prestigi al diari, en David descobreix que també està trencant delicats equilibris entre mitjans, empreses i poder polític.",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Dani de la Orden",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6Imq5VnFMNJJ9F05yeELdTcluvm.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6952-cinema-el-director.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-01",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 6.167,
-   "vots": 3,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "hechizo bienvenidos a hexe",
-   "titol": "Encanteri. Benvinguts a Hexe",
-   "titolFont": "Hechizo: Bienvenidos a Hexe",
-   "sinopsi": "Compte el despertar adolescent de Billie, una noia impulsiva i poc convencional que descobreix que té poders màgics que, una vegada deslligats, la llancen a un viatge ple d'espectaculars aventures que la porta més enllà dels suburbis fins a l'immens regne de les bruixes, anomenat Hexe. Obligada a formar equip amb la seva previnguda mare, Alice, juntes descobreixen secrets familiars que podrien canviar el món de les bruixes per sempre.",
-   "durada": "103",
-   "genere": "Animació",
-   "edat": "7 anys",
-   "director": "Fawn Veerasunthorn i Jason Hand",
-   "actors": "",
-   "estrena": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/owWB0nhjfw66T1nIl3FBS4L3h8s.jpg",
-   "web": "https://tickets.ocineplatjadaro.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-02",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-03",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-04",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-05",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-06",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Platja d'Aro",
-     "data": "2027-01-07",
-     "hora": "15:45",
-     "format": "Atmos",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Platja d'Aro": "https://tickets.ocineplatjadaro.es/#/DetallPelicula/10900"
-   },
-   "nota": 6.507,
-   "vots": 153,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "detectiu conan el cas especial num 30",
-   "titol": "El detectiu Conan. El cas especial número 30",
-   "titolFont": "Detectiu Conan el cas especial núm 30",
-   "sinopsi": "Mentre el públic s'entusiasma amb l'emissió del nou bitllet de 10.000 iens amb el disseny de la «Torre Toto», Conan i la Lliga de Detectius Juvenils, juntament amb el Professor Agasa, Ran i Sonoko, visiten la fàbrica de Nagano de l'Oficina d'Impressió de Bitllets del Japó. Mentrestant, en el Departament de Policia Metropolitana, es reuneixen el Superintendent Kuroda, Megure, Sato, Takagi i altres membres de la Primera Divisió de Recerca. Una tècnica de taxació de documents determina que el bitllet de 10.000 iens trobat en un cas d'assassinat investigat per Sato i Takagi és fals, i s'estableix una seu per a la recerca.\nEnmig de la confusió pública causada per la notícia sense precedents de la circulació de bitllets nous falsificats, Conan i Heiji es dirigeixen a la fàbrica d'Osaka on es creu que es van imprimir els bitllets falsos. Mentrestant, també s'inicien recerques en fàbriques de bitllets fora d'Osaka. Una crisi nacional derivada de la falsificació de bitllets nous és abordada per l'elenc estel·lar més gran en la història de Conan!",
-   "durada": "93",
-   "genere": "Aventures",
-   "edat": "7 anys",
-   "director": "Nobuharu Kamanaka",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/ndgHFEVogh5LVElabpol9XTa3cC.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-02",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-03",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-04",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-05",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-06",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-07",
-     "hora": "15:45",
-     "format": "Versió Català",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/11358"
-   },
-   "nota": 6.0,
-   "vots": 6,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
-   "key": "la bola negra",
-   "titol": "La Bola Negra",
-   "titolFont": "La Bola Negra",
-   "sinopsi": "Les vides interconnectades de tres homes en tres èpoques diferents. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l'herència; i una de les darreres obres, inacabada, de Federico García Lorca.",
-   "durada": "155",
-   "genere": "Drama",
-   "edat": "16 anys",
-   "director": "Javier Calvo i Javier Ambrossi",
-   "actors": "Guitarricadelafuente, Carlos González, Miguel Bernardeau, Penélope Cruz",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-   "web": "https://tickets.ocinegirona.es/?idioma=ca",
-   "sessions": [
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-01",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-02",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-03",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-04",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-05",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-06",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    },
-    {
-     "cinema": "OCINE Girona",
-     "data": "2027-01-07",
-     "hora": "15:45",
-     "format": "Premium",
-     "preu": ""
-    }
-   ],
-   "entrades": {
-    "OCINE Girona": "https://tickets.ocinegirona.es/#/DetallPelicula/10762"
-   },
-   "nota": 7.8,
-   "vots": 467,
-   "plataformes": [],
-   "plataformesUrl": ""
-  },
-  {
    "key": "ray gunn",
    "titol": "Ray Gunn",
    "titolFont": "Ray Gunn",
@@ -3534,48 +3080,6 @@
     "Netflix"
    ],
    "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
-  },
-  {
-   "key": "el gat amb barret",
-   "titol": "El gat amb barret",
-   "titolFont": "El gat amb barret",
-   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
-   "durada": "",
-   "genere": "",
-   "edat": "",
-   "director": "Erica Rivinoja i Alessandro Carloni",
-   "actors": "",
-   "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
-   "sessions": [
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-02",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-03",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-04",
-     "hora": "17:00",
-     "format": "",
-     "preu": ""
-    }
-   ],
-   "entrades": {},
-   "nota": 7.095,
-   "vots": 105,
-   "plataformes": [],
-   "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
   },
   {
    "key": "fatherland",
