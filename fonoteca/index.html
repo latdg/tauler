@@ -291,6 +291,7 @@ function uneix() {
       id: a.id || arrel(e.fitxer).toLowerCase(),
       url: a.fitxer ? AUDIOS + a.fitxer : "",
       durada: a.durada || 0,
+      ona: a.ona || "",
       data: f.data || a.data || "",
       titol: f.titol || titolDelNom(e.fitxer),
       qui: f.qui || [],
@@ -372,7 +373,7 @@ function fitxaHtml(g) {
   const total = g.reduce((s, x) => s + x.durada, 0);
   const llocs = [a.lloc, a.municipi].filter(Boolean).join(" · ");
   const parts = g.map((x, i) => x.url
-    ? `<div class="part">${g.length > 1 ? `<span class="etiq">Part ${i + 1} · ${durada(x.durada)}</span>` : ""}<audio controls controlslist="nodownload" oncontextmenu="return false" preload="none" src="${esc(x.url)}" data-id="${esc(x.id)}"></audio></div>`
+    ? `<div class="part">${g.length > 1 ? `<span class="etiq">Part ${i + 1} · ${durada(x.durada)}</span>` : ""}<audio controls controlslist="nodownload" oncontextmenu="return false" preload="none" src="${esc(x.url)}" data-id="${esc(x.id)}" data-ona="${esc(x.ona)}" data-durada="${x.durada}"></audio></div>`
     : `<div class="prepara">⏳ L'àudio${g.length > 1 ? ` (part ${i + 1})` : ""} s'està preparant: es podrà escoltar d'aquí a poc.</div>`).join("");
   return `<article class="fitxa${a.amagat ? " amagada" : ""}" id="a-${esc(a.id)}">
     <div class="cap"><span class="data">${dataCa(a.data) || "Sense data"}</span><span>${c.ico} ${c.nom}</span>${total ? `<span>⏱️ ${durada(total)}</span>` : ""}
@@ -411,6 +412,7 @@ function pinta() {
     return `<h2 class="mes">${nom.toUpperCase()}<span class="n">${n} ${n === 1 ? "àudio" : "àudios"}</span></h2><div class="graella">${b.grups.map(fitxaHtml).join("")}</div>`;
   }).join("");
   $("llista").innerHTML = html;
+  window.ReproductorTdG?.munta($("llista")); // 01.01.2027: reproductor amb forma d'ona (reproductor.js)
 }
 
 /* ----- Reproducció: un sol àudio alhora, i continua si es vol ----- */
@@ -758,6 +760,7 @@ carrega().then(() => {
 });
 window.addEventListener("hashchange", () => { if (location.hash === "#gestio" && !PIN) obreGestio(); });
 </script>
+<script src="reproductor.js?v=1"></script>
 <script src="../dates-ca.js?v=3"></script>
 <script src="../violentometre.js"></script>
 </body>
