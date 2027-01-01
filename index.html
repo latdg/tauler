@@ -295,7 +295,7 @@ figure.camera figcaption{color:var(--suau);font-size:.85rem;margin-top:4px}
 .fono-fitxa h3{margin:4px 0 2px;font-size:1rem;line-height:1.3}
 .fono-fitxa h3 a{color:var(--text);text-decoration:none}.fono-fitxa h3 a:hover{color:var(--accent)}
 .fono-historic{margin:12px 0 0;font-size:.95rem}
-.fono-fitxa .fono-qui{color:var(--suau);font-size:.85rem;margin:0 0 6px}
+.fono-fitxa .fono-qui{color:var(--suau);font-size:.85rem;margin:0 0 3px}
 .fono-fitxa audio{width:100%;height:36px;margin-top:4px}
 .cin-fitxa{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;margin-top:8px;padding:14px;background:var(--fons);border:1px solid var(--linia);border-left:4px solid var(--accent);border-radius:10px;scroll-margin-top:16px}
 @media (max-width:600px){.cin-fitxa{grid-template-columns:minmax(0,1fr)}.cin-fitxa>.cin-img{justify-self:center}}
@@ -2843,7 +2843,8 @@ async function carregaFonoteca() {
     return `<article class="fono-fitxa">
       <div class="fono-cap"><span>${esc(dataCa(a.data) || "Sense data")}</span><span>${FONO_CAT[a.categoria]}</span>${total ? `<span>⏱️ ${dur(total)}</span>` : ""}${g.length > 1 ? `<span>${g.length} parts</span>` : ""}</div>
       <h3><a href="${enllac}">${esc(g.length > 1 ? a.titol.replace(/\s*\(\d+\)$/, "") : a.titol)}</a></h3>
-      ${a.qui.length || a.lloc ? `<p class="fono-qui">${a.qui.length ? "🗣️ " + esc(a.qui.join(", ")) : ""}${a.qui.length && a.lloc ? " · " : ""}${a.lloc ? "📍 " + esc(a.lloc) : ""}</p>` : ""}
+      ${a.qui.length ? `<p class="fono-qui">🗣️ ${esc(a.qui.join(", "))}</p>` : ""}
+      ${a.lloc ? `<p class="fono-qui">📍 ${esc(a.lloc)}</p>` : ""}
       ${g.map(x => `<audio controls controlslist="nodownload" oncontextmenu="return false" preload="none" src="${esc(x.url)}" data-ona="${esc(x.ona)}" data-durada="${x.durada}"></audio>`).join("")}
     </article>`;
   }).join("") + "</div>";
