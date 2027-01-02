@@ -1,12 +1,12 @@
 {
- "actualitzat": "2027-01-01T12:56:29+00:00",
+ "actualitzat": "2027-01-02T11:36:27+00:00",
  "dies": 365,
  "font": "https://www.inaturalist.org",
  "municipis": {
   "17022": {
    "nom": "la Bisbal d'Empordà",
-   "observacions": 185,
-   "especies": 134,
+   "observacions": 186,
+   "especies": 135,
    "observadors": 15,
    "grups": [
     [
@@ -30,12 +30,12 @@
      4
     ],
     [
-     "🐸 Amfibis",
+     "🐦 Ocells",
      2
     ],
     [
-     "🐦 Ocells",
-     1
+     "🐸 Amfibis",
+     2
     ],
     [
      "🐾 Altres animals",
@@ -221,6 +221,21 @@
     }
    ],
    "recents": [
+    {
+     "id": 422999425,
+     "data": "2027-01-01",
+     "url": "https://www.inaturalist.org/observations/422999425",
+     "nom": "Esparver",
+     "cientific": "Accipiter nisus",
+     "rang": "species",
+     "grup": "🐦 Ocells",
+     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/780222530/small.jpg",
+     "autor": "Gemma Pascual Fabrellas",
+     "lloc": "Carrer del Pont, La Bisbal d'Empordà, Girona, ES",
+     "qualitat": "research",
+     "amenacada": false,
+     "introduida": false
+    },
     {
      "id": 421658870,
      "data": "2026-12-13",
@@ -802,21 +817,6 @@
      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/704161101/small.jpg",
      "autor": "Gemma Pascual Fabrellas",
      "lloc": "Cruïlles, Monells i Sant Sadurní de l'Heura, Girona, ES",
-     "qualitat": "needs_id",
-     "amenacada": false,
-     "introduida": false
-    },
-    {
-     "id": 384665612,
-     "data": "2026-07-12",
-     "url": "https://www.inaturalist.org/observations/384665612",
-     "nom": "",
-     "cientific": "Halictus scabiosae",
-     "rang": "species",
-     "grup": "🦋 Insectes",
-     "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/704158657/small.jpg",
-     "autor": "Gemma Pascual Fabrellas",
-     "lloc": "Carrer de la Font de l'Arbre, La Bisbal d'Empordà, Girona, ES",
      "qualitat": "needs_id",
      "amenacada": false,
      "introduida": false
