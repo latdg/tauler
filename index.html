@@ -2637,7 +2637,10 @@ async function carregaNecrologiques() {
   const dia = DIA_TAULER || new Date().toISOString().slice(0, 10);
   if (d.actualitzat) peu.textContent = "Actualitzat el " + dataDMA(d.actualitzat);
   // Les del dia: mortes aquell dia o amb el funeral o la cerimònia aquell dia (si no consta la data de la mort, la del funeral).
-  let del = totes.filter(x => diaNecro(x) === dia || dataNecro(x.dataFuneral) === dia || dataCerimonia(x) === dia);
+  // 02.01.2027: i també les que encara tenen la vetlla o la cerimònia pendents (fins al dia de la cerimònia).
+  const pendent = x => diaNecro(x) <= dia && [dataNecro(x.dataFuneral), dataCerimonia(x),
+    dataCerimonia({ ...x, ceremonia: String(x.vetlla || "").split(/Final\s*:/i).pop() })].some(f => f && f >= dia);
+  let del = totes.filter(x => diaNecro(x) === dia || dataNecro(x.dataFuneral) === dia || dataCerimonia(x) === dia || pendent(x));
   let titol = "";
   if (!del.length) {
     const ultim = totes.map(diaNecro).filter(x => x && x <= dia).sort().pop();
