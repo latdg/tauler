@@ -1,9 +1,8 @@
 {
- "generat": "2027-01-01T23:53:48+00:00",
+ "generat": "2027-01-02T13:55:31+00:00",
  "ambTmdb": true,
  "errors": [
-  "Odeón Girona (Salt)",
-  "Cinema Montgrí"
+  "Odeón Girona (Salt)"
  ],
  "films": [
   {
@@ -2919,46 +2918,41 @@
    "plataformesUrl": ""
   },
   {
-   "key": "el gat amb barret",
-   "titol": "El gat amb barret",
-   "titolFont": "El gat amb barret",
-   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
-   "durada": "",
-   "genere": "",
+   "key": "ray gunn",
+   "titol": "Ray Gunn",
+   "titolFont": "Ray Gunn",
+   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
+   "durada": "119",
+   "genere": "Animació, Ciència-ficció",
    "edat": "",
-   "director": "Erica Rivinoja i Alessandro Carloni",
-   "actors": "",
+   "director": "Brad Bird",
+   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
+   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "web": "https://cinemamontgri.cat/ray-gunn/",
    "sessions": [
     {
-     "cinema": "TeMePé Palafrugell",
+     "cinema": "Cinema Montgrí",
      "data": "2027-01-02",
      "hora": "17:00",
-     "format": "",
+     "format": "CAST",
      "preu": ""
     },
     {
-     "cinema": "TeMePé Palafrugell",
+     "cinema": "Cinema Montgrí",
      "data": "2027-01-03",
      "hora": "17:00",
-     "format": "",
-     "preu": ""
-    },
-    {
-     "cinema": "TeMePé Palafrugell",
-     "data": "2027-01-04",
-     "hora": "17:00",
-     "format": "",
+     "format": "CAST",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.095,
-   "vots": 105,
-   "plataformes": [],
-   "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
+   "nota": 7.815,
+   "vots": 584,
+   "plataformes": [
+    "Netflix"
+   ],
+   "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
   },
   {
    "key": "talento para matar",
@@ -2972,7 +2966,7 @@
    "actors": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner",
    "estrena": "",
    "poster": "https://image.tmdb.org/t/p/w342/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
-   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6954-cinema-talento-para-matar.html",
+   "web": "https://cinemamontgri.cat/talento-para-matar/",
    "sessions": [
     {
      "cinema": "TeMePé Palafrugell",
@@ -3045,41 +3039,46 @@
    "plataformesUrl": ""
   },
   {
-   "key": "ray gunn",
-   "titol": "Ray Gunn",
-   "titolFont": "Ray Gunn",
-   "sinopsi": "Ambientada a Metropia, una ciutat retrofuturista imaginada des de l'estètica de l'any 1939, la història segueix en Raymond Gunn (veu de Sam Rockwell), l'últim",
-   "durada": "119",
-   "genere": "Animació, Ciència-ficció",
+   "key": "el gat amb barret",
+   "titol": "El gat amb barret",
+   "titolFont": "El gat amb barret",
+   "sinopsi": "Un gat astut i juganer irromp de ple en la vida de dos germans que s’enfronten a la mudança a una ciutat nova. Amb les seves entremaliadures constants, ho capgirarà tot, en una aventura esbojarrada en què regnen la màgia i el caos.",
+   "durada": "",
+   "genere": "",
    "edat": "",
-   "director": "Brad Bird",
-   "actors": "Sam Rockwell (veu de Ray Gunn), Scarlett Johansson (veu de Venus Nova), Tom Waits (veu d’Eyera), Bobby Cannavale (veu), Alan Tudyk (veu), Matt Berry (veu)",
+   "director": "Erica Rivinoja i Alessandro Carloni",
+   "actors": "",
    "estrena": "",
-   "poster": "https://image.tmdb.org/t/p/w342/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "web": "https://cinemamontgri.cat/ray-gunn/",
+   "poster": "https://image.tmdb.org/t/p/w342/mzJNwlopkpSLeABHoFexn1yOk5p.jpg",
+   "web": "https://cultura.palafrugell.cat/ca/programacio/c/6955-cinema-el-gat-amb-barret.html",
    "sessions": [
     {
-     "cinema": "Cinema Montgrí",
+     "cinema": "TeMePé Palafrugell",
      "data": "2027-01-02",
      "hora": "17:00",
-     "format": "CAST",
+     "format": "",
      "preu": ""
     },
     {
-     "cinema": "Cinema Montgrí",
+     "cinema": "TeMePé Palafrugell",
      "data": "2027-01-03",
      "hora": "17:00",
-     "format": "CAST",
+     "format": "",
+     "preu": ""
+    },
+    {
+     "cinema": "TeMePé Palafrugell",
+     "data": "2027-01-04",
+     "hora": "17:00",
+     "format": "",
      "preu": ""
     }
    ],
    "entrades": {},
-   "nota": 7.815,
-   "vots": 584,
-   "plataformes": [
-    "Netflix"
-   ],
-   "plataformesUrl": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES"
+   "nota": 7.095,
+   "vots": 105,
+   "plataformes": [],
+   "plataformesUrl": "https://www.themoviedb.org/movie/1117898-the-cat-in-the-hat/watch?locale=ES"
   },
   {
    "key": "fatherland",
